@@ -243,3 +243,16 @@ REELS['nonhom'] = ('nonhom.py', 'NonHom', 'nonhomogeneous-recurrence.mp4', [
     (148.28, 'Cách đoán p n theo f n: dạng đoán trùng với nghiệm thuần nhất thì nhân thêm n, hoặc n bình phương nếu nghiệm kép.'),
     (163.03, 'Bốn bước: tìm h n, đoán p n, cộng lại, rồi dùng điều kiện đầu.'),
 ])
+
+
+REELS['perm-comb'] = ('perm_comb.py', 'PermComb', 'permutations-combinations.mp4', [
+    (0.4, 'Hoán vị và tổ hợp. Hai câu hỏi quyết định mọi thứ: thứ tự có quan trọng không, và có được lặp lại không?'),
+    (6.75, 'Có bao nhiêu cách xếp A, B, C thành hàng? Vị trí thứ nhất có ba lựa chọn, vị trí thứ hai còn hai, vị trí thứ ba còn một. Ba nhân hai nhân một, bằng ba giai thừa, tức sáu hoán vị.'),
+    (27.87, 'Tám vận động viên chạy chung kết, có bao nhiêu cách trao vàng, bạc, đồng? Tám nhân bảy nhân sáu, bằng ba trăm ba mươi sáu. Công thức chỉnh hợp: P n k bằng n giai thừa chia cho n trừ k giai thừa.'),
+    (51.32, 'Bỏ thứ tự thì sao? Từ A, B, C, D lấy ba chữ cái có thứ tự, được hai mươi bốn bộ. Gom các bộ có cùng tập chữ cái lại, mỗi tập xuất hiện ba giai thừa, sáu lần. Vậy C bốn chọn ba bằng hai mươi bốn chia sáu, bằng bốn. Tức là chia cho k giai thừa.'),
+    (74.1, 'Cùng mười người, hai câu hỏi khác nhau. Bầu lớp trưởng, lớp phó, thủ quỹ là có thứ tự, được bảy trăm hai mươi cách. Chọn ba người đi thi thì không thứ tự, chia cho sáu, còn một trăm hai mươi. Chọn ba người đi cũng như chọn bảy người ở lại.'),
+    (94.2, 'Xếp năm người quanh bàn tròn, chỉ quan tâm ai ngồi cạnh ai. Xoay cả bàn vẫn là một cách ngồi. Năm giai thừa là một trăm hai mươi cách xếp hàng, mỗi cách ngồi bị đếm năm lần. Một trăm hai mươi chia năm bằng bốn giai thừa, hai mươi bốn cách.'),
+    (116.45, 'Ghép hai lần chọn. Lớp có tám nữ, mười nam, chọn ban năm người gồm đúng hai nữ và ba nam. Chọn hai nữ có hai mươi tám cách, chọn ba nam có một trăm hai mươi cách. Nhân lại được ba nghìn ba trăm sáu mươi. Đừng dùng C mười tám chọn năm, vì nó không bảo đảm đúng hai nữ.'),
+    (135.3, 'Lấy hai phần tử từ A, B, C, có bốn kiểu đếm. Có thứ tự, không lặp: sáu. Có thứ tự, có lặp: ba bình phương, chín. Không thứ tự, không lặp: C ba chọn hai, ba. Không thứ tự, có lặp: C bốn chọn hai, sáu. Tổng quát: n giai thừa chia n trừ k giai thừa, n mũ k, C n k, và C n cộng k trừ một chọn k.'),
+    (160.07, 'Đố nhanh, dùng công thức nào? Mã PIN bốn chữ số: có thứ tự, có lặp, mười mũ bốn. Chọn hai món từ năm món: C năm chọn hai, mười. Xếp ba trong năm bạn vào ba ghế: P năm ba, sáu mươi. Mua ba ly trà sữa từ bốn vị, được trùng: C sáu chọn ba, hai mươi. Đó chính là bài toán sao và vạch.'),
+])
