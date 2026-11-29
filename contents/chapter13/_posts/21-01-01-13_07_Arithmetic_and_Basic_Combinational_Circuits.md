@@ -162,6 +162,14 @@ Tên gọi **half adder** (“nửa” bộ cộng) xuất phát từ việc m�
 
 </div>
 
+### Video ngắn: Bộ nửa cộng (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/half-adder.mp4"></video>
+</div>
+
+Video dài 2 phút 55 giây (chưa có lời dẫn): dựng bảng chân trị, đọc ra $$S = A \oplus B$$ và $$C = AB$$, rồi cho tín hiệu chạy qua sơ đồ cổng với hai bộ đầu vào $$01$$ và $$11$$.
+
 ## Full adder (bộ cộng đầy đủ) — cộng ba bit ($$A, B, C_{in}$$)
 
 ### Vì sao cần full adder?
