@@ -204,7 +204,7 @@ REELS['nfa-dfa'] = ('nfa_dfa.py', 'NfaDfa', 'nfa-to-dfa-subset-construction.mp4'
     (56.3, 'Ý tưởng: mỗi tập trạng thái của NFA là một trạng thái của DFA. Bắt đầu từ tập q không, gọi là A. Với mỗi tập và mỗi ký tự, lấy hợp các bước đi của từng phần tử. A đọc không ra tập rỗng, A đọc một ra B. B đọc không ra C, gồm q một và q hai. B đọc một vẫn ở B. C đọc không vẫn là C, C đọc một ra D, gồm q một và q ba. D đọc không về C, đọc một về B. Tập rỗng là trạng thái chết, đọc gì cũng quay lại chính nó. Hết tập mới, bảng xong, năm trạng thái.'),
     (107.95, 'Đây là DFA thu được: mỗi trạng thái, mỗi ký tự, đúng một cạnh. Trạng thái chấp nhận là D, vì chứa q ba. Thử một không không một: dừng ở D, chấp nhận, giống NFA. Thử một không một một không: kết thúc ở C, không phải trạng thái chấp nhận, nên loại. Chuỗi bắt đầu bằng không rơi ngay vào tập rỗng.'),
     (148.25, 'Vì sao đúng? Sau khi đọc w, DFA ở đúng tập các trạng thái NFA có thể tới bằng w. Chứng minh bằng quy nạp theo độ dài w. Cái giá là có thể tới hai mũ n trạng thái. Ký tự thứ n từ cuối là một: NFA cần n cộng một trạng thái, DFA nhỏ nhất cần hai mũ n.'),
-    (166.7, 'Nên chỉ dựng các tập tới được từ trạng thái đầu.'),
+    (172.9, 'Nên chỉ dựng các tập tới được từ trạng thái đầu.'),
 ])
 
 
