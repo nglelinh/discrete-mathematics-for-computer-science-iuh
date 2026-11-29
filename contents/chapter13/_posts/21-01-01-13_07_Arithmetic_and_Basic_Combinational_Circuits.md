@@ -233,6 +233,14 @@ Biểu thức này tương đương với $$C_{out} = AB + (A \oplus B)C_{in}$$,
 
 </div>
 
+### Video ngắn: Bộ cộng đầy đủ (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/full-adder.mp4"></video>
+</div>
+
+Video dài 3 phút 6 giây (chưa có lời dẫn): bảng chân trị 8 hàng, biểu thức $$S = A \oplus B \oplus C_{in}$$ và $$C_{out} = AB + (A \oplus B)C_{in}$$, rồi ghép hai half adder với một cổng OR.
+
 ## Bộ cộng lan truyền nhớ (ripple-carry) — cộng $$n$$ bit
 
 ### Cấu trúc
