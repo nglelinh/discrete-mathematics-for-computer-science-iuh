@@ -100,7 +100,7 @@ def main():
         d = d_of(reel)
         for i, (t, x) in enumerate(REELS[reel][3]):
             wav = os.path.join(d, f"gm_{i:02d}.wav")
-            dur, model = vg.synth_segment(x, wav, models=("gemini-3.8-flash-tts",))
+            dur, model = vg.synth_segment(x, wav)
             print(f"  gm {i} {dur:.2f}s [{model}]", flush=True)
 
 

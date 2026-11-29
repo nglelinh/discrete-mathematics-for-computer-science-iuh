@@ -230,3 +230,16 @@ REELS['pigeon-adv'] = ('pigeon_adv.py', 'PigeonAdv', 'pigeonhole-advanced.mp4', 
     (118.35, 'Erdős Szekeres: dãy mười số khác nhau luôn có dãy con tăng hoặc giảm dài bốn. Gán mỗi số một nhãn: độ dài dãy tăng và giảm dài nhất kết thúc tại đó. Mười nhãn đôi một khác nhau. Nếu mọi độ dài không quá ba thì chỉ có chín nhãn, vô lý.'),
     (156.7, 'Mẹo: bồ câu nhiều hơn chuồng thì va chạm chắc chắn xảy ra.'),
 ])
+
+
+REELS['nonhom'] = ('nonhom.py', 'NonHom', 'nonhomogeneous-recurrence.mp4', [
+    (0.4, 'Hệ thức truy hồi không thuần nhất: thêm một số hạng f n vào vế phải.'),
+    (7.12, 'Nguyên lý chồng chất: nghiệm tổng quát bằng h n cộng p n. Trong đó h n là nghiệm tổng quát của phần thuần nhất, bỏ f n đi, còn p n là một nghiệm riêng bất kỳ của hệ thức đầy đủ. Vì hiệu của hai nghiệm đầy đủ thì f n bị triệt tiêu.'),
+    (26.77, 'Trường hợp f n là hằng số. A n bằng hai A n trừ một, cộng ba, A không bằng một. Phần thuần nhất cho h n bằng A nhân hai mũ n. Đoán p n bằng C: C bằng hai C cộng ba, nên C bằng âm ba. Điều kiện đầu cho A bằng bốn, vậy A n bằng bốn nhân hai mũ n trừ ba. Tháp Hà Nội cũng thế, H n bằng hai mũ n trừ một.'),
+    (52.77, 'Khi f n là đa thức bậc nhất, đoán p n bằng B n cộng C. Thay vào rồi so hệ số: B bằng âm một, C bằng âm hai. Với A không bằng không, ta được A bằng hai, và A n bằng hai mũ n cộng một, trừ n, trừ hai.'),
+    (77.25, 'Khi f n là hàm mũ, đoán cùng cơ số. A n bằng ba A n trừ một cộng hai mũ n. Đoán p n bằng D nhân hai mũ n, chia hai vế cho hai mũ n trừ một, được D bằng âm hai. Điều kiện đầu cho A bằng ba, vậy A n bằng ba mũ n cộng một, trừ hai mũ n cộng một.'),
+    (97.43, 'Trường hợp cộng hưởng. A n bằng hai A n trừ một cộng hai mũ n. Phần thuần nhất đã có hai mũ n, nên thử D nhân hai mũ n sẽ thành không bằng hai mũ n, sai. Cách sửa: nhân thêm n, p n bằng D n hai mũ n. Thay vào được D bằng một, và A n bằng n cộng một, nhân hai mũ n.'),
+    (125.25, 'Hệ thức bậc hai: X n bằng hai X n trừ một, trừ X n trừ hai, cộng ba mũ n. Phương trình đặc trưng có nghiệm kép r bằng một, nên h n bằng A cộng B n. Ba không là nghiệm đặc trưng, đoán D nhân ba mũ n, được D bằng chín phần bốn. Rồi dùng hai điều kiện đầu để tìm A và B.'),
+    (148.28, 'Cách đoán p n theo f n: dạng đoán trùng với nghiệm thuần nhất thì nhân thêm n, hoặc n bình phương nếu nghiệm kép.'),
+    (163.03, 'Bốn bước: tìm h n, đoán p n, cộng lại, rồi dùng điều kiện đầu.'),
+])
