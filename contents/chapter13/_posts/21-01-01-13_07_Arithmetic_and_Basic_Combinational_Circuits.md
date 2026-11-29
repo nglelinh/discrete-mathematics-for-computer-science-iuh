@@ -325,6 +325,14 @@ Quan sát bộ cộng 4 bit gồm bốn full adder nối tiếp: theo dõi bit n
 </div>
 <script src="{{ '/public/js/explainers/logic-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Bộ cộng lan truyền nhớ (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ripple-carry-adder.mp4"></video>
+</div>
+
+Video dài 3 phút 2 giây (chưa có lời dẫn): bốn full adder mắc nối tiếp, ví dụ $$1011_2 + 0110_2 = 10001_2$$, độ trễ $$t_{\mathrm{RCA}} \approx n \cdot t_{FA}$$, và phép trừ nhờ số bù 2 (đảo $$B$$, đặt $$C_0 = 1$$).
+
 ## Mạch nhân — tích riêng phần và mạch mảng
 
 ### Ý tưởng
