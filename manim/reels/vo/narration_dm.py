@@ -256,3 +256,43 @@ REELS['perm-comb'] = ('perm_comb.py', 'PermComb', 'permutations-combinations.mp4
     (135.3, 'Lấy hai phần tử từ A, B, C, có bốn kiểu đếm. Có thứ tự, không lặp: sáu. Có thứ tự, có lặp: ba bình phương, chín. Không thứ tự, không lặp: C ba chọn hai, ba. Không thứ tự, có lặp: C bốn chọn hai, sáu. Tổng quát: n giai thừa chia n trừ k giai thừa, n mũ k, C n k, và C n cộng k trừ một chọn k.'),
     (160.07, 'Đố nhanh, dùng công thức nào? Mã PIN bốn chữ số: có thứ tự, có lặp, mười mũ bốn. Chọn hai món từ năm món: C năm chọn hai, mười. Xếp ba trong năm bạn vào ba ghế: P năm ba, sáu mươi. Mua ba ly trà sữa từ bốn vị, được trùng: C sáu chọn ba, hai mươi. Đó chính là bài toán sao và vạch.'),
 ])
+
+
+REELS['qm'] = ('qm.py', 'Qm', 'quine-mccluskey.mp4', [
+    (0.4, 'Rút gọn hàm Boole bằng phương pháp bảng Quine McCluskey.'),
+    (5.0, 'Đề bài: F a b c d bằng tổng các minterm không, hai, ba, năm, bảy, tám, mười, mười một, mười ba, mười lăm. Mười minterm, mỗi cái là tích của bốn literal. Ta chỉ cần một phép biến đổi: hai mã khác đúng một bit thì dán được, bit khác nhau thay bằng dấu gạch.'),
+    (21.55, 'Bước một: nhóm các minterm theo số bit một trong mã của nó. Chỉ hai nhóm kề nhau mới có thể khác đúng một bit.'),
+    (33.4, 'Bước hai: dán các cặp. Không là không không không không, hai là không không một không, khác đúng một bit, ra không không gạch không. Mã nào đã tham gia dán thì đánh dấu tích. Được mười ba cặp, và cả mười minterm đều có tích. Còn hai và năm khác nhau ba bit, nên không dán.'),
+    (71.3, 'Bước ba: dán tiếp. Chỉ dán khi dấu gạch nằm cùng vị trí, và phần còn lại khác đúng một bit. Không không gạch không và không không một gạch có dấu gạch lệch chỗ, không dán được. Cuối cùng còn bốn mã bốn ô, không dán thêm được nữa, nên dừng.'),
+    (95.95, 'Các mã không có dấu tích là nguyên nhân nguyên tố. Đọc mã: một là biến, không là biến có gạch, dấu gạch là bỏ biến đó.'),
+    (112.7, 'Bước bốn: lập bảng phủ. Hàng là nguyên nhân nguyên tố, cột là minterm.'),
+    (120.65, 'Tìm cột chỉ có đúng một dấu nhân, hạng đó là bắt buộc. Hai hạng cốt yếu đã phủ không, hai, năm, bảy, tám, mười, mười ba, mười lăm. Còn lại cột ba và mười một. Hạng b gạch c và hạng c d đều phủ cả hai, cùng hai literal, chọn hạng nào cũng được.'),
+    (146.1, 'Kết quả: ba hạng, sáu literal, thay cho mười minterm mỗi cái bốn literal. Không thể chỉ dùng hai hạng, vì hai hạng cốt yếu chưa phủ ba và mười một. Kiểm tra lại trên đủ mười sáu hàng của bảng chân trị: khớp.'),
+    (164.15, 'Nếu có tổ hợp không quan tâm thì sao? Đó là tổ hợp đầu vào không bao giờ xảy ra, nên đầu ra thế nào cũng được. Ở phần một, coi chúng như minterm để dán. Ở phần hai, không mở cột cho chúng, nên không bắt buộc phải phủ.'),
+    (179.6, 'Máy tính làm được với nhiều biến. Khi bảng phủ lớn, bước năm là bài toán phủ tập, NP khó, nên thực tế dùng heuristic như Espresso.'),
+])
+
+
+REELS['relations'] = ('relations.py', 'Relations', 'equivalence-partial-order.mp4', [
+    (0.4, 'Quan hệ tương đương và thứ tự: một bên gom nhóm, một bên sắp xếp.'),
+    (6.25, 'Quan hệ tương đương cần ba tính chất: phản xạ, đối xứng và bắc cầu. Ví dụ, a tương đương b khi a trừ b chia hết cho ba.'),
+    (20.85, 'Xét các số từ không đến mười một, đồng dư modulo ba. Nối các số có cùng số dư khi chia cho ba, ta được ba lớp tương đương: rời nhau, hợp lại đúng bằng cả tập. Đó là một phân hoạch, tập thương gồm ba lớp. Định lý: quan hệ tương đương chính là phân hoạch. Gặp trong bucket của hash table và Union Find.'),
+    (48.7, 'Thứ tự bộ phận: đổi một tính chất. Đối xứng thay bằng phản đối xứng, nghĩa là hai phần tử khác nhau không thể đi vòng về nhau.'),
+    (68.15, 'Ước của mười hai với quan hệ chia hết. Có mười tám cặp a chia hết b. Bước một, bỏ sáu vòng phản xạ. Bước hai, bỏ năm cạnh suy ra được nhờ bắc cầu, như một tới bốn vì đã có một tới hai tới bốn. Bước ba, vẽ phần tử lớn hơn ở trên, bỏ đầu mũi tên. Sơ đồ Hasse chỉ còn bảy cạnh.'),
+    (94.0, 'Đọc sơ đồ Hasse: a chia hết b khi đi được từ a lên b. Bốn và sáu không ai chia hết ai, không so sánh được, nên là thứ tự bộ phận chứ không toàn phần. Một là nhỏ nhất, mười hai là lớn nhất. Xét riêng hai, ba, bốn, sáu: tối tiểu là hai và ba, tối đại là bốn và sáu, không có nhỏ nhất hay lớn nhất.'),
+    (113.75, 'Ước của ba mươi: ba mươi bằng hai nhân ba nhân năm, mỗi ước chọn có hoặc không từng thừa số. Đổi hai thành a, ba thành b, năm thành c: ước của ba mươi có cùng sơ đồ Hasse với tập các tập con của a, b, c. Hai poset đẳng cấu: chia hết tương ứng bao hàm.'),
+    (132.05, 'So sánh: chỉ khác nhau ở một tính chất, nhưng một bên gom nhóm, một bên xếp thứ bậc.'),
+])
+
+
+REELS['rsa-dh'] = ('rsa_dh.py', 'Rsa', 'rsa-diffie-hellman.mp4', [
+    (0.4, 'Mật mã khóa công khai: hai người chưa từng gặp nhau, làm sao giữ bí mật?'),
+    (7.6, 'Diffie Hellman, hãy hình dung trộn sơn. Hai bên thống nhất công khai một màu vàng. Mỗi người trộn màu chung với màu bí mật của mình, rồi gửi hỗn hợp cho nhau. Sau đó trộn thêm màu bí mật vào. Cả hai đều có vàng, đỏ và xanh, còn Eve không thể tách màu ra khỏi hỗn hợp.'),
+    (31.42, 'Với số thật: công khai p bằng hai mươi ba, g bằng năm. Alice chọn bí mật sáu, gửi tám. Bob chọn mười lăm, gửi mười chín. Cả hai ra cùng khóa K bằng hai, vì năm mũ sáu, mũ mười lăm, bằng năm mũ mười lăm, mũ sáu. Eve muốn tìm số bí mật thì phải giải bài toán logarit rời rạc, với p cỡ sáu trăm chữ số là bất khả thi.'),
+    (63.32, 'RSA: tạo khóa. Chọn hai số nguyên tố, sáu mươi mốt và năm mươi ba. Nhân lại được n bằng ba nghìn hai trăm ba mươi ba. Phi của n là sáu mươi nhân năm mươi hai, ba nghìn một trăm hai mươi. Chọn e bằng mười bảy. Khóa công khai là n và e, khóa bí mật là d.'),
+    (88.2, 'Tìm d bằng thuật toán Euclid mở rộng. Số dư một nghĩa là ước chung lớn nhất bằng một, rồi thế ngược từ dưới lên. Ta được âm ba trăm sáu mươi bảy nhân mười bảy, đồng dư một modulo ba nghìn một trăm hai mươi. Vậy d bằng hai nghìn bảy trăm năm mươi ba. Kiểm tra: mười bảy nhân d, bằng mười lăm nhân ba nghìn một trăm hai mươi, cộng một.'),
+    (115.7, 'Mã hóa: thông điệp M bằng một trăm hai mươi ba. Mười bảy bằng mười sáu cộng một, nên chỉ cần bốn lần bình phương và một lần nhân, mỗi bước lấy dư cho ba nghìn hai trăm ba mươi ba. Kết quả C bằng tám trăm năm mươi lăm. Ai cũng mã hóa được, vì n và e công khai.'),
+    (139.67, 'Giải mã: lấy C mũ d modulo n, ra lại một trăm hai mươi ba. Vì sao lấy lại đúng M? Vì e nhân d bằng một cộng bội của phi n, và theo định lý Euler, M mũ phi n đồng dư một. Tính nhanh bằng bình phương liên tiếp, thay vì hơn hai nghìn lần nhân.'),
+    (166.63, 'RSA an toàn đến đâu? Kẻ tấn công biết n và e. Nếu phân tích được n bằng sáu mươi mốt nhân năm mươi ba thì tính ngay được phi n và d. Số nhỏ thì phân tích trong tích tắc, còn thực tế n dài hai nghìn không trăm bốn mươi tám bit, chưa ai biết cách phân tích nhanh.'),
+    (188.83, 'Tóm lại: HTTPS dùng cả hai, thỏa thuận khóa phiên rồi mã hóa đối xứng cho nhanh.'),
+])
