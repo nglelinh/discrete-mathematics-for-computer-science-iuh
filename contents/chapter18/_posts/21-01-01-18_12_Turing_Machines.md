@@ -68,6 +68,14 @@ với hàm chuyển $$\delta:(Q\setminus\{q_A,q_R\})\times\Gamma\to Q\times\Gamm
 
 Theo luận đề Church–Turing, khái niệm trực giác về “thuật toán tính toán hiệu quả” tương đương với khả năng thực thi trên một máy Turing (hoặc bất kỳ mô hình tính toán tương đương nào).
 
+### Video ngắn: Máy Turing cộng 1 vào 1011 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/turing-increment.mp4"></video>
+</div>
+
+Video dài 2 phút 47 giây (thuyết minh sẽ được thêm sau): máy Turing cộng 1 vào 1011 trên băng; q_right đi tìm ô trống, q_carry đổi 1 thành 0 rồi viết 1 khi gặp 0, ra 1100 (11 + 1 = 12).
+
 ### Minh họa máy Turing: băng, đầu đọc và trạng thái
 
 Chạy thử máy Turing từng bước để xem quá trình đọc ký hiệu, ghi đè, dịch chuyển đầu đọc và chuyển trạng thái trên các ví dụ: cộng 1 nhị phân, nhận dạng $$0^n1^n$$ và phép cộng đơn phân:
