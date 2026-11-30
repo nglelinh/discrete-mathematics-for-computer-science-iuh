@@ -187,8 +187,10 @@ def truth_table(headers, rows, col_w=0.85, row_h=0.52, head_color=GOLD, font_siz
 
 def highlight_row(table, i, color=GOLD):
     n_cols = len(table.headers)
-    y = table.top - (i + 1.5) * table.row_h
-    x = 0
+    # table.top is the local value from construction; after move_to, use the box.
+    top = table.box.get_top()[1]
+    y = top - (i + 1.5) * table.row_h
+    x = table.box.get_center()[0]
     r = Rectangle(
         width=n_cols * table.col_w - 0.06,
         height=table.row_h - 0.06,

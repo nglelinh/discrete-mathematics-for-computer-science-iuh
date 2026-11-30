@@ -75,6 +75,14 @@ C_4 = G_3 + P_3 G_2 + P_3 P_2 G_1 + P_3 P_2 P_1 G_0 + P_3 P_2 P_1 P_0 C_0.
 $$
 Thay $$G = (0,0,1,0)$$ và $$P = (1,1,0,1)$$: số hạng $$P_3 P_2 G_1 = 1\cdot 1\cdot 1 = 1 \implies C_4 = 1$$ ngay sau **2 tầng cổng**!
 
+### Video ngắn: Bộ cộng tính trước nhớ (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/carry-lookahead.mp4"></video>
+</div>
+
+Video dài 3 phút 7 giây (chưa có lời dẫn): tín hiệu $$G_i = A_i B_i$$, $$P_i = A_i \oplus B_i$$, công thức $$C_4$$, và ví dụ $$1011_2 + 0110_2$$ cho $$C_4 = P_3 P_2 G_1 = 1$$ sau hai tầng cổng.
+
 ### Giải thích: Kiến trúc phân cấp 4 bước xây dựng Bộ Số học Logic (ALU)
 #### Bước 1: Tách nhỏ phép cộng nhiều bit thành bài toán 1-bit (Full Adder)
 Mọi cột nhị phân đều làm đúng một phép cộng 3 bit giống hệt nhau: $$A_i + B_i + C_i$$.
