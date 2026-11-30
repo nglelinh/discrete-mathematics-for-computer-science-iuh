@@ -195,6 +195,14 @@ def warshall(M):
 
 <p class="textbook-figure-caption" data-figure="5.24">Thuật toán Warshall tính bao đóng bắc cầu trên ma trận kề, trả lời bài toán liên thông (reachability) giữa mọi cặp đỉnh.</p>
 
+### Video ngắn: Thuật toán Warshall trên đồ thị 4 đỉnh (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/warshall-closure.mp4"></video>
+</div>
+
+Video dài 2 phút 53 giây (thuyết minh sẽ được thêm sau): bốn chuyến bay thẳng trên đồ thị 1–4; Warshall lần lượt cho từng đỉnh làm điểm quá cảnh, thêm các cặp mới vào ma trận, ra bao đóng bắc cầu.
+
 ### Giải thích: Chạy tay thuật toán Warshall từng bước $$W^{(0)} \to W^{(4)}$$ trên đồ thị 4 đỉnh
 
 Xét $$A = \{1, 2, 3, 4\}$$ và quan hệ $$R = \{(1,2), (2,3), (3,4), (4,2)\}$$ (đỉnh `1` đi vào chu trình `2 → 3 → 4 → 2`).

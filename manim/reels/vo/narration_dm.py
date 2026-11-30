@@ -322,5 +322,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('topo-sort', 'topo_sort', 'topo_sort.py', 'KahnTopo', 'topo-sort-kahn.mp4'),
            ('twos-complement', 'twos_complement', 'twos_complement.py', 'TwosComplement', 'twos-complement.mp4'),
            ('nfa-acceptance', 'nfa_acceptance', 'nfa_acceptance.py', 'NfaAcceptance', 'nfa-acceptance.mp4'),
-           ('turing-increment', 'turing_increment', 'turing_increment.py', 'TuringIncrement', 'turing-increment.mp4')]:
+           ('turing-increment', 'turing_increment', 'turing_increment.py', 'TuringIncrement', 'turing-increment.mp4'),
+           ('warshall-closure', 'warshall', 'warshall.py', 'WarshallClosure', 'warshall-closure.mp4')]:
     _circuit(*_a)
