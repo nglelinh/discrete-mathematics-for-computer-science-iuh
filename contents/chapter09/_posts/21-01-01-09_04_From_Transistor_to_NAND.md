@@ -88,6 +88,14 @@ Phép cộng hai bit đơn $$a$$ và $$b$$ hoàn toàn là một bài toán logi
 
 Mạch **full-adder** (mạch cộng đầy đủ) bổ sung thêm đầu vào carry-in từ cột bit đứng trước; ghép nối tiếp tám full-adder tạo thành **bộ cộng 8-bit** có bit nhớ lan truyền dọc theo chuỗi. Do thời gian lan truyền tăng theo số bit, CPU 64-bit cần các kỹ thuật thiết kế mạch tiên tiến hơn thay vì cộng nối tiếp đơn thuần. Trong video so sánh [ngôn ngữ C với mã máy](https://www.youtube.com/watch?v=yOyaJXpAYZQ), Ben Eater chỉ rõ một vòng `for` ở bậc cao thực chất được dịch thành chuỗi thao tác tăng program counter, nạp dữ liệu (load), cộng (add) và lưu lại (store) lặp đi lặp lại trên mạch thật theo từng opcode.
 
+### Video ngắn: Từ NAND đến bộ cộng 2-bit (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/nand-to-adder.mp4"></video>
+</div>
+
+Video dài 2 phút 51 giây (chưa có lời dẫn): từ công tắc (transistor) và cổng NAND, dựng half adder chỉ bằng NAND, rồi chạy tay $$3+2=5$$ ($$11_2+10_2$$) trên bộ cộng 2-bit, cuối cùng thoáng qua chuỗi 8-bit.
+
 <div data-demo="logic-gates-builder"></div>
 
 <script src="{{ '/public/js/logic-gates-builder.js' | relative_url }}"></script>
