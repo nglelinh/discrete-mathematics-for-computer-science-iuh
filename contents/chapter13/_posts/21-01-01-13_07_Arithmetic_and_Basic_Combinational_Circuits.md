@@ -389,6 +389,14 @@ $$
 - Số bộ cộng: bậc $$\Theta(n^2)$$ trong mạch mảng cổ điển.
 - Độ rộng kết quả: $$2n$$ bit (đối với số nguyên không dấu).
 
+### Video ngắn: Mạch nhân mảng 2×2 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/array-multiplier.mp4"></video>
+</div>
+
+Video dài 2 phút 56 giây (chưa có lời dẫn): tích riêng phần bằng cổng AND, sơ đồ bốn AND và hai half adder, ví dụ $$11_2 \times 11_2 = 1001_2 = 9$$.
+
 ## Các mạch tổ hợp cơ bản khác
 
 ### Bộ chọn kênh (Multiplexer — MUX) 2-to-1
