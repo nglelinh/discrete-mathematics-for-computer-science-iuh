@@ -319,5 +319,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('majority-adder', 'majority_adder', 'majority_adder.py', 'MajorityAdder', 'majority-adder.mp4'),
            ('nand-adder', 'nand_to_adder', 'nand_to_adder.py', 'NandToAdder', 'nand-to-adder.mp4'),
            ('dfa-acceptance', 'dfa_acceptance', 'dfa_acceptance.py', 'DfaAcceptance', 'dfa-acceptance.mp4'),
-           ('topo-sort', 'topo_sort', 'topo_sort.py', 'KahnTopo', 'topo-sort-kahn.mp4')]:
+           ('topo-sort', 'topo_sort', 'topo_sort.py', 'KahnTopo', 'topo-sort-kahn.mp4'),
+           ('twos-complement', 'twos_complement', 'twos_complement.py', 'TwosComplement', 'twos-complement.mp4')]:
     _circuit(*_a)

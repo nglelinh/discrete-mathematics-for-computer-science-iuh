@@ -124,6 +124,14 @@ Tương tự bài endianness, cần tách hai lớp: **(1)** dãy bit vật lý 
 
 ---
 
+### Video ngắn: Bù hai 4 bit và khoảnh khắc Y2038 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/twos-complement.mp4"></video>
+</div>
+
+Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): vòng 16 mẫu bit, 0111 cộng 1 thành −8, lấy số đối của 5, rồi tính 6 − 5 chỉ bằng mạch cộng.
+
 ### Minh họa bù hai, cộng có nhớ và Y2038
 
 Nhấn vào từng bit để xem giá trị bù hai (bit đầu có trọng số âm), cách lấy số đối bằng “đảo bit + 1”, phép cộng từng cột gây tràn số, và kéo thanh trượt qua ngưỡng $$2^{31}-1$$ của Unix time.
