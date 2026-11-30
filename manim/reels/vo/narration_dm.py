@@ -261,15 +261,15 @@ REELS['perm-comb'] = ('perm_comb.py', 'PermComb', 'permutations-combinations.mp4
 REELS['qm'] = ('qm.py', 'Qm', 'quine-mccluskey.mp4', [
     (0.4, 'Rút gọn hàm Boole bằng phương pháp bảng Quine McCluskey.'),
     (5.0, 'Đề bài: F a b c d bằng tổng các minterm không, hai, ba, năm, bảy, tám, mười, mười một, mười ba, mười lăm. Mười minterm, mỗi cái là tích của bốn literal. Ta chỉ cần một phép biến đổi: hai mã khác đúng một bit thì dán được, bit khác nhau thay bằng dấu gạch.'),
-    (21.55, 'Bước một: nhóm các minterm theo số bit một trong mã của nó. Chỉ hai nhóm kề nhau mới có thể khác đúng một bit.'),
-    (33.4, 'Bước hai: dán các cặp. Không là không không không không, hai là không không một không, khác đúng một bit, ra không không gạch không. Mã nào đã tham gia dán thì đánh dấu tích. Được mười ba cặp, và cả mười minterm đều có tích. Còn hai và năm khác nhau ba bit, nên không dán.'),
-    (71.3, 'Bước ba: dán tiếp. Chỉ dán khi dấu gạch nằm cùng vị trí, và phần còn lại khác đúng một bit. Không không gạch không và không không một gạch có dấu gạch lệch chỗ, không dán được. Cuối cùng còn bốn mã bốn ô, không dán thêm được nữa, nên dừng.'),
-    (95.95, 'Các mã không có dấu tích là nguyên nhân nguyên tố. Đọc mã: một là biến, không là biến có gạch, dấu gạch là bỏ biến đó.'),
-    (112.7, 'Bước bốn: lập bảng phủ. Hàng là nguyên nhân nguyên tố, cột là minterm.'),
-    (120.65, 'Tìm cột chỉ có đúng một dấu nhân, hạng đó là bắt buộc. Hai hạng cốt yếu đã phủ không, hai, năm, bảy, tám, mười, mười ba, mười lăm. Còn lại cột ba và mười một. Hạng b gạch c và hạng c d đều phủ cả hai, cùng hai literal, chọn hạng nào cũng được.'),
-    (146.1, 'Kết quả: ba hạng, sáu literal, thay cho mười minterm mỗi cái bốn literal. Không thể chỉ dùng hai hạng, vì hai hạng cốt yếu chưa phủ ba và mười một. Kiểm tra lại trên đủ mười sáu hàng của bảng chân trị: khớp.'),
-    (164.15, 'Nếu có tổ hợp không quan tâm thì sao? Đó là tổ hợp đầu vào không bao giờ xảy ra, nên đầu ra thế nào cũng được. Ở phần một, coi chúng như minterm để dán. Ở phần hai, không mở cột cho chúng, nên không bắt buộc phải phủ.'),
-    (179.6, 'Máy tính làm được với nhiều biến. Khi bảng phủ lớn, bước năm là bài toán phủ tập, NP khó, nên thực tế dùng heuristic như Espresso.'),
+    (26.65, 'Bước một: nhóm các minterm theo số bit một trong mã của nó. Chỉ hai nhóm kề nhau mới có thể khác đúng một bit.'),
+    (38.5, 'Bước hai: dán các cặp. Không là không không không không, hai là không không một không, khác đúng một bit, ra không không gạch không. Mã nào đã tham gia dán thì đánh dấu tích. Được mười ba cặp, và cả mười minterm đều có tích. Còn hai và năm khác nhau ba bit, nên không dán.'),
+    (76.4, 'Bước ba: dán tiếp. Chỉ dán khi dấu gạch nằm cùng vị trí, và phần còn lại khác đúng một bit. Không không gạch không và không không một gạch có dấu gạch lệch chỗ, không dán được. Cuối cùng còn bốn mã bốn ô, không dán thêm được nữa, nên dừng.'),
+    (101.05, 'Các mã không có dấu tích là nguyên nhân nguyên tố. Đọc mã: một là biến, không là biến có gạch, dấu gạch là bỏ biến đó.'),
+    (117.8, 'Bước bốn: lập bảng phủ. Hàng là nguyên nhân nguyên tố, cột là minterm.'),
+    (125.75, 'Tìm cột chỉ có đúng một dấu nhân, hạng đó là bắt buộc. Hai hạng cốt yếu đã phủ không, hai, năm, bảy, tám, mười, mười ba, mười lăm. Còn lại cột ba và mười một. Hạng b gạch c và hạng c d đều phủ cả hai, cùng hai literal, chọn hạng nào cũng được.'),
+    (151.2, 'Kết quả: ba hạng, sáu literal, thay cho mười minterm mỗi cái bốn literal. Không thể chỉ dùng hai hạng, vì hai hạng cốt yếu chưa phủ ba và mười một. Kiểm tra lại trên đủ mười sáu hàng của bảng chân trị: khớp.'),
+    (169.25, 'Nếu có tổ hợp không quan tâm thì sao? Đó là tổ hợp đầu vào không bao giờ xảy ra, nên đầu ra thế nào cũng được. Ở phần một, coi chúng như minterm để dán. Ở phần hai, không mở cột cho chúng, nên không bắt buộc phải phủ.'),
+    (184.7, 'Máy tính làm được với nhiều biến. Khi bảng phủ lớn, bước năm là bài toán phủ tập, NP khó, nên thực tế dùng heuristic như Espresso.'),
 ])
 
 
