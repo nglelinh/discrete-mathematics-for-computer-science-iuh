@@ -274,6 +274,14 @@ $$
 
 </div>
 
+### Video ngắn: Hàm đa số và bit nhớ full adder (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/majority-adder.mp4"></video>
+</div>
+
+Video dài 2 phút 50 giây (chưa có lời dẫn): mô phỏng hàm đa số như bỏ phiếu ba người, rồi đổi tên ngõ vào để thấy đó chính là $$C_{out}$$ của full adder; nửa cộng $$s=x\oplus y$$, $$c=xy$$ được xem ngắn ở cuối.
+
 ### Vai trò của tối thiểu hóa
 
 Xét hai biểu thức có cùng bảng chân trị:
