@@ -280,8 +280,8 @@ REELS['relations'] = ('relations.py', 'Relations', 'equivalence-partial-order.mp
     (48.7, 'Thứ tự bộ phận: đổi một tính chất. Đối xứng thay bằng phản đối xứng, nghĩa là hai phần tử khác nhau không thể đi vòng về nhau.'),
     (68.15, 'Ước của mười hai với quan hệ chia hết. Có mười tám cặp a chia hết b. Bước một, bỏ sáu vòng phản xạ. Bước hai, bỏ năm cạnh suy ra được nhờ bắc cầu, như một tới bốn vì đã có một tới hai tới bốn. Bước ba, vẽ phần tử lớn hơn ở trên, bỏ đầu mũi tên. Sơ đồ Hasse chỉ còn bảy cạnh.'),
     (94.0, 'Đọc sơ đồ Hasse: a chia hết b khi đi được từ a lên b. Bốn và sáu không ai chia hết ai, không so sánh được, nên là thứ tự bộ phận chứ không toàn phần. Một là nhỏ nhất, mười hai là lớn nhất. Xét riêng hai, ba, bốn, sáu: tối tiểu là hai và ba, tối đại là bốn và sáu, không có nhỏ nhất hay lớn nhất.'),
-    (113.75, 'Ước của ba mươi: ba mươi bằng hai nhân ba nhân năm, mỗi ước chọn có hoặc không từng thừa số. Đổi hai thành a, ba thành b, năm thành c: ước của ba mươi có cùng sơ đồ Hasse với tập các tập con của a, b, c. Hai poset đẳng cấu: chia hết tương ứng bao hàm.'),
-    (132.05, 'So sánh: chỉ khác nhau ở một tính chất, nhưng một bên gom nhóm, một bên xếp thứ bậc.'),
+    (121.15, 'Ước của ba mươi: ba mươi bằng hai nhân ba nhân năm, mỗi ước chọn có hoặc không từng thừa số. Đổi hai thành a, ba thành b, năm thành c: ước của ba mươi có cùng sơ đồ Hasse với tập các tập con của a, b, c. Hai poset đẳng cấu: chia hết tương ứng bao hàm.'),
+    (139.45, 'So sánh: chỉ khác nhau ở một tính chất, nhưng một bên gom nhóm, một bên xếp thứ bậc.'),
 ])
 
 
