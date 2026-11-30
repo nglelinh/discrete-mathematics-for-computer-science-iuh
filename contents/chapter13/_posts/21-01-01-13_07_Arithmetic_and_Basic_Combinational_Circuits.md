@@ -458,6 +458,14 @@ $$
 
 **Ứng dụng:** chọn thanh ghi trong tập thanh ghi, giải mã mã lệnh (opcode) và xây dựng bộ nhớ ROM đơn giản.
 
+### Video ngắn: Bộ giải mã 2-to-4 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/decoder-2to4.mp4"></video>
+</div>
+
+Video dài 2 phút 59 giây (chưa có lời dẫn): bốn minterm, bảng chân trị one-hot, sơ đồ hai NOT và bốn AND, ví dụ $$A_1 A_0 = 10_2$$ chỉ bật $$Y_2$$.
+
 ### Bộ so sánh (Comparator) 1-bit
 
 | Đầu ra | Biểu thức |
