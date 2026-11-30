@@ -296,3 +296,26 @@ REELS['rsa-dh'] = ('rsa_dh.py', 'Rsa', 'rsa-diffie-hellman.mp4', [
     (166.63, 'RSA an toàn đến đâu? Kẻ tấn công biết n và e. Nếu phân tích được n bằng sáu mươi mốt nhân năm mươi ba thì tính ngay được phi n và d. Số nhỏ thì phân tích trong tích tắc, còn thực tế n dài hai nghìn không trăm bốn mươi tám bit, chưa ai biết cách phân tích nhanh.'),
     (188.83, 'Tóm lại: HTTPS dùng cả hai, thỏa thuận khóa phiên rồi mã hóa đối xứng cho nhanh.'),
 ])
+
+
+# ---- reel mạch số 13-07 (mô phỏng) và các bài logic: lời dẫn + mốc nằm ở manim/reels/vo_scripts_*.py (BEATS) ----
+def _circuit(key, mod, scene_file, scene, video):
+    import importlib.util, os
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'vo_scripts_%s.py' % mod)
+    s = importlib.util.spec_from_file_location('vs_' + mod, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    REELS[key] = (scene_file, scene, video, [(b[0], b[2]) for b in m.BEATS])
+
+
+for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adder.mp4'),
+           ('full-adder', 'full_adder', 'full_adder.py', 'FullAdder', 'full-adder.mp4'),
+           ('ripple-carry', 'ripple_carry', 'ripple_carry.py', 'RippleCarry', 'ripple-carry-adder.mp4'),
+           ('carry-lookahead', 'carry_lookahead', 'carry_lookahead.py', 'CarryLookahead', 'carry-lookahead.mp4'),
+           ('array-multiplier', 'array_multiplier', 'array_multiplier.py', 'ArrayMultiplier', 'array-multiplier.mp4'),
+           ('mux', 'mux', 'mux.py', 'Mux', 'mux-2to1.mp4'),
+           ('decoder', 'decoder', 'decoder.py', 'Decoder', 'decoder-2to4.mp4'),
+           ('comparator', 'comparator', 'comparator.py', 'Comparator', 'comparator-1bit.mp4'),
+           ('basic-gates', 'basic_gates', 'basic_logic_gates.py', 'BasicLogicGates', 'basic-logic-gates.mp4'),
+           ('ha-sum-sop', 'half_adder_sum_sop', 'half_adder_sum_sop.py', 'HalfAdderSumSOP', 'half-adder-sum-sop.mp4'),
+           ('majority-adder', 'majority_adder', 'majority_adder.py', 'MajorityAdder', 'majority-adder.mp4'),
+           ('nand-adder', 'nand_to_adder', 'nand_to_adder.py', 'NandToAdder', 'nand-to-adder.mp4')]:
+    _circuit(*_a)
