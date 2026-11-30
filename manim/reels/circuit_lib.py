@@ -227,3 +227,222 @@ def set_stroke_tree(mob, color, width=None):
         mob.set_stroke(width=width)
     for sm in mob.submobjects:
         set_stroke_tree(sm, color, width)
+
+
+# ---------- Mô phỏng tín hiệu trên mạch ----------
+GLOW = "#ffe566"  # chấm 1, sáng hơn GOLD
+BADGE_R = 0.17
+
+
+def bit_badge(v, size=20):
+    """Huy hiệu 0/1 nhỏ, gắn lên dây."""
+    col = bit_color(v)
+    circ = Circle(
+        radius=BADGE_R, color=col, stroke_width=2.2,
+        fill_color="#0e0e10", fill_opacity=0.9,
+    )
+    t = Text(str(int(v)), font=FONT, font_size=size, color=col, weight=BOLD)
+    return VGroup(circ, t)
+
+
+def polyline(*pts, color=DIM):
+    """Một đường gãy (một VMobject) để chạy chấm dọc dây."""
+    pts = [np.array(p, dtype=float) for p in pts]
+    return VMobject(color=color, stroke_width=WIRE_W).set_points_as_corners(pts)
+
+
+def junction(pos, color=WHITE, r=0.06):
+    return Dot(pos, radius=r, color=color)
+
+
+def style_tree(mob, stroke=None, width=None, fill=None, fill_opacity=None):
+    if stroke is not None or width is not None:
+        kwargs = {}
+        if stroke is not None:
+            kwargs["color"] = stroke
+        if width is not None:
+            kwargs["width"] = width
+        mob.set_stroke(**kwargs) if kwargs else None
+        if stroke is not None:
+            mob.set_color(stroke)
+    if fill is not None or fill_opacity is not None:
+        mob.set_fill(
+            color=fill if fill is not None else mob.get_color(),
+            opacity=0 if fill_opacity is None else fill_opacity,
+        )
+    for sm in mob.submobjects:
+        style_tree(sm, stroke=stroke, width=width, fill=fill, fill_opacity=fill_opacity)
+
+
+def travel(scene, path, value, rt=0.7, badge=None, badge_at=0.6, badge_nudge=None):
+    """Chấm sáng chạy dọc dây (cả bit 0 lẫn 1), rồi tô màu dây theo giá trị.
+
+    path: một VMobject (Line, elbow, polyline). Không dùng VGroup.
+    badge: nếu truyền một list/dict holder, huy hiệu 0/1 được gắn/cập nhật trên dây.
+           holder[0] là mobject hiện tại (hoặc None).
+    """
+    v = int(value)
+    col = bit_color(v)
+    glow = Dot(radius=0.10, color=col)
+    glow.set_fill(col, 1)
+    glow.move_to(path.point_from_proportion(0.0))
+    scene.add(glow)
+    scene.play(MoveAlongPath(glow, path), run_time=rt, rate_func=linear)
+    scene.remove(glow)
+    set_stroke_tree(path, col, WIRE_W)
+    if badge is not None:
+        nudge = badge_nudge if badge_nudge is not None else np.array([0, 0.24, 0])
+        pos = path.point_from_proportion(badge_at) + nudge
+        new = bit_badge(v).move_to(pos)
+        if badge[0] is None:
+            scene.play(FadeIn(new), run_time=0.2)
+        else:
+            scene.play(ReplacementTransform(badge[0], new), run_time=0.2)
+        badge[0] = new
+    return col
+
+
+def travel_many(scene, pairs, rt=0.7):
+    """Chạy song song nhiều dây: pairs = [(path, value), ...]. Không gắn badge."""
+    glows = []
+    anims = []
+    for path, value in pairs:
+        col = bit_color(value)
+        d = Dot(radius=0.10, color=col)
+        d.set_fill(col, 1)
+        d.move_to(path.point_from_proportion(0.0))
+        scene.add(d)
+        glows.append(d)
+        anims.append(MoveAlongPath(d, path))
+    scene.play(*anims, run_time=rt, rate_func=linear)
+    for d in glows:
+        scene.remove(d)
+    for path, value in pairs:
+        set_stroke_tree(path, bit_color(value), WIRE_W)
+
+
+def flash_gate(scene, gate, color=GOLD, rt=0.4):
+    """Nhấn cổng đang được tính, rồi trả về nét trắng."""
+    scene.play(
+        gate.animate.set_stroke(color, width=GATE_W + 1.8).set_fill(color, 0.28),
+        run_time=rt,
+    )
+    scene.play(
+        gate.animate.set_stroke(WHITE, width=GATE_W).set_fill(color, 0.0),
+        run_time=rt * 0.65,
+    )
+
+
+def reset_paths(scene, *paths, rt=0.3):
+    """Đưa dây về màu DIM (chưa có tín hiệu)."""
+    anims = []
+    for p in paths:
+        anims.append(p.animate.set_color(DIM).set_stroke(width=WIRE_W))
+    if anims:
+        scene.play(*anims, run_time=rt)
+
+
+class Switch(VGroup):
+    """Công tắc ngõ vào: bật/tắt 0/1, màu rõ, cổng nối bên phải."""
+
+    def __init__(self, name, value=0, font_size=28, box=0.72):
+        super().__init__()
+        self.value = int(value)
+        col = bit_color(self.value)
+        self.body = RoundedRectangle(
+            width=box, height=box, corner_radius=0.10,
+            color=col, stroke_width=2.6,
+            fill_color=col, fill_opacity=0.20,
+        )
+        self.digits = Text(
+            str(self.value), font=FONT, font_size=font_size,
+            color=col, weight=BOLD,
+        ).move_to(self.body)
+        self.label = Text(name, font=FONT, font_size=24, color=WHITE)
+        self.label.next_to(self.body, UP, buff=0.10)
+        self.add(self.body, self.digits, self.label)
+
+    def port(self):
+        return self.body.get_right()
+
+    def set(self, scene, value, rt=0.3):
+        value = int(value)
+        col = bit_color(value)
+        new = Text(
+            str(value), font=FONT, font_size=self.digits.font_size,
+            color=col, weight=BOLD,
+        ).move_to(self.body.get_center())
+        scene.play(
+            self.body.animate.set_stroke(col, 2.6).set_fill(col, 0.20),
+            ReplacementTransform(self.digits, new),
+            run_time=rt,
+        )
+        self.remove(self.digits)
+        self.digits = new
+        self.add(self.digits)
+        self.value = value
+
+
+class Lamp(VGroup):
+    """Đèn ngõ ra: sáng khi = 1, tối khi = 0."""
+
+    def __init__(self, name, value=0, font_size=28, r=0.34, name_side=RIGHT):
+        super().__init__()
+        self.value = int(value)
+        col = bit_color(self.value)
+        self.body = Circle(
+            radius=r, color=col, stroke_width=2.6,
+            fill_color=col, fill_opacity=0.16 if self.value else 0.04,
+        )
+        self.digits = Text(
+            str(self.value), font=FONT, font_size=font_size,
+            color=col, weight=BOLD,
+        ).move_to(self.body)
+        self.label = Text(name, font=FONT, font_size=24, color=WHITE)
+        self.label.next_to(self.body, name_side, buff=0.12)
+        self.add(self.body, self.digits, self.label)
+
+    def port(self):
+        return self.body.get_left()
+
+    def set(self, scene, value, rt=0.3):
+        value = int(value)
+        col = bit_color(value)
+        opac = 0.45 if value else 0.04
+        new = Text(
+            str(value), font=FONT, font_size=self.digits.font_size,
+            color=col, weight=BOLD,
+        ).move_to(self.body.get_center())
+        scene.play(
+            self.body.animate.set_stroke(col, 2.6).set_fill(col, opac),
+            ReplacementTransform(self.digits, new),
+            run_time=rt,
+        )
+        self.remove(self.digits)
+        self.digits = new
+        self.add(self.digits)
+        self.value = value
+
+
+class LiveTable:
+    """Bảng chân trị: hàng hiện tại sáng đồng bộ với tín hiệu trên mạch."""
+
+    def __init__(self, table):
+        self.table = table
+        self.hl = None
+        self.idx = None
+
+    def select(self, scene, i, rt=0.3):
+        new = highlight_row(self.table, i)
+        if self.hl is None:
+            scene.play(FadeIn(new), run_time=rt)
+        else:
+            scene.play(ReplacementTransform(self.hl, new), run_time=rt)
+        self.hl = new
+        self.idx = i
+
+    def clear(self, scene, rt=0.2):
+        if self.hl is not None:
+            scene.play(FadeOut(self.hl), run_time=rt)
+            self.hl = None
+            self.idx = None
