@@ -423,6 +423,14 @@ Trong ALU, MUX chọn giữa kết quả của phép cộng, AND, OR… dựa th
 
 **Tổng quát:** MUX $$2^k$$-to-1 sử dụng $$k$$ bit chọn; biểu thức đầu ra là tổng các tích giữa từng minterm của $$k$$ bit chọn với ngõ vào dữ liệu tương ứng.
 
+### Video ngắn: Bộ chọn kênh 2-to-1 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/mux-2to1.mp4"></video>
+</div>
+
+Video dài 2 phút 54 giây (chưa có lời dẫn): biểu thức $$Y = I_0\bar S + I_1 S$$, sơ đồ hai AND–một NOT–một OR, và vai trò chọn kết quả theo opcode trong ALU.
+
 ### Bộ giải mã (Decoder) 2-to-4
 
 Hai bit địa chỉ $$A_1 A_0$$ kích hoạt **đúng một** trong bốn ngõ ra $$Y_0, \ldots, Y_3$$:

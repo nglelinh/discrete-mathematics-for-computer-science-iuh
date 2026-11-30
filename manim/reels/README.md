@@ -44,6 +44,7 @@ ffmpeg -i out.mp4 -i music.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -shortest ou
 | `ripple_carry.py` | `RippleCarry` | `ripple-carry-adder.mp4` (tiếng Việt, 3 phút 2 giây, chưa có lời dẫn; lời dẫn sẵn trong `vo_scripts_ripple_carry.py`) | 13-07 |
 | `carry_lookahead.py` | `CarryLookahead` | `carry-lookahead.mp4` (tiếng Việt, 3 phút 7 giây, chưa có lời dẫn; lời dẫn sẵn trong `vo_scripts_carry_lookahead.py`) | 13-07 |
 | `array_multiplier.py` | `ArrayMultiplier` | `array-multiplier.mp4` (tiếng Việt, 2 phút 56 giây, chưa có lời dẫn; lời dẫn sẵn trong `vo_scripts_array_multiplier.py`) | 13-07 |
+| `mux.py` | `Mux` | `mux-2to1.mp4` (tiếng Việt, 2 phút 54 giây, chưa có lời dẫn; lời dẫn sẵn trong `vo_scripts_mux.py`) | 13-07 |
 | `mst.py` | `Mst` | `mst-kruskal-prim.mp4` | 16-03 |
 | `dijkstra.py` | `Dijkstra` | `dijkstra-shortest-path.mp4` | 17-01 |
 | `nfa_dfa.py` | `NfaDfa` | `nfa-to-dfa-subset-construction.mp4` | 18-05 |
