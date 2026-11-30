@@ -210,6 +210,15 @@ Cách làm thực hành luôn có hệ thống: duyệt cột $$F$$, lấy tất
 
 <p class="textbook-figure-caption" data-figure="13.9">Bit tổng của mạch cộng nửa (half adder) là phép XOR: gồm hai minterm $$A'B + AB'$$ ở dạng SOP chuẩn.</p>
 
+### Video ngắn: Bit tổng half adder từ minterm (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/half-adder-sum-sop.mp4"></video>
+</div>
+
+Video dài 2 phút 54 giây (chưa có lời dẫn): từ bảng chân trị viết hai minterm của bit tổng, mô phỏng cả bốn đầu vào trên mạch SOP, rồi nhận ra đó chính là XOR.
+
+
 ### Hai cách lập dạng nối rời chính tắc (SOP chuẩn)
 
 **Cách A — từ bảng chân trị** (phổ biến nhất trong bài tập): xác định các hàng có $$F=1$$, viết minterm tương ứng rồi lấy tổng OR.
