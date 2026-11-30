@@ -125,6 +125,14 @@ Mệnh đề trong logic được phân thành hai loại:
 **Lưu ý**: Phân biệt mệnh đề sơ cấp và mệnh đề phức hợp giúp xác định rõ các thành phần cơ bản và cấu trúc ghép nối trong biểu thức logic. Khi phân tích một điều kiện trong mã nguồn, ta luôn bắt đầu bằng việc tách ra các mệnh đề sơ cấp trước khi ghép chúng lại bằng các phép toán.
 </div>
 
+### Video ngắn: Phép hội, phép tuyển và phép kéo theo (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/logical-ops.mp4"></video>
+</div>
+
+Video dài 2 phút 45 giây (thuyết minh sẽ được thêm sau): điều kiện đăng nhập p ∧ q ∧ (¬r ∨ s); phép hội cần cả hai, phép tuyển chỉ cần một; phép kéo theo chỉ sai khi đúng kéo theo sai. Đố: không mưa mà đường ướt, câu «nếu mưa thì đường ướt» đúng hay sai?
+
 ### Giải thích: Tính tay giá trị một điều kiện kiểm tra quyền truy cập và bảng chân trị $$p \to q$$
 
 Giả sử hệ thống học vụ kiểm tra điều kiện cấp quyền tải đề thi cho sinh viên theo công thức:

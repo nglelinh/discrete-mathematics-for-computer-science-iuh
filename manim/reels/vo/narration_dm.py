@@ -325,5 +325,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('turing-increment', 'turing_increment', 'turing_increment.py', 'TuringIncrement', 'turing-increment.mp4'),
            ('warshall-closure', 'warshall', 'warshall.py', 'WarshallClosure', 'warshall-closure.mp4'),
            ('cyk-aabb', 'cyk', 'cyk.py', 'CykAabb', 'cyk-aabb.mp4'),
-           ('trees-intro', 'trees', 'trees.py', 'WhatIsATree', 'trees-intro.mp4')]:
+           ('trees-intro', 'trees', 'trees.py', 'WhatIsATree', 'trees-intro.mp4'),
+           ('logical-ops', 'logical_ops', 'logical_ops.py', 'LogicalOps', 'logical-ops.mp4')]:
     _circuit(*_a)
