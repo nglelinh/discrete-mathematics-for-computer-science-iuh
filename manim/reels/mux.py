@@ -1,4 +1,4 @@
-"""Reel 9:16 — Bộ chọn kênh MUX 2-to-1, bài 13-07."""
+"""Reel 9:16 — Bộ chọn kênh MUX 2-to-1, mô phỏng tín hiệu trên mạch, bài 13-07."""
 from circuit_lib import *
 from common import *
 
@@ -17,140 +17,189 @@ for i0, i1, s, y in (
 class Mux(Scene):
     def construct(self):
         m = Marks(self)
-        c = cap("Bộ chọn kênh 2-to-1", 42, GOLD)
+        c = cap("Bộ chọn kênh 2-to-1", 44, GOLD)
         self.play(FadeIn(c), run_time=0.6)
         m.add("title")
-        sub = para("Multiplexer  ·  Y = I0 S̄ + I1 S", size=26, color=DIM, y=5.55)
-        self.play(FadeIn(sub), run_time=0.5)
-        self.wait(8.2)
-
-        wipe(self, keep=[c])
-        c = swap_cap(self, c, cap("Ý tưởng", 48, GOLD))
-        m.add("idea")
-        t1 = para("MUX 2-to-1 chọn một trong hai\ntín hiệu I0, I1, đưa ra ngõ Y.", size=30, color=WHITE, y=2.3)
-        self.play(FadeIn(t1), run_time=0.5)
-        self.wait(7.0)
-        t2 = para("Bit điều khiển S quyết định đường nào được chọn.", size=28, color=GOLD, y=0.6)
-        self.play(FadeIn(t2), run_time=0.5)
-        self.wait(5.5)
-        t3 = para("S = 0  →  Y = I0\nS = 1  →  Y = I1", size=34, color=WHITE, y=-1.15)
-        self.play(FadeIn(t3), run_time=0.55)
-        self.wait(8.5)
-
-        wipe(self, keep=[c])
-        c = swap_cap(self, c, cap("Biểu thức Boole", 40, GOLD))
-        m.add("expr")
-        e = para("Y  =  I0 · S̄  +  I1 · S", size=36, color=GOLD, y=2.4)
-        self.play(FadeIn(e), run_time=0.55)
-        self.wait(7.0)
-        e2 = para("Khi S = 0, S̄ = 1: chỉ số hạng I0 còn lại.\nKhi S = 1, S̄ = 0: chỉ số hạng I1 còn lại.", size=28, color=WHITE, y=0.6)
-        self.play(FadeIn(e2), run_time=0.5)
-        self.wait(8.5)
-        e3 = para("Đó chính là câu if–else ở mức phần cứng:\nY = S ? I1 : I0.", size=28, color=DIM, y=-1.4)
-        self.play(FadeIn(e3), run_time=0.5)
-        self.wait(8.0)
-
-        wipe(self, keep=[c])
-        c = swap_cap(self, c, cap("Bảng chân trị", 42, GOLD))
-        m.add("truth")
-        tbl = truth_table(
-            ["S", "Y"],
-            [["0", "I0"], ["1", "I1"]],
-            col_w=1.3, row_h=0.7, font_size=32,
+        hook = para(
+            "S chọn một trong hai ngõ I0, I1 đưa ra đèn Y.\n"
+            "Giữ I0 = 0, I1 = 1, rồi bật tắt S — xem đường nào sáng.",
+            size=24, color=DIM, y=5.45,
         )
-        tbl.move_to([0, 1.4, 0])
-        self.play(FadeIn(tbl), run_time=0.6)
-        self.wait(4.0)
-        h0 = highlight_row(tbl, 0, GOLD)
-        n0 = para("S = 0: ngõ ra sao chép I0.", size=28, color=GOLD, y=-0.85)
-        self.play(Create(h0), FadeIn(n0), run_time=0.5)
-        self.wait(5.0)
-        self.play(FadeOut(h0), FadeOut(n0), run_time=0.35)
-        h1 = highlight_row(tbl, 1, GOLD)
-        n1 = para("S = 1: ngõ ra sao chép I1.", size=28, color=GOLD, y=-0.85)
-        self.play(Create(h1), FadeIn(n1), run_time=0.5)
-        self.wait(6.5)
+        self.play(FadeIn(hook), run_time=0.45)
+        self.wait(5.5)
+        self.play(FadeOut(hook), run_time=0.35)
 
-        wipe(self, keep=[c])
-        c = swap_cap(self, c, cap("Sơ đồ cổng", 44, GOLD))
-        m.add("diagram")
-        # I0 -- AND0 --\
-        #  ~S --/        OR -- Y
-        # I1 -- AND1 --/
-        #  S  --/
-        and0 = and_gate(h=1.05).move_to([0.15, 1.95, 0])
-        and1 = and_gate(h=1.05).move_to([0.15, -0.55, 0])
-        org = or_gate(h=1.2).move_to([2.35, 0.70, 0])
-        nt = not_gate(h=0.72).move_to([-1.85, 1.45, 0])
-        i0 = io_pin("I0", 28).move_to([-3.7, 2.35, 0])
-        i1 = io_pin("I1", 28).move_to([-3.7, -0.15, 0])
-        sl = io_pin("S", 28).move_to([-3.7, -1.95, 0])
-        yl = io_pin("Y", 30, BLUE).move_to([3.7, 0.70, 0])
-        s_bus_x = -2.85
-        s_split = [s_bus_x, sl.get_y(), 0]
-        w_s_h = wire(sl.get_right(), s_split)
-        w_s_up = wire(s_split, [s_bus_x, nt.get_y(), 0])
-        w_s_not = wire([s_bus_x, nt.get_y(), 0], gate_in(nt, 0, 1))
-        w_not_and = elbow(gate_out(nt), gate_in(and0, 1, 2), mid_x=-0.85)
-        w_s_and1 = elbow(s_split, gate_in(and1, 1, 2), mid_x=-0.85)
-        w_i0 = elbow(i0.get_right(), gate_in(and0, 0, 2), mid_x=-0.85)
-        w_i1 = elbow(i1.get_right(), gate_in(and1, 0, 2), mid_x=-0.85)
-        w_a0 = elbow(gate_out(and0), gate_in(org, 0, 2), mid_x=1.35)
-        w_a1 = elbow(gate_out(and1), gate_in(org, 1, 2), mid_x=1.35)
-        w_y = wire(gate_out(org), yl.get_left())
-        jdot = Dot(s_split, radius=0.07, color=WHITE)
-        self.play(FadeIn(i0), FadeIn(i1), FadeIn(sl), FadeIn(yl), run_time=0.5)
-        self.play(FadeIn(nt), FadeIn(and0), FadeIn(and1), FadeIn(org), run_time=0.6)
-        self.play(
-            FadeIn(VGroup(w_s_h, w_s_up, w_s_not, w_not_and,
-                          w_s_and1, w_i0, w_i1, w_a0, w_a1, w_y, jdot)),
-            run_time=0.8,
+        c = swap_cap(self, c, cap("Theo dõi đường tín hiệu", 36, GOLD))
+        m.add("sim")
+
+        sw_i0 = Switch("I0").move_to([-3.45, 2.55, 0])
+        sw_i1 = Switch("I1").move_to([-3.45, 0.35, 0])
+        sw_s = Switch("S").move_to([-3.45, -1.55, 0])
+
+        nt = not_gate(h=0.72).move_to([-1.55, 1.55, 0])
+        nt_tag = Text("S'", font=FONT, font_size=18, color=DIM).next_to(nt, UP, buff=0.08)
+
+        and0 = and_gate(h=1.0).move_to([0.55, 2.55, 0])
+        and1 = and_gate(h=1.0).move_to([0.55, 0.05, 0])
+        and0_tag = Text("I0·S'", font=FONT, font_size=16, color=DIM).next_to(and0, DOWN, buff=0.06)
+        and1_tag = Text("I1·S", font=FONT, font_size=16, color=DIM).next_to(and1, DOWN, buff=0.06)
+
+        org = or_gate(h=1.15).move_to([2.45, 1.30, 0])
+        lp_y = Lamp("Y", name_side=RIGHT)
+        lp_y.shift(np.array([3.40, 1.30, 0]) - lp_y.body.get_center())
+
+        # S-bus sits left of the NOT (do not reuse the NOT's x as mid_x).
+        s_bus = -2.55
+        mid_and = -0.45
+        mid_or = 1.55
+
+        s_split = np.array([s_bus, sw_s.body.get_y(), 0])
+        s_not_j = np.array([s_bus, nt.get_center()[1], 0])
+        s_and1_j = np.array([s_bus, gate_in(and1, 1, 2)[1], 0])
+
+        w_s_h = polyline(sw_s.port() + RIGHT * 0.05, s_split)
+        w_s_to_and1 = polyline(s_split, s_and1_j)
+        w_s_to_not = polyline(s_and1_j, s_not_j)
+        w_s_not = polyline(s_not_j, gate_in(nt, 0, 1))
+        w_s_and1 = polyline(s_and1_j, gate_in(and1, 1, 2))
+
+        w_i0 = elbow(sw_i0.port() + RIGHT * 0.05, gate_in(and0, 0, 2), mid_x=mid_and)
+        w_i1 = elbow(sw_i1.port() + RIGHT * 0.05, gate_in(and1, 0, 2), mid_x=mid_and)
+        w_sp = elbow(gate_out(nt), gate_in(and0, 1, 2), mid_x=mid_and)
+
+        w_a0 = elbow(gate_out(and0) + RIGHT * 0.02, gate_in(org, 0, 2), mid_x=mid_or)
+        w_a1 = elbow(gate_out(and1) + RIGHT * 0.02, gate_in(org, 1, 2), mid_x=mid_or)
+        w_y = polyline(gate_out(org) + RIGHT * 0.02, lp_y.port() - RIGHT * 0.04)
+
+        dots = VGroup(junction(s_split), junction(s_and1_j), junction(s_not_j))
+
+        self.play(FadeIn(sw_i0), FadeIn(sw_i1), FadeIn(sw_s), run_time=0.5)
+        self.wait(0.6)
+        self.play(FadeIn(nt), FadeIn(nt_tag), run_time=0.4)
+        self.play(Create(w_s_h), Create(w_s_to_and1), Create(w_s_to_not),
+                  Create(w_s_not), Create(w_s_and1), FadeIn(dots), run_time=0.7)
+        self.wait(0.8)
+        self.play(FadeIn(and0), FadeIn(and0_tag), FadeIn(and1), FadeIn(and1_tag), run_time=0.5)
+        self.play(Create(w_i0), Create(w_i1), Create(w_sp), run_time=0.7)
+        self.wait(0.8)
+        self.play(FadeIn(org), FadeIn(lp_y), run_time=0.45)
+        self.play(Create(w_a0), Create(w_a1), Create(w_y), run_time=0.6)
+        self.wait(1.5)
+
+        headers = ["I0", "I1", "S", "Y"]
+        data = [
+            ["0", "1", "0", "0"],
+            ["0", "1", "1", "1"],
+            ["1", "0", "0", "1"],
+            ["1", "0", "1", "0"],
+        ]
+        tbl = truth_table(headers, data, col_w=0.80, row_h=0.44, font_size=22)
+        tbl.move_to([0, -3.05, 0])
+        self.play(FadeIn(tbl), run_time=0.45)
+        live = LiveTable(tbl)
+        hint = para("AND trên: I0 và không S.  AND dưới: I1 và S.  OR cho ra Y.",
+                    size=20, color=DIM, y=-4.35)
+        self.play(FadeIn(hint), run_time=0.3)
+        self.wait(3.0)
+        self.play(FadeOut(hint), run_time=0.3)
+
+        all_paths = [
+            w_s_h, w_s_to_and1, w_s_to_not, w_s_not, w_s_and1,
+            w_i0, w_i1, w_sp, w_a0, w_a1, w_y,
+        ]
+        result = [None]
+
+        def clear_result():
+            if result[0] is not None:
+                self.play(FadeOut(result[0]), run_time=0.25)
+                result[0] = None
+
+        def show_cap(l1, l2):
+            clear_result()
+            t1 = Text(l1, font=FONT, font_size=24, color=GOLD)
+            t2 = Text(l2, font=FONT, font_size=22, color=GOLD)
+            if t1.width > 7.6:
+                t1.scale_to_fit_width(7.6)
+            if t2.width > 7.6:
+                t2.scale_to_fit_width(7.6)
+            msg = VGroup(t1, t2).arrange(DOWN, buff=0.14).move_to([0, -4.55, 0])
+            self.play(FadeIn(msg), run_time=0.3)
+            result[0] = msg
+
+        def simulate(i0, i1, s, lines, hold=18.0, key=None):
+            y = mux2(i0, i1, s)
+            nsp = 1 - s
+            a0 = i0 & nsp
+            a1v = i1 & s
+            row = data.index([str(i0), str(i1), str(s), str(y)])
+            live.select(self, row, rt=0.3)
+            sw_i0.set(self, i0)
+            sw_i1.set(self, i1)
+            sw_s.set(self, s)
+            if key:
+                m.add(key)
+            self.wait(1.0)
+            travel_many(self, [(w_i0, i0), (w_i1, i1)], rt=0.85)
+            travel(self, w_s_h, s, rt=0.55)
+            travel(self, w_s_to_and1, s, rt=0.55)
+            travel_many(self, [(w_s_and1, s), (w_s_to_not, s)], rt=0.7)
+            travel(self, w_s_not, s, rt=0.55)
+            flash_gate(self, nt, GOLD if nsp else DIM)
+            travel(self, w_sp, nsp, rt=0.75)
+            flash_gate(self, and0, GOLD if a0 else DIM)
+            travel(self, w_a0, a0, rt=0.75)
+            flash_gate(self, and1, GOLD if a1v else DIM)
+            travel(self, w_a1, a1v, rt=0.75)
+            flash_gate(self, org, GOLD if y else DIM)
+            travel(self, w_y, y, rt=0.7)
+            lp_y.set(self, y)
+            show_cap(*lines)
+            self.wait(hold)
+            clear_result()
+            reset_paths(self, *all_paths, rt=0.3)
+            if lp_y.value != 0:
+                lp_y.set(self, 0, rt=0.2)
+
+        simulate(
+            0, 1, 0,
+            ("S = 0 chọn I0. I0 = 0 nên đèn Y tắt.",
+             "AND trên nhận I0 và S' = 1, nhưng I0 = 0."),
+            hold=22.0, key="ex_s0",
         )
-        self.wait(12.0)
-        capd = para("AND trên: I0 và không S.\nAND dưới: I1 và S.  OR cho ra Y.", size=24, color=DIM, y=-3.35)
-        self.play(FadeIn(capd), run_time=0.4)
-        self.wait(8.5)
-
-        wipe(self, keep=[c])
-        c = swap_cap(self, c, cap("Thử I0 = 0, I1 = 1", 36, GOLD))
-        m.add("example")
-        ex = para("Giữ I0 = 0, I1 = 1, chỉ đổi S.", size=28, color=WHITE, y=2.7)
-        self.play(FadeIn(ex), run_time=0.45)
-        self.wait(4.0)
-        s0 = para("S = 0  →  Y = I0 = 0", size=34, color=GOLD, y=1.15)
-        self.play(FadeIn(s0), run_time=0.5)
-        self.wait(5.5)
-        s1 = para("S = 1  →  Y = I1 = 1", size=34, color=GOLD, y=-0.15)
-        self.play(FadeIn(s1), run_time=0.5)
-        self.wait(5.5)
-        s2 = para("Đầu ra bám đúng ngõ được chọn.\nKhông lưu trạng thái — mạch tổ hợp.", size=28, color=DIM, y=-1.8)
-        self.play(FadeIn(s2), run_time=0.45)
-        self.wait(6.5)
-
-        wipe(self, keep=[c])
-        c = swap_cap(self, c, cap("Vai trò trong ALU", 40, GOLD))
-        m.add("alu")
-        a1 = para("Trong ALU, nhiều phép toán chạy song song:\ncộng, AND, OR…", size=28, color=WHITE, y=2.2)
-        self.play(FadeIn(a1), run_time=0.5)
-        self.wait(5.5)
-        a2 = para("MUX chọn kết quả nào được đưa ra,\ntheo mã lệnh — các bit chọn chính là opcode.", size=28, color=WHITE, y=0.35)
-        self.play(FadeIn(a2), run_time=0.5)
-        self.wait(7.0)
-        a3 = para("Tổng quát: MUX 2^k-to-1 dùng k bit chọn.\nMột MUX 2^n-to-1 còn cài được\nbất kỳ hàm Boole n biến — ý tưởng LUT của FPGA.", size=26, color=GOLD, y=-1.7)
-        self.play(FadeIn(a3), run_time=0.55)
-        self.wait(10.5)
+        simulate(
+            0, 1, 1,
+            ("S = 1 chọn I1. I1 = 1 nên đèn Y sáng.",
+             "AND dưới nhận I1 và S, cả hai là 1."),
+            hold=25.0, key="ex_s1",
+        )
+        simulate(
+            1, 0, 0,
+            ("S = 0 lại chọn I0. Lần này I0 = 1, đèn Y sáng.",
+             "AND trên đủ 1, AND dưới tắt vì S = 0."),
+            hold=22.0, key="ex_i0",
+        )
+        simulate(
+            1, 0, 1,
+            ("S = 1 chọn I1. I1 = 0, đèn Y tắt.",
+             "Cùng mạch, chỉ đổi S là đổi ngõ được đưa ra Y."),
+            hold=23.0, key="ex_i1",
+        )
 
         wipe(self, keep=[c])
         c = swap_cap(self, c, cap("Tóm lại", 48, GOLD))
         m.add("recap")
-        r1 = para("Y = I0 S̄ + I1 S.\nS = 0 lấy I0, S = 1 lấy I1.", size=28, color=WHITE, y=1.9)
-        r2 = para("Hai AND, một NOT, một OR.\nĐúng vai trò if–else ở phần cứng.", size=28, color=WHITE, y=0.1)
-        r3 = para("Trong ALU, opcode chính là bit chọn của MUX.", size=28, color=GOLD, y=-1.7)
-        self.play(FadeIn(r1), run_time=0.5)
-        self.wait(5.5)
-        self.play(FadeIn(r2), run_time=0.5)
-        self.wait(5.5)
-        self.play(FadeIn(r3), run_time=0.5)
-        self.wait(9.5)
+        r0 = para("Mình vừa xem S chọn đường nào tới đèn Y.", size=28, color=DIM, y=2.4)
+        r1 = para("S = 0  lấy I0.\nS = 1  lấy I1.", size=32, color=WHITE, y=1.05)
+        r2 = para("Viết gọn:   Y  =  I0 · S'  +  I1 · S.", size=30, color=GOLD, y=-0.35)
+        r3 = para("Đúng vai trò if–else ở phần cứng.\nTrong ALU, opcode chính là bit chọn của MUX.",
+                  size=26, color=DIM, y=-2.0)
+        self.play(FadeIn(r0), run_time=0.4)
+        self.wait(2.5)
+        self.play(FadeIn(r1), run_time=0.45)
+        self.wait(3.5)
+        self.play(FadeIn(r2), run_time=0.45)
+        self.wait(4.0)
+        self.play(FadeIn(r3), run_time=0.4)
+        self.wait(5.0)
         m.add("end")
         m.dump("/tmp/circuit_reels/marks_mux.txt")

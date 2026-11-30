@@ -1,44 +1,36 @@
 """Lời dẫn tiếng Việt cho reel mux.py.
 
-Bản phát hành đầu tiên là video không tiếng. File này để thu âm và ghép lời sau
+Bản phát hành là video không tiếng. File này để thu âm và ghép lời sau
 (ElevenLabs / Gemini TTS). Không nằm trong bước dựng video.
 
 Định dạng mỗi nhịp: (thời điểm bắt đầu, giây), tên cảnh, lời nói tự nhiên.
-Thời điểm được ghi từ mốc Marks khi render bản 1080p60.
+Thời điểm lấy từ mốc Marks bản 1080p60.
 """
 
 # (start_sec, scene_key, narration)
 BEATS = [
     (0.60, "title",
-     "Xin chào. Hôm nay mình nói về bộ chọn kênh hai-trên-một, tiếng Anh gọi là multiplexer, viết tắt MUX."),
-    (10.23, "idea",
-     "MUX hai-trên-một chọn một trong hai tín hiệu I0, I1, đưa ra ngõ Y. "
-     "Bit điều khiển S quyết định đường nào được chọn. "
-     "S bằng không thì Y bằng I0. S bằng một thì Y bằng I1."),
-    (33.73, "expr",
-     "Biểu thức Boole: Y bằng I0 nhân không S, cộng I1 nhân S. "
-     "Khi S bằng không, không S bằng một, chỉ số hạng I0 còn lại. "
-     "Khi S bằng một, không S bằng không, chỉ số hạng I1 còn lại. "
-     "Đó chính là câu if–else ở mức phần cứng: Y bằng S chấm hỏi I1, hai chấm, I0."),
-    (59.73, "truth",
-     "Bảng chân trị chỉ hai hàng. S bằng không, ngõ ra sao chép I0. S bằng một, ngõ ra sao chép I1."),
-    (78.13, "diagram",
-     "Sơ đồ cổng: đảo S bằng một cổng NOT. "
-     "AND trên nhận I0 và không S. AND dưới nhận I1 và S. "
-     "Hai kết quả ấy vào cổng OR, cho ra Y."),
-    (101.88, "example",
-     "Thử một trường hợp cụ thể: giữ I0 bằng không, I1 bằng một, chỉ đổi S. "
-     "S bằng không thì Y bằng I0, bằng không. "
-     "S bằng một thì Y bằng I1, bằng một. "
-     "Đầu ra bám đúng ngõ được chọn. Không lưu trạng thái — đây là mạch tổ hợp."),
-    (126.23, "alu",
-     "Trong ALU, nhiều phép toán chạy song song: cộng, AND, OR. "
-     "MUX chọn kết quả nào được đưa ra, theo mã lệnh — các bit chọn chính là opcode. "
-     "Tổng quát, MUX hai mũ k trên một dùng k bit chọn. "
-     "Một MUX hai mũ n trên một còn cài được bất kỳ hàm Boole n biến, đó là ý tưởng LUT của FPGA."),
-    (151.73, "recap",
-     "Tóm lại: Y bằng I0 nhân không S, cộng I1 nhân S. "
-     "S bằng không lấy I0, S bằng một lấy I1. "
-     "Hai AND, một NOT, một OR — đúng vai trò if–else ở phần cứng. "
-     "Trong ALU, opcode chính là bit chọn của MUX."),
+     "Xin chào. Hôm nay mình xem bộ chọn kênh hai sang một, tiếng Anh gọi là multiplexer. "
+     "Bit S chọn một trong hai ngõ I0, I1 đưa ra đèn Y."),
+    (7.35, "sim",
+     "Ba công tắc: I0, I1 và S. S đi lên một bus, rẽ vào cổng đảo cho ra S' và vào cổng AND dưới. "
+     "AND trên nhận I0 và S'. AND dưới nhận I1 và S. Cổng OR gom hai nhánh, thắp đèn Y."),
+    (20.15, "ex_s0",
+     "Giữ I0 bằng 0, I1 bằng 1, đặt S bằng 0. "
+     "S' bằng 1 nên AND trên được phép mở, nhưng I0 bằng 0 nên nhánh trên tắt. "
+     "AND dưới nhận S bằng 0 nên cũng tắt. Đèn Y tắt: S bằng 0 đã chọn I0, mà I0 bằng 0."),
+    (54.32, "ex_s1",
+     "Cùng I0, I1, chỉ bật S lên 1. S' tắt, AND trên đóng. "
+     "AND dưới nhận I1 và S, cả hai là 1, tín hiệu chạy qua OR, đèn Y sáng. "
+     "S bằng 1 chọn I1, I1 bằng 1."),
+    (91.68, "ex_i0",
+     "Đổi dữ liệu: I0 bằng 1, I1 bằng 0, S lại bằng 0. "
+     "Lần này AND trên đủ 1, đèn Y sáng. S bằng 0 luôn lấy I0, dù I0 là 0 hay 1."),
+    (126.05, "ex_i1",
+     "Bật S lên 1, I1 bằng 0 nên đèn Y tắt. "
+     "Cùng một mạch, chỉ đổi bit chọn là đổi ngõ được đưa ra Y. Không lưu trạng thái."),
+    (160.97, "recap",
+     "Tóm lại: S bằng 0 lấy I0, S bằng 1 lấy I1. "
+     "Viết gọn Y bằng I0 nhân S' cộng I1 nhân S. "
+     "Đúng vai trò if–else ở phần cứng. Trong ALU, opcode chính là bit chọn của MUX."),
 ]
