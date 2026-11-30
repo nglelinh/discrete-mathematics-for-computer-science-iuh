@@ -317,5 +317,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('basic-gates', 'basic_gates', 'basic_logic_gates.py', 'BasicLogicGates', 'basic-logic-gates.mp4'),
            ('ha-sum-sop', 'half_adder_sum_sop', 'half_adder_sum_sop.py', 'HalfAdderSumSOP', 'half-adder-sum-sop.mp4'),
            ('majority-adder', 'majority_adder', 'majority_adder.py', 'MajorityAdder', 'majority-adder.mp4'),
-           ('nand-adder', 'nand_to_adder', 'nand_to_adder.py', 'NandToAdder', 'nand-to-adder.mp4')]:
+           ('nand-adder', 'nand_to_adder', 'nand_to_adder.py', 'NandToAdder', 'nand-to-adder.mp4'),
+           ('dfa-acceptance', 'dfa_acceptance', 'dfa_acceptance.py', 'DfaAcceptance', 'dfa-acceptance.mp4')]:
     _circuit(*_a)

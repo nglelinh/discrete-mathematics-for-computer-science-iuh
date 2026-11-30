@@ -127,6 +127,14 @@ Một ngôn ngữ được gọi là **chính quy** (*regular*) nếu tồn tạ
 
 DFA thường được biểu diễn theo hai cách trực quan: bằng **sơ đồ trạng thái** (vòng tròn đôi đánh dấu trạng thái thuộc $$F$$, mũi tên không có nguồn chỉ vào $$q_0$$) hoặc bằng **bảng chuyển trạng thái** (mỗi hàng ứng với một trạng thái, mỗi cột ứng với một ký hiệu đầu vào).
 
+### Video ngắn: DFA nhận chuỗi có số bit 1 chẵn (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dfa-acceptance.mp4"></video>
+</div>
+
+Video dài 2 phút 55 giây (thuyết minh sẽ được thêm sau): máy hai trạng thái chỉ nhớ số bit 1 chẵn hay lẻ; chạy tay 10110 thì từ chối, 1010 thì chấp nhận.
+
 ## Công cụ tương tác
 
 Chạy thử một DFA trên chuỗi đầu vào theo từng ký tự để quan sát trạng thái hiện tại và quyết định chấp nhận hay từ chối:
