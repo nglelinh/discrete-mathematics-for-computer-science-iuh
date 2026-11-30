@@ -476,6 +476,14 @@ Video dài 2 phút 59 giây (chưa có lời dẫn): bốn minterm, bảng chân
 
 Để so sánh hai số $$n$$-bit, ta ghép các tầng so sánh từ bit cao nhất (MSB) xuống thấp dần.
 
+### Video ngắn: Bộ so sánh 1-bit (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/comparator-1bit.mp4"></video>
+</div>
+
+Video dài 2 phút 56 giây (chưa có lời dẫn): $$\mathrm{EQ} = (A \oplus B)'$$, $$\mathrm{GT} = A B'$$, $$\mathrm{LT} = A' B$$, sơ đồ cổng, và cách ghép từ MSB khi so sánh $$n$$ bit.
+
 ### Ghép các khối thành ALU
 
 - Chuỗi full adder thực hiện phép cộng (**ADD**).
