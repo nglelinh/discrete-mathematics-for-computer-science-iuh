@@ -109,6 +109,15 @@ Phần hiện thực vật lý (công tắc, mạch tích hợp, sơ đồ mạc
 
 ## Bảy cổng logic cơ bản
 
+### Video ngắn: Các cổng logic cơ bản (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/basic-logic-gates.mp4"></video>
+</div>
+
+Video dài 2 phút 47 giây (chưa có lời dẫn): lần lượt gắn AND, OR, NOT, NAND, NOR, XOR rồi XNOR vào hai công tắc và một đèn, bật mọi tổ hợp, và nhớ rằng chỉ riêng NAND đã đủ dựng mọi cổng còn lại.
+
+
 ![Cổng AND chuẩn ANSI](/discrete-mathematics-for-computer-science-iuh/img/course/AND_ANSI_Labelled.svg)
 
 ![Cổng NOT chuẩn ANSI](/discrete-mathematics-for-computer-science-iuh/img/course/NOT_ANSI_Labelled.svg)
