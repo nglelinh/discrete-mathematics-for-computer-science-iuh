@@ -158,6 +158,14 @@ Với thuật toán Kahn: ban đầu chỉ có $$A$$ đạt bậc vào bằng 0;
 
 </div>
 
+### Video ngắn: Thuật toán Kahn xếp 5 môn học (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/topo-sort-kahn.mp4"></video>
+</div>
+
+Video dài 2 phút 48 giây (thuyết minh sẽ được thêm sau): đếm bậc vào từng môn, rồi chạy Kahn với hàng đợi bậc 0 cho đến khi xếp đủ 5/5 môn.
+
 ### Minh họa sắp xếp topo: Kahn và DFS từng bước
 
 Chạy thuật toán **Kahn** (bậc vào và hàng đợi) hoặc **DFS** (hậu tự đảo ngược) trên một DAG để quan sát bậc vào giảm dần, trạng thái hàng đợi/ngăn xếp và thứ tự topo được hình thành. Bạn có thể bật tùy chọn “thêm cạnh tạo chu trình” để xem thuật toán phát hiện chu trình và dừng lại.
