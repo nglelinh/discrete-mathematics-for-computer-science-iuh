@@ -97,6 +97,14 @@ Ta mở rộng hàm chuyển sang tập trạng thái theo quy tắc $$\hat\delt
 
 Với các mẫu ngôn ngữ như “kết thúc bằng $$x$$” hoặc “chứa một trong nhiều mẫu cho trước”, NFA chỉ cần “đoán” vị trí bắt đầu khớp mẫu. Ngược lại, DFA phải ghi nhớ toàn bộ hậu tố liên quan nên thường cần nhiều trạng thái hơn trước khi tối tiểu hóa.
 
+### Video ngắn: NFA nhận chuỗi kết thúc bằng 01 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/nfa-acceptance.mp4"></video>
+</div>
+
+Video dài 2 phút 41 giây (thuyết minh sẽ được thêm sau): NFA đoán khi nào bắt đầu khớp hậu tố 01; chạy tay 001 thì chấp nhận vì S cuối có q2, còn 010 thì từ chối dù đã từng đi qua q2 giữa chuỗi.
+
 ### Minh họa tương tác
 
 Quan sát NFA như một tập hợp các trạng thái hoạt động song song thay đổi qua từng ký tự đầu vào:
