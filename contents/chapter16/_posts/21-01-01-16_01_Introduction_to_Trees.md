@@ -165,6 +165,14 @@ Lưu ý rằng các liên kết mềm (*symlink*) hoặc tham chiếu chéo có 
 
 <p class="textbook-figure-caption" data-figure="16.2">Cây phân tích cú pháp (parse tree) — biểu diễn cấu trúc câu hoặc biểu thức trong phân tích cú pháp.</p>
 
+### Video ngắn: Cây và đẳng thức E = V − 1 (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/trees-intro.mp4"></video>
+</div>
+
+Video dài 2 phút 49 giây (thuyết minh sẽ được thêm sau): năm đỉnh với một cạnh thừa tạo chu trình; bỏ cạnh đó thì E = V − 1, liên thông, đúng một đường đi — đó là cây. Đố: sáu đỉnh, sáu cạnh, liên thông, có phải cây?
+
 ### Minh họa tương tác
 
 Minh họa dựng cây từ dãy khóa và quan sát số nút cũng như chiều cao của cây:
