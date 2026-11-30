@@ -1,46 +1,35 @@
 """Lời dẫn tiếng Việt cho reel array_multiplier.py.
 
-Bản phát hành đầu tiên là video không tiếng. File này để thu âm và ghép lời sau
+Bản phát hành là video không tiếng. File này để thu âm và ghép lời sau
 (ElevenLabs / Gemini TTS). Không nằm trong bước dựng video.
 
 Định dạng mỗi nhịp: (thời điểm bắt đầu, giây), tên cảnh, lời nói tự nhiên.
-Thời điểm được ghi từ mốc Marks khi render bản 1080p60.
+Thời điểm lấy từ mốc Marks bản 1080p60.
 """
 
 # (start_sec, scene_key, narration)
 BEATS = [
     (0.60, "title",
-     "Xin chào. Hôm nay mình nói về mạch nhân mảng hai nhân hai, tiếng Anh gọi là array multiplier."),
-    (9.25, "idea",
-     "Nhân hai số không dấu n bit giống phép nhân đặt tính bằng tay. "
-     "A nhân B bằng tổng các tích A_i nhân B_j, rồi nhân với hai mũ i cộng j. "
-     "Mỗi tích bit A_i B_j do một cổng AND, gọi là tích riêng phần. "
-     "Các bit cùng trọng số thì cộng lại bằng half adder và full adder."),
-    (32.80, "longhand",
-     "Với hai bit: viết a1 a0, nhân với b1 b0. "
-     "Hàng b0 cho a1b0 và a0b0, nằm bên phải. "
-     "Hàng b1 cho a1b1 và a0b1, dịch trái một cột vì nhân với hai mũ một. "
-     "Cộng theo cột ra bốn bit p3 p2 p1 p0."),
-    (48.45, "exprs",
-     "Viết công thức. p0 chính là a0 b0. "
-     "p1 bằng a1b0 XOR a0b1, và nhớ c1 bằng a1b0 nhân a0b1 — đó là một half adder. "
-     "p2 và p3 lấy từ half adder thứ hai: cộng a1b1 với c1. "
-     "Bốn cổng AND và hai half adder là đủ."),
-    (74.75, "diagram",
-     "Sơ đồ mạch: bốn khối AND tạo bốn tích riêng phần. p0 đi thẳng ra từ a0 nhân b0. "
-     "Half adder thứ nhất nhận a1b0 và a0b1, cho ra p1 và nhớ c1. "
-     "Half adder thứ hai nhận a1b1 và c1, cho ra p2 và p3."),
-    (101.90, "example",
-     "Ví dụ trong bài: A bằng một-một, B bằng một-một, tức ba nhân ba. Mọi tích riêng phần đều bằng một. "
-     "p0 bằng một. p1 bằng một XOR một, bằng không, nhớ c1 bằng một. "
-     "Half adder của một cộng một cho p2 bằng không, p3 bằng một. "
-     "Kết quả một-không-không-một, bằng chín. Đúng ba nhân ba."),
-    (132.95, "complexity",
-     "Tổng quát, số cổng AND là n bình phương, mỗi cặp bit một cổng. "
-     "Số bộ cộng bậc theta n bình phương trong mạch mảng cổ điển. "
-     "Độ rộng kết quả là hai n bit, với số nguyên không dấu."),
-    (154.40, "recap",
-     "Tóm lại: tích riêng phần A_i B_j do cổng AND, cộng theo cột giống nhân đặt tính. "
-     "Hai nhân hai: p0 bằng a0b0, p1 và c1 từ một half adder, p2 và p3 từ half adder thứ hai. "
-     "Một-một nhân một-một bằng một-không-không-một, bằng chín. Tổng quát n bình phương cổng AND, kết quả hai n bit."),
+     "Xin chào. Hôm nay mình xem mạch nhân mảng hai nhân hai, tiếng Anh gọi là array multiplier. "
+     "Giống phép nhân đặt tính: lấy tích riêng phần, rồi cộng theo cột. Thử 11 nhân 11 nhị phân."),
+    (7.15, "sim",
+     "Bên trái là hai bit A, phía trên là hai bit B. Bốn cổng AND làm bốn tích riêng phần. "
+     "Hàng dưới nhân với B0, hàng trên nhân với B1 — hàng này dịch một cột khi cộng. "
+     "p0 đi thẳng ra từ A0 nhân B0. Half adder thứ nhất cộng cột kế, cho p1 và nhớ c1. "
+     "Half adder thứ hai cộng A1 B1 với c1, cho p2 và p3."),
+    (18.60, "ex_11",
+     "Đặt A bằng 11, B bằng 11, tức ba nhân ba. Mọi công tắc đều bật. "
+     "Cả bốn cổng AND đều cho ra 1. p0 sáng: A0 nhân B0 bằng 1. "
+     "Cột kế: 1 cộng 1, half adder cho p1 tắt và nhớ c1 bằng 1 — giống 1 cộng 1 ở half adder. "
+     "Half adder thứ hai nhận 1 và c1 bằng 1, cho p2 tắt, p3 sáng. "
+     "Kết quả 1001 nhị phân, bằng 9. Đúng 3 nhân 3."),
+    (98.22, "ex_01",
+     "Đổi A thành 01, giữ B bằng 11: tức 1 nhân 3. A1 tắt nên hai cổng AND bên trái tối. "
+     "p0 vẫn sáng. Cột kế: 0 cộng 1, p1 sáng, nhớ c1 tắt. "
+     "A1 nhân B1 bằng 0, cộng c1 bằng 0, nên p2 và p3 đều tắt. "
+     "Kết quả 0011 nhị phân, bằng 3. Đúng 1 nhân 3."),
+    (165.95, "recap",
+     "Tóm lại: bốn cổng AND tạo tích riêng phần, hai half adder cộng theo cột, giống nhân đặt tính. "
+     "p0 bằng A0 B0. p1 và c1 từ half adder thứ nhất. p2 và p3 từ half adder thứ hai. "
+     "11 nhân 11 bằng 1001, bằng 9. 01 nhân 11 bằng 0011, bằng 3."),
 ]
