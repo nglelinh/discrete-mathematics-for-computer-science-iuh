@@ -251,6 +251,11 @@ Giả sử quân mã xuất phát tại góc $$(0, 0)$$.
    - **Quy tắc Warnsdorf lập tức chọn $$(0, 4)$$** (bậc còn lại = 1 nhỏ nhất). Nếu ta bỏ qua $$(0, 4)$$ để đi vào giữa bàn cờ trước, lát nữa ô góc này có thể mất nốt lối vào duy nhất và biến thành ngõ cụt không thể cứu vãn!
 
 ### Giải thích: Vì sao "chọn ô chật hẹp nhất trước" lại giải được bài toán bùng nổ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/knights-tour.mp4"></video>
+</div>
+
 1. **Bước 1 — Ngõ cụt thường sinh ra ở biên và góc:** Các ô ở góc bàn cờ chỉ có bậc 2 (1 lối vào, 1 lối ra). Nếu các ô trung tâm bị thăm hết trước, các ô góc sẽ bị cô lập và làm sập toàn bộ nhánh tìm kiếm ở độ sâu 50–60.
 2. **Bước 2 — Warnsdorf giải quyết nút thắt cổ chai ngay lập tức:** Luôn đi vào ô có số lối thoát nhỏ nhất buộc quân mã quét sát mép ngoài theo hình xoắn ốc vào trong, giữ lại vùng trung tâm giàu kết nối (bậc 6–8) làm "vùng đệm linh hoạt" cho những nước đi cuối cùng.
 3. **Bước 3 — Chi phí tính heuristic siêu rẻ so với lợi ích:** Tại mỗi bước chỉ cần kiểm tra tối đa $$8 \times 8 = 64$$ phép tính lân cận — thời gian $$O(1)$$ — nhưng đổi lại cắt gần như 100% số lần quay lui trên bàn $$8\times 8$$.
