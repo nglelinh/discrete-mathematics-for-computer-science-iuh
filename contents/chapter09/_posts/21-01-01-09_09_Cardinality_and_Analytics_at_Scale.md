@@ -129,6 +129,11 @@ Giả sử ta băm các `user_id` vào chuỗi bit, lấy 2 bit đầu chọn 1 
 - Suy ra: $$\hat{n} \approx \frac{8{,}512}{0{,}28125} \approx 30{,}3$$ phần tử phân biệt — mà bộ nhớ chỉ cần lưu **4 số nguyên nhỏ** thay vì toàn bộ 30 khóa gốc!
 
 ### Giải thích: Tại sao đếm số bit `0` đầu chuỗi lại đo được lực lượng tập hợp
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/hll-cardinality.mp4"></video>
+</div>
+
 1. **Bước 1 — Băm biến mọi dữ liệu thành tung đồng xu công bằng:** Một hàm băm tốt ánh xạ mỗi giá trị phân biệt sang một chuỗi bit đều nhau; giá trị lặp lại luôn cho đúng chuỗi bit cũ nên tự động bị bỏ qua (idempotent).
 2. **Bước 2 — Sự kiện hiếm tiết lộ quy mô mẫu:** Xác suất thấy $$k$$ bit `0` liên tiếp ở đầu chuỗi là $$2^{-k}$$. Nếu bạn thấy chuỗi bắt đầu bằng `000001...` (5 số 0), trung bình bạn phải đã tung khoảng $$2^5 = 32$$ đồng xu phân biệt khác nhau.
 3. **Bước 3 — Chia nhiều giỏ + trung bình điều hòa để triệt nhiễu:** Chỉ dùng 1 thanh ghi thì rất dễ bị lệch nếu vô tình gặp 1 chuỗi nhiều số 0 quá sớm. Chia thành $$m$$ giỏ (thường $$m = 2^{14} = 16\,384$$) rồi lấy **trung bình điều hòa** giúp triệt tiêu ngoại lai, đạt sai số chuẩn chỉ $$\approx 1{,}04/\sqrt{m} \approx 0{,}81\%$$ với chỉ ~12 KB RAM.
