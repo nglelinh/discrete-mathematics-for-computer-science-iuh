@@ -251,6 +251,11 @@ Chỉ đến dòng cuối cùng, chương trình mới **gán ý nghĩa** cho d�
    - Đọc kiểu kênh màu đỏ trong RGB (0–255): sắc đỏ đậm khoảng **$$25.5\%$$** độ sáng!
 
 ### Giải thích: 3 bước đọc thuộc lòng bất kỳ chuỗi Hex Dump nào
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/binary-byte.mp4"></video>
+</div>
+
 #### Bước 1: Chia chuỗi hex thành từng cặp 2 ký tự = 1 byte
 Nhìn thấy `48 69 21`, lập tức biết đây là đúng **3 byte** liên tiếp trong bộ nhớ (độ dài $$3 \times 8 = 24$$ bit).
 
