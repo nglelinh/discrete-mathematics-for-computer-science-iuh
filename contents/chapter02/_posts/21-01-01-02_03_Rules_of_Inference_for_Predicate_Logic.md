@@ -123,6 +123,11 @@ Lấy $$n\in\mathbb{Z}$$ tùy ý. Vì $$n$$ và $$n+1$$ là hai số nguyên li�
 
 ### Giải thích: Bắt quả tang lỗi "dùng lại tên biến trong EI" và sửa thành chứng minh chuẩn
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/fresh-constant.mp4"></video>
+</div>
+
+
 Tại sao quy tắc **EI** bắt buộc phải chọn tên hằng mới tinh $$c$$? Hãy xem một "chứng minh" giả mạo cực kỳ tinh vi trên miền số nguyên $$\mathbb{Z}$$:
 - Tiền đề 1: $$\exists x\, \text{Chẵn}(x)$$ (Đúng, ví dụ 2).
 - Tiền đề 2: $$\exists x\, \text{Lẻ}(x)$$ (Đúng, ví dụ 3).
