@@ -199,6 +199,11 @@ Các từ mã hợp lệ của $$C$$ là: `000` (trọng số 0), `011`, `101`, 
   $$P_{\text{undetected}} = 3 p^2 (1 - p) = 3 (0{,}01)^2 (0{,}99) = 0{,}000297 \approx 0{,}03\%.$$
 
 ### Giải thích: Ba công dụng "vượt biên giới" của hàm sinh
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/parity-weight.mp4"></video>
+</div>
+
 1. **Bước 1 — Trong tổ hợp, tích của các chuỗi là bài toán chọn độc lập:** Tích Euler $$\prod_{k \ge 1}(1-x^k)^{-1}$$ chọn số lần xuất hiện của từng mệnh giá $$1, 2, 3, \dots$$ rồi tự động cộng tổng bằng số mũ.
 2. **Bước 2 — Trong xác suất, đạo hàm tại $$s = 1$$ kéo số mũ xuống làm trọng số:** Nhờ $$(s^k)'\vert_{s=1} = k$$, các mô-men thống kê (kỳ vọng, phương sai) được tính hoàn toàn bằng phép vi phân đại số thay vì cộng chuỗi thủ công.
 3. **Bước 3 — Trong mã hóa, đa thức trọng số tóm gọn khả năng chống nhiễu:** Thay giá trị $$x = \frac{p}{1-p}$$ vào đa thức trọng số $$W_C(x)$$ lập tức cho biết chính xác xác suất giải mã sai của cả hệ thống truyền tin!

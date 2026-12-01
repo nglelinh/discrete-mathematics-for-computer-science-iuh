@@ -343,5 +343,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('endianness', 'endianness', 'endianness.py', 'PortEighty', 'endianness.mp4'),
            ('gf-intro', 'gf_intro', 'gf_intro.py', 'CandyGF', 'gf-intro.mp4'),
            ('mojibake', 'mojibake', 'mojibake.py', 'MojiNguyen', 'mojibake.mp4'),
-           ('max-invariant', 'max_invariant', 'max_invariant.py', 'MaxInvariant', 'max-invariant.mp4')]:
+           ('max-invariant', 'max_invariant', 'max_invariant.py', 'MaxInvariant', 'max-invariant.mp4'),
+           ('parity-weight', 'parity_weight', 'parity_weight.py', 'ParityWeight', 'parity-weight.mp4')]:
     _circuit(*_a)
