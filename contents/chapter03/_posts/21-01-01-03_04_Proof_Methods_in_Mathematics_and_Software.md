@@ -95,6 +95,11 @@ Chứng minh tính đúng đắn chương trình không chỉ mang tính lý thu
 
 ### Giải thích: Chứng minh tính đúng đắn của thuật toán tìm `max` bằng Bất biến vòng lặp (Hoare Logic)
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/max-invariant.mp4"></video>
+</div>
+
+
 Xét hàm tìm giá trị lớn nhất trong mảng không rỗng `A[0..n-1]`:
 ```python
 m = A[0]
