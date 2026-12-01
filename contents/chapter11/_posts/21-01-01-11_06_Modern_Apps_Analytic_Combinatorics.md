@@ -33,6 +33,10 @@ Ghi chú này không xây dựng thêm đồng nhất thức hàm sinh mới, m�
 - **Bao hàm – Loại trừ cho va chạm đa hàm băm:** Khi kiểm tra $$k$$ vị trí băm, xác suất có ít nhất một vị trí báo `0` (loại bỏ đúng phần tử ngoại lai) chính là tổng xen kẽ của Nguyên lý Bao hàm – Loại trừ.
 
 ### Giải thích: Tính tay Bao hàm – Loại trừ cho 3 vị trí băm
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ie-hash.mp4"></video>
+</div>
+
 1. **Bước 1 — Thiết lập bài toán:** Giả sử mỗi phép tra cứu kiểm tra $$k = 3$$ vị trí băm độc lập, xác suất mỗi vị trí đang là bit `1` là $$0{,}2$$ (suy ra xác suất gặp bit `0` là $$\Pr(A_i) = 0{,}8$$).
 2. **Bước 2 — Tính xác suất loại bỏ đúng (có ít nhất một bit `0`) bằng Bao hàm – Loại trừ:**
    $$\Pr(A_1 \cup A_2 \cup A_3) = 3(0{,}8) - 3(0{,}8)^2 + (0{,}8)^3 = 2{,}4 - 1{,}92 + 0{,}512 = 0{,}992.$$

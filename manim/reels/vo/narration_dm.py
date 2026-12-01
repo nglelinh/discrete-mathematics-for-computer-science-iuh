@@ -352,5 +352,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('login-scale', 'login_scale', 'login_scale.py', 'TaskFlowLogin', 'login-scale.mp4'),
            ('union-bloom', 'union_bloom', 'union_bloom.py', 'UnionBloom', 'union-bloom.mp4'),
            ('knights-tour', 'knights_tour', 'knights_tour.py', 'WarnsdorfTour', 'knights-tour.mp4'),
-           ('fuse-bloom', 'fuse_bloom', 'fuse_bloom.py', 'FuseBloom', 'fuse-bloom.mp4')]:
+           ('fuse-bloom', 'fuse_bloom', 'fuse_bloom.py', 'FuseBloom', 'fuse-bloom.mp4'),
+           ('ie-hash', 'ie_hash', 'ie_hash.py', 'IeThreeHash', 'ie-hash.mp4')]:
     _circuit(*_a)
