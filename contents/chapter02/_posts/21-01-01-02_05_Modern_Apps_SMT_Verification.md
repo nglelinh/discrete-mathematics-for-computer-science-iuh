@@ -38,6 +38,10 @@ Kiểm thử thông thường chỉ thử được vài chục đầu vào cụ 
    AWS dùng SMT (Zelkova/Cedar) để chứng minh chính sách phân quyền IAM không bao giờ hở quyền công khai, còn các công cụ như Kani/CBMC kiểm chứng mã Rust/C chống tràn số và truy cập ngoài biên mảng.
 
 ### Giải thích: Bắt lỗi tràn số `i32` trong tìm kiếm nhị phân bằng một câu truy vấn SMT
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/smt-mid.mp4"></video>
+</div>
+
 
 Công thức trung điểm quen thuộc `mid = (low + high) / 2` từng gây lỗi ẩn suốt gần 20 năm trên kiểu số nguyên có dấu 32-bit (`i32`, giá trị tối đa $$2^{31} - 1 = 2.147.483.647$$):
 - **Truy vấn phủ định gửi Z3**: Tìm `low, high` thỏa $$0 \le \text{low} \le \text{high}$$ nhưng `(low + high) / 2 < 0`.
