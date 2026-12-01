@@ -198,6 +198,14 @@ Nếu một hệ thống đủ mạnh có thể tự chứng minh rằng nó kh�
 
 **Liên hệ với lập trình**: Định lý bất toàn giải thích vì sao không thể xây dựng một trình biên dịch tự động phát hiện mọi lỗi logic trong mọi chương trình — luôn tồn tại những trường hợp không thể quyết định được.
 
+### Video ngắn: Mệnh đề là gì? Phân loại sáu phát biểu (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/propositions.mp4"></video>
+</div>
+
+Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): phân loại sáu câu vào cửa Mệnh đề hoặc Không — câu đúng, câu sai vẫn là mệnh đề, mệnh lệnh thì không, vị từ có biến tự do thì chưa, chân trị khách quan dù chưa biết, và nghịch lý kẻ nói dối. Đố: «Hôm nay là thứ Hai» có phải mệnh đề không?
+
 ### Giải thích: Phân loại 6 phát biểu thực tế bằng tiêu chuẩn mệnh đề
 
 Để tránh nhầm lẫn phổ biến nhất khi mới học Logic, hãy tự kiểm tra bằng tay 6 phát biểu sau theo đúng 2 tiêu chí: *(1) có phải câu trần thuật không?* và *(2) có chân trị Đúng/Sai xác định độc lập với biến chưa biết không?*
