@@ -156,6 +156,11 @@ Ràng buộc này biểu diễn $$\forall s \in Students,\ 0 \le s.gpa \le 4$$ v
 
 ### Giải thích: Chuyển hóa câu hỏi "Sinh viên học ĐỦ mọi môn bắt buộc" từ Logic Vị từ sang SQL và chạy tay trên bảng mẫu
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sql-forall.mp4"></video>
+</div>
+
+
 Cho 2 bảng nhỏ:
 - `Required(cid)`: `{ 'CS101', 'CS102' }`
 - `Enrolled(sid, cid)`: `{ ('An', 'CS101'), ('An', 'CS102'), ('Bình', 'CS101') }`

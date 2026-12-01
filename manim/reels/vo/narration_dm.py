@@ -335,5 +335,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('dpll-sat', 'dpll_sat', 'dpll_sat.py', 'DpllSat', 'dpll-sat.mp4'),
            ('generating-functions', 'generating_functions', 'generating_functions.py', 'RecurrenceGF', 'generating-functions.mp4'),
            ('predicates', 'predicates', 'predicates.py', 'PredicateQuantifiers', 'predicates.mp4'),
-           ('fresh-constant', 'predicate_inference', 'predicate_inference.py', 'FreshConstantTrap', 'fresh-constant.mp4')]:
+           ('fresh-constant', 'predicate_inference', 'predicate_inference.py', 'FreshConstantTrap', 'fresh-constant.mp4'),
+           ('sql-forall', 'sql_forall', 'sql_forall.py', 'SqlForall', 'sql-forall.mp4')]:
     _circuit(*_a)
