@@ -225,6 +225,11 @@ Ban đầu mảng bit là `0 0 0 0 0 0 0 0`.
 4. **Truy vấn `"dung"`** có $$h_1(\text{"dung"}) = 1, h_2(\text{"dung"}) = 3$$: cả bit 1 lẫn bit 3 đều đang là `1` (do `"an"` và `"binh"` vô tình bật sẵn) $$\Rightarrow$$ bộ lọc báo "có thể thuộc tập" dù `"dung"` chưa từng được chèn (**false positive**!).
 
 ### Giải thích: Một lý thuyết tập hợp — bốn tầng trừu tượng của phần mềm
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/union-bloom.mp4"></video>
+</div>
+
 1. **Bước 1 — Ý nghĩa nghiệp vụ quyết định Set hay Bag:** Trước khi viết SQL hay ETL, luôn hỏi: bản sao có mang nghĩa không? Đếm tổng doanh thu cần đa tập (`UNION ALL`), còn gửi thông báo cho người dùng duy nhất bắt buộc phải là tập hợp (`UNION` / `DISTINCT`).
 2. **Bước 2 — Chi phí của phép toán $$x \in S$$:** Khử trùng lặp không miễn phí — SQL `UNION` phải sắp xếp hoặc băm toàn bộ tập kết quả tốn $$O(n \log n)$$ hoặc $$O(n)$$ RAM.
 3. **Bước 3 — Khi RAM là giới hạn cứng, chấp nhận sai số một chiều:** Bloom filter không bao giờ bỏ sót phần tử thật (no false negative), nên nó đóng vai "người gác cổng" siêu rẻ trước ổ đĩa hoặc CSDL để loại bỏ nhanh phần lớn truy vấn không tồn tại.
