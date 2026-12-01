@@ -171,6 +171,11 @@ Giả sử bạn muốn chọn **tổng cộng 4 viên kẹo** từ 3 loại (D�
    $$(0,0,4),\; (0,2,2),\; (0,4,0),\; (1,0,3),\; (1,2,1),\; (2,0,2),\; (2,2,0)$$ — đúng **7 cách**, không thiếu, không trùng!
 
 ### Giải thích: Vì sao "đóng gói dãy thành hàm" lại mạnh đến vậy
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/gf-intro.mp4"></video>
+</div>
+
 1. **Bước 1 — Biến số mũ thành "bộ đếm tổng":** Quy tắc $$x^a \cdot x^b = x^{a+b}$$ tự động thực hiện phép cộng ràng buộc (tổng số viên kẹo = 4) mà bạn không phải chia trường hợp thủ công.
 2. **Bước 2 — Biến hệ số thành "số cách chọn":** Mỗi lần cùng một số mũ $$x^4$$ xuất hiện từ các nhánh nhân khác nhau, phép cộng đa thức tự động gom chúng lại thành tổng số cách hợp lệ.
 3. **Bước 3 — Rút gọn vô hạn thành hữu hạn:** Chuỗi vô hạn $$1 + x + x^2 + \cdots$$ thu gọn thành phân thức tí hon $$\frac{1}{1-x}$$, giúp ta dùng toàn bộ kỹ thuật đại số (rút gọn, tách phân thức, đạo hàm) để xử lý những bài toán đếm mà cách liệt kê thuần túy hoàn toàn bất lực.
