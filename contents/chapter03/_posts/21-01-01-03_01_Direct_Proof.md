@@ -109,6 +109,11 @@ Trong chứng minh trực tiếp, ta không được giả sử kết luận $$Q
 Bước then chốt là bước 2 — triển khai định nghĩa "số chẵn" thành dạng $$n = 2k$$. Nếu không mở định nghĩa, ta không có biểu thức cụ thể để biến đổi; đây là kỹ năng cốt lõi của mọi phép chứng minh.
 </div>
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/even-square.mp4"></video>
+</div>
+
+
 ![Chứng minh định lý Pythagore](/discrete-mathematics-for-computer-science-iuh/img/course/Pythagorean_proof.svg)
 
 <p class="textbook-figure-caption" data-figure="3.2">Chứng minh trực tiếp định lý Pythagore — minh họa cách đi từ giả thiết hình học đến kết luận bằng suy luận từng bước.</p>
