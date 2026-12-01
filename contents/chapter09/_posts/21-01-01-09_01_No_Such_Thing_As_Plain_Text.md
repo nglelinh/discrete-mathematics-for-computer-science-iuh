@@ -209,6 +209,11 @@ Hãy tự tay thực hiện quy tắc UTF-8 cho chữ **`'ễ'`** trong tên `Ng
 4. **Giải mã hiện trường vụ án mojibake:** Nếu trình duyệt hoặc DB đọc nhầm 3 byte `E1 BB 85` theo bảng mã **Windows-1252** (1 byte = 1 ký tự): `0xE1` là **`á`**, `0xBB` là **`»`**, `0x85` là **`…`** $$\implies$$ **`Nguyễn` lập tức biến thành `Nguyá»…n`!!**
 
 ### Giải thích: 3 bước truy tìm và khóa chặt Mojibake trong hệ thống thực tế
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/mojibake.mp4"></video>
+</div>
+
 #### Bước 1: Không bao giờ đoán — kiểm tra dãy byte thô bằng hex!
 Thấy chữ Việt 1 ký tự bị bung thành 3 ký tự lạ (`á»…`, `Ã¡`)? Đó là dấu vân tay 100% của **UTF-8 bị giải mã nhầm thành Latin-1 / Windows-1252**! Còn nếu hiện `????` thì ký tự đã bị *phá hủy mất dữ liệu* do cột DB dùng `latin1` hoặc `utf8` 3-byte cũ (MySQL cần `utf8mb4` để lưu emoji 4-byte!).
 

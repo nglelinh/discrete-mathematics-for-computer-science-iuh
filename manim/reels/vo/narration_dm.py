@@ -341,5 +341,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('sqrt2-irrational', 'sqrt2_irrational', 'sqrt2_irrational.py', 'SqrtTwoIrrational', 'sqrt2-irrational.mp4'),
            ('binary-byte', 'binary_byte', 'binary_byte.py', 'SameByteThreeViews', 'binary-byte.mp4'),
            ('endianness', 'endianness', 'endianness.py', 'PortEighty', 'endianness.mp4'),
-           ('gf-intro', 'gf_intro', 'gf_intro.py', 'CandyGF', 'gf-intro.mp4')]:
+           ('gf-intro', 'gf_intro', 'gf_intro.py', 'CandyGF', 'gf-intro.mp4'),
+           ('mojibake', 'mojibake', 'mojibake.py', 'MojiNguyen', 'mojibake.mp4')]:
     _circuit(*_a)
