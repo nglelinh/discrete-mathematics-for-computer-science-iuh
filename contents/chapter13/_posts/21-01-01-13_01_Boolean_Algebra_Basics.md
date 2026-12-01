@@ -333,6 +333,14 @@ Từ đẳng thức vừa chứng minh $$x y + \bar{x} z + y z = x y + \bar{x} z
 $$(x + y)(\bar{x} + z)(y + z) = (x + y)(\bar{x} + z).$$
 Không tốn thêm một dòng chứng minh nào, ta thu ngay thêm một luật rút gọn dạng tích các tổng (POS)!
 
+### Video ngắn: Luật hấp thụ, De Morgan và đối ngẫu (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/boolean-algebra.mp4"></video>
+</div>
+
+Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): mô phỏng mạch x + xy, thấy đèn luôn theo x nên cổng AND thừa (luật hấp thụ); đối ngẫu cho ngay x(x+y)=x; bảng De Morgan khớp từng dòng. Đố: với x=0, y=1, (x+y)' có bằng x' + y' không?
+
 ### Giải thích: Bốn mẹo đại số để rút gọn biểu thức Boole nhanh và không sót
 1. **Bước 1 — Đẩy dấu phủ định vào tận biến đơn bằng De Morgan trước tiên:** Biến $$\overline{x + y} = \bar{x}\bar{y}$$ và $$\overline{xy} = \bar{x} + \bar{y}$$ để giải phóng ngoặc lớn.
 2. **Bước 2 — Tìm cặp bù $$A + \bar{A} = 1$$ và luật hấp thụ $$A + AB = A$$:** Mọi số hạng chứa thừa một nhân tử đã có mặt độc lập đều biến mất ngay lập tức.
