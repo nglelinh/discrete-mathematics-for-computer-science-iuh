@@ -331,5 +331,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('contrapositive', 'truth_tables', 'truth_tables.py', 'Contrapositive', 'contrapositive.mp4'),
            ('inference-rules', 'inference', 'inference.py', 'RulesOfInference', 'inference-rules.mp4'),
            ('boolean-algebra', 'boolean_algebra', 'boolean_algebra.py', 'BooleanBasics', 'boolean-algebra.mp4'),
-           ('propositions', 'propositions', 'propositions.py', 'WhatIsAProposition', 'propositions.mp4')]:
+           ('propositions', 'propositions', 'propositions.py', 'WhatIsAProposition', 'propositions.mp4'),
+           ('dpll-sat', 'dpll_sat', 'dpll_sat.py', 'DpllSat', 'dpll-sat.mp4')]:
     _circuit(*_a)

@@ -153,6 +153,14 @@ def check_clause(clause, assignment):
     return False  # clause bị vi phạm
 ```
 
+### Video ngắn: DPLL và lan truyền đơn vị trên 3 biến (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dpll-sat.mp4"></video>
+</div>
+
+Video dài 2 phút 49 giây (thuyết minh sẽ được thêm sau): đoán x1 = T rồi lan truyền đơn vị đến mâu thuẫn; quay lui, đoán x1 = F, buộc x2 = T và x3 = F, ra SAT chỉ với một lần đoán. Đố: nếu bỏ C4, nhánh x1 = T còn mâu thuẫn không?
+
 ### Giải thích: Chạy tay thuật toán DPLL + Unit Propagation trên công thức 3 biến
 
 Xét công thức CNF gồm 4 mệnh đề trên 3 biến $$(x_1, x_2, x_3)$$:
