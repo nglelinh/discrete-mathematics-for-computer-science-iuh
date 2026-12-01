@@ -185,6 +185,11 @@ Khi đọc tệp nhị phân hoặc phân tích bộ đệm dữ liệu, luôn t
 
 ## Ví dụ tính tay làm từng bước: Khi quên `htons()` biến cổng HTTP `80` thành `20480`!
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/endianness.mp4"></video>
+</div>
+
+
 Giả sử bạn viết một chương trình socket trên máy tính x86 (**Little-Endian**) và gửi cổng HTTP **$$80$$** (kiểu 16-bit không dấu `uint16`) mà quên chuyển sang Network Byte Order (**Big-Endian**):
 1. **Đổi $$80$$ sang 2 byte hex:** $$80 = 5 \times 16 + 0 = \texttt{0x0050}$$ (byte cao = `0x00`, byte thấp = `0x50`).
 2. **Máy Little-Endian ghi ra RAM theo thứ tự:** `50 00`.
