@@ -132,6 +132,11 @@ Nhiều phát biểu trong khoa học máy tính có dạng này:
 
 ### Giải thích: Theo dõi từng bước chứng minh kinh điển $$\sqrt{2}$$ là số vô tỉ
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sqrt2-irrational.mp4"></video>
+</div>
+
+
 Để thấy rõ sức mạnh của việc "tạm giả sử có tồn tại", hãy kiểm tra từng dòng của chứng minh 2.500 năm tuổi này:
 
 1. **Giả sử phản chứng**: Giả sử $$\sqrt{2}$$ là số **hữu tỉ**. Khi đó tồn tại hai số nguyên $$a, b \in \mathbb{Z}$$ ($$b \neq 0$$) sao cho $$\sqrt{2} = \frac{a}{b}$$ và phân số này **tối giản**, tức $$\gcd(a, b) = 1$$ (không cùng chia hết cho 2).
