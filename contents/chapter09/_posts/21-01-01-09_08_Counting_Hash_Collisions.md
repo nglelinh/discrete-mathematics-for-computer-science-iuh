@@ -217,6 +217,11 @@ Hãy kiểm chứng công thức của Matt Might $$E[\text{collisions}] = n - D
    - Kỳ vọng số lần bệnh nhân mới trùng mã với người đã nhập trước đó: $$1\,000 - 432{,}3 \approx 567{,}7$$ ca!
 
 ### Giải thích: Mẹo đếm ngược qua "số hộp trống"
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/hash-collisions.mp4"></video>
+</div>
+
 1. **Bước 1 — Chuyển bài toán sang từng hộp cố định:** Thay vì theo dõi đường đi phức tạp của $$n$$ quả bóng, hãy đứng tại **hộp thứ $$j$$** và hỏi: xác suất hộp $$j$$ hoàn toàn trống sau $$n$$ lần ném là bao nhiêu? Mỗi lần ném trượt hộp $$j$$ có xác suất $$1 - 1/D$$, nên sau $$n$$ lần độc lập là $$(1 - 1/D)^n$$.
 2. **Bước 2 — Cộng kỳ vọng cho cả $$D$$ hộp:** Đặt biến chỉ thị $$I_j = 1$$ nếu hộp $$j$$ trống, ngược lại $$0$$. Dù trạng thái các hộp phụ thuộc nhau, tính tuyến tính của kỳ vọng vẫn cho $$E[\text{empty}] = \sum_{j=1}^D E[I_j] = D(1 - 1/D)^n$$.
 3. **Bước 3 — Dùng định luật bảo toàn phần tử:** Tổng số phần tử chèn vào luôn tách làm đúng hai phần: phần tử "mở hộp mới" (bằng số hộp có bóng $$D - \text{empty}$$) và phần tử "va chạm vào hộp cũ".
