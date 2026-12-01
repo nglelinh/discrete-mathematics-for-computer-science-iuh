@@ -38,6 +38,10 @@ $$
 Kiểm tra bằng tay: nếu $$x = 1, y = 1$$, mệnh đề đầu ép $$z = 1$$; nếu $$x = 0$$, mệnh đề thứ hai ép $$z = 0$$! Không hề bị bùng nổ số lượng mệnh đề theo hàm mũ như cách khai triển SOP/POS thông thường!
 
 ### Khung giải thích: Quy trình 4 bước dùng SAT chứng minh mạch chip không có lỗi (nên đọc chậm)
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sat-miter.mp4"></video>
+</div>
+
 #### Bước 1: Ghép mạch gốc $$C_1$$ và mạch tối ưu $$C_2$$ qua cổng XOR (mạch Miter)
 Mục tiêu là đi tìm một đầu vào phản ví dụ $$x^*$$ sao cho $$C_1(x^*) \neq C_2(x^*)$$ (tức $$M(x^*) = 1$$).
 #### Bước 2: Mã hóa mạch thành CNF tuyến tính bằng Biến đổi Tseitin
