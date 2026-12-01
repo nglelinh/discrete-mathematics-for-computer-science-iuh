@@ -149,6 +149,11 @@ Xét một mô-đun thanh toán nhỏ có **3 tham số nhị phân** (mỗi tha
 4. **Kiểm tra thủ công:** Đếm cột cuối cùng — cả **12/12 cặp** đều xuất hiện đúng 1 lần, không thiếu cặp nào, trong khi số ca kiểm thử giảm một nửa (từ 8 xuống 4). Khi số tham số tăng lên 5–10 biến, tỷ lệ nén nhảy vọt từ $$324 \to 15$$ hoặc từ hàng chục nghìn xuống vài chục ca!
 
 ### Giải thích: Tại sao Pairwise đánh bại bùng nổ tổ hợp
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pairwise.mp4"></video>
+</div>
+
 1. **Bước 1 — Chiều sâu nhân nhanh hơn chiều rộng:** Mỗi khi thêm một tham số mới có 3 giá trị, không gian vét cạn nhân 3 ngay lập tức, còn số cặp mới cần phủ chỉ tăng tuyến tính theo số tham số hiện có.
 2. **Bước 2 — Một ca kiểm thử phủ nhiều cặp cùng lúc:** Với $$k$$ tham số, một dòng cấu hình duy nhất đồng thời kiểm tra $$\binom{k}{2}$$ cặp tham số. Nhờ tính "chia sẻ dòng" này, kích thước mảng phủ pairwise tăng xấp xỉ theo $$O(\log k)$$ thay vì $$O(v^k)$$.
 3. **Bước 3 — Nhắm trúng vùng mật độ lỗi cao:** Phần lớn lỗi tương thích đến từ một giá trị đơn lẻ (1-way) hoặc xung đột giữa hai thành phần (2-way, ví dụ Safari + OAuth).
