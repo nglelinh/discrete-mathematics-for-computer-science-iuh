@@ -40,6 +40,10 @@ Mọi kỹ thuật chứng minh ở Chương 3 (trực tiếp, phản chứng, q
    Từ vi nhân hệ điều hành **seL4** được chứng minh không lỗi bộ nhớ, thư viện mật mã của AWS, đến **AlphaProof** giải toán Olympic IMO bằng Lean 4, chứng minh hình thức đang mở ra chuẩn mực độ tin cậy cao nhất cho phần mềm và toán học.
 
 ### Giải thích: Máy tính kiểm tra bài chứng minh quy nạp $$2\sum_{i=0}^{n} i = n(n+1)$$ từng bước như thế nào?
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/lean-induct.mp4"></video>
+</div>
+
 
 Khi bạn viết chứng minh quy nạp trong Lean 4, bộ kiểm tra kiểu tự động sinh ra đúng 2 mục tiêu bắt buộc (không thể bỏ sót):
 - **Mục tiêu 1 (Cơ sở $$n = 0$$)**: Cần chứng minh $$2 \cdot \text{sum}(0) = 0 \cdot 1$$. Nhân tự rút gọn hai vế về `0 = 0` → khớp bằng tính phản xạ (`rfl`).
