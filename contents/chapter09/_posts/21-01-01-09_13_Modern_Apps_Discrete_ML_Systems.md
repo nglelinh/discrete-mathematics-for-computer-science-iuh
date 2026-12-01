@@ -37,6 +37,10 @@ Hãy xem bảng trên như một **chỉ mục tham khảo mở rộng**, không
 - **Logic mệnh đề & Tìm kiếm học từ xung đột (Kissat / CDCL):** Các bộ giải SAT hiện đại giải được công thức Boole hàng trăm nghìn biến bằng cách học mệnh đề xung đột (conflict clause learning) để cắt bỏ phần lớn không gian tìm kiếm $$2^n$$.
 
 ### Giải thích: Tính tay ngân sách bit của Binary Fuse Filter so với Bloom Filter
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/fuse-bloom.mp4"></video>
+</div>
+
 1. **Bước 1 — Cận dưới lý thuyết thông tin:** Với $$n = 1\,000\,000$$ khóa và tỷ lệ dương tính giả $$\varepsilon = 2^{-8} \approx 0{,}39\%$$, mọi bộ lọc đều cần ít nhất $$\log_2(1/\varepsilon) = 8$$ bit/khóa (tương đương $$1{,}00\text{ MB}$$).
 2. **Bước 2 — So sánh trực tiếp:** Bloom filter cổ điển tốn $$\approx 1{,}44 \times 8 = 11{,}52$$ bit/khóa ($$1{,}44\text{ MB}$$, dư 44%). Binary fuse filter chỉ cần khoảng $$1{,}13 \times 8 = 9{,}04$$ bit/khóa ($$1{,}13\text{ MB}$$), tiết kiệm hơn **21%** bộ nhớ RAM mà vẫn tra cứu nhanh hơn.
 3. **Bước 3 — Mẫu số chung của kỹ thuật hệ thống:** Cả ba công trình 2022–2024 đều chứng minh rằng chọn đúng mô hình toán rời rạc (tập xấp xỉ, đồ thị lưới, mệnh đề CNF) quyết định trực tiếp giới hạn tốc độ và bộ nhớ của phần mềm hiện đại.
