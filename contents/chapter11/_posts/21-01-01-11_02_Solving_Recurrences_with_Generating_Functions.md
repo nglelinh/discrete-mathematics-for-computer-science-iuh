@@ -189,6 +189,14 @@ Hãy chạy trọn 4 bước mà **không cần** tách nghiệm thuần nhất 
    $$G(x) = 3\sum_{n=0}^{\infty} 3^n x^n - 2\sum_{n=0}^{\infty} 2^n x^n = \sum_{n=0}^{\infty} \left(3^{n+1} - 2^{n+1}\right) x^n \;\Longrightarrow\; a_n = 3^{n+1} - 2^{n+1}.$$
    - **Kiểm tra tay:** $$n=0 \Rightarrow 3 - 2 = 1$$ (khớp $$a_0$$); $$n=1 \Rightarrow 9 - 4 = 5$$ (truy hồi: $$3(1)+2=5$$); $$n=2 \Rightarrow 27 - 8 = 19$$ (truy hồi: $$3(5)+4=19$$). Hoàn toàn chính xác!
 
+### Video ngắn: Giải truy hồi bằng hàm sinh (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/generating-functions.mp4"></video>
+</div>
+
+Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): tính a(0) đến a(3) theo a(n)=3a(n-1)+2ⁿ, đóng vào G(x), tách thành hai chuỗi hình học 3·3ⁿ và 2·2ⁿ; trừ từng cột khớp đúng dãy, ra a(n)=3ⁿ⁺¹−2ⁿ⁺¹. Đố: a(4)=3⁵−2⁵ bằng bao nhiêu?
+
 ### Giải thích: Tại sao phương pháp hàm sinh là "cỗ máy tự động"
 1. **Bước 1 — Cẩn thận chỉ số bắt đầu của tổng:** Luôn kiểm tra hệ thức truy hồi đúng từ $$n = 1$$ hay $$n = 2$$, và trừ đúng các số hạng đầu ($$a_0$$, $$a_1 x$$) khi viết vế trái theo $$G(x)$$.
 2. **Bước 2 — Gom mọi số hạng chứa $$G(x)$$ về một vế:** Hệ số đứng trước $$G(x)$$ chính là đa thức nghịch đảo của đa thức đặc trưng (ví dụ $$1 - 3x$$ ứng với $$r = 3$$).
