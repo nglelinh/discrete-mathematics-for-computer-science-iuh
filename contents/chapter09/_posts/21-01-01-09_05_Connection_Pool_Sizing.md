@@ -175,6 +175,11 @@ Giả sử ứng dụng web của bạn đang có **10.000 người dùng đồn
    - Kiểm tra hệ số tải trung bình: $$L / 20 = 5 / 20 = 25\%$$, đủ khoảng đệm gấp 4 lần cho các đợt tăng đột biến (burst) mà vẫn giữ CPU DB ở vùng thông lượng tối ưu.
 
 ### Giải thích: Vì sao pool nhỏ hơn lại chạy nhanh hơn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pool-little.mp4"></video>
+</div>
+
 1. **Bước 1 — Đếm đúng đại lượng:** Phần lớn thời gian trong một phiên, người dùng đang đọc màn hình chứ không giữ kết nối DB. Đại lượng quyết định kích thước pool là $$L = \lambda W$$, không phải tổng số người đang mở trình duyệt.
 2. **Bước 2 — Giới hạn vật lý nằm ở CPU và đĩa của DB:** Máy chủ 8 lõi tại một thời điểm chỉ thực thi tối đa 8 luồng CPU. Mở 180 kết nối đồng thời không tạo thêm lõi CPU nào — nó chỉ bắt PostgreSQL tốn chu kỳ đổi ngữ cảnh, đẩy cache CPU (L1/L2) bị xóa liên tục và kéo dài $$W$$.
 3. **Bước 3 — Vòng xoáy tích cực khi giữ pool gọn:** Khi xếp hàng ở tầng ứng dụng (pool size $$\approx 16\text{–}20$$), mỗi truy vấn vào DB được phục vụ nhanh gọn trong vài mili-giây ($$W$$ nhỏ), nên hàng đợi xả cực nhanh và độ trễ P99 giảm mạnh.
