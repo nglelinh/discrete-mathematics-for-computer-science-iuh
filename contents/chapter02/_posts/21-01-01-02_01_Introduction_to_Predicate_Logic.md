@@ -183,6 +183,11 @@ Các mệnh đề tương ứng:
 
 ### Giải thích: Kiểm tra bằng tay chân trị 4 công thức trên miền hữu hạn $$D = \{1, 2, 3\}$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/predicates.mp4"></video>
+</div>
+
+
 Để cảm nhận chính xác $$\forall$$ là phép `AND` còn $$\exists$$ là phép `OR`, hãy tự định giá trên miền nhỏ $$D = \{1, 2, 3\}$$ với vị từ $$P(x, y): \; x + y = 4$$:
 
 | Công thức | Mở rộng tường minh trên $$D = \{1, 2, 3\}$$ | Chân trị | Nhân chứng / Phản ví dụ |

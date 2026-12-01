@@ -333,5 +333,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('boolean-algebra', 'boolean_algebra', 'boolean_algebra.py', 'BooleanBasics', 'boolean-algebra.mp4'),
            ('propositions', 'propositions', 'propositions.py', 'WhatIsAProposition', 'propositions.mp4'),
            ('dpll-sat', 'dpll_sat', 'dpll_sat.py', 'DpllSat', 'dpll-sat.mp4'),
-           ('generating-functions', 'generating_functions', 'generating_functions.py', 'RecurrenceGF', 'generating-functions.mp4')]:
+           ('generating-functions', 'generating_functions', 'generating_functions.py', 'RecurrenceGF', 'generating-functions.mp4'),
+           ('predicates', 'predicates', 'predicates.py', 'PredicateQuantifiers', 'predicates.mp4')]:
     _circuit(*_a)
