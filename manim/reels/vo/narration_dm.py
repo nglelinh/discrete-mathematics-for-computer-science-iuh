@@ -327,5 +327,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('cyk-aabb', 'cyk', 'cyk.py', 'CykAabb', 'cyk-aabb.mp4'),
            ('trees-intro', 'trees', 'trees.py', 'WhatIsATree', 'trees-intro.mp4'),
            ('logical-ops', 'logical_ops', 'logical_ops.py', 'LogicalOps', 'logical-ops.mp4'),
-           ('hanoi-recurrence', 'hanoi_recurrence', 'hanoi_recurrence.py', 'HanoiRecurrence', 'hanoi-recurrence.mp4')]:
+           ('hanoi-recurrence', 'hanoi_recurrence', 'hanoi_recurrence.py', 'HanoiRecurrence', 'hanoi-recurrence.mp4'),
+           ('contrapositive', 'truth_tables', 'truth_tables.py', 'Contrapositive', 'contrapositive.mp4')]:
     _circuit(*_a)

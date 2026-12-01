@@ -103,6 +103,14 @@ Với 3 biến $$p, q, r$$:
 
 Khi lập bảng, nên thêm cột phụ cho từng biểu thức con để theo dõi rõ từng bước tính toán.
 
+### Video ngắn: Luật phản đảo và bảng chân trị (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/contrapositive.mp4"></video>
+</div>
+
+Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): lập bảng bốn dòng cho p → q và ¬q → ¬p; hai cột khớp từng dòng nên tương đương, đó là luật phản đảo. Câu đảo q → p lệch ở dòng hai và dòng ba. Đố: dòng nào là phản ví dụ gọn nhất?
+
 ### Giải thích: Tính tay bảng chân trị và chứng minh luật phản đảo $$(p \to q) \equiv (\neg q \to \neg p)$$
 
 Thay vì thuộc lòng rằng *"Nếu trời mưa thì đường ướt"* tương đương với *"Nếu đường không ướt thì trời không mưa"*, hãy kiểm chứng từng ô bằng tay với $$n = 2$$ biến ($$2^2 = 4$$ dòng):
