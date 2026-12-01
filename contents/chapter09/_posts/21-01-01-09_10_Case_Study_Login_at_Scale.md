@@ -268,6 +268,11 @@ Trước khi triển khai bản vá lên production, một kỹ sư trưởng s�
 5. **Cardinality của Prometheus:** Gắn nhãn `user_id` cho 1 triệu DAU tạo ra $$1\,000\,000$$ time-series riêng lẻ (tốn hàng GB RAM); đổi sang nhãn `auth_method` (3 giá trị) $$\times$$ `status_code` (4 giá trị) chỉ tạo tối đa $$3 \times 4 = 12$$ time-series!
 
 ### Giải thích: Tư duy kiến trúc hệ thống bằng toán rời rạc
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/login-scale.mp4"></video>
+</div>
+
 1. **Bước 1 — Mọi sự cố vận hành đều có "chữ ký toán học":** Độ trễ tăng khi tăng pool là chữ ký của tranh chấp hàng đợi; lỗi lặp khóa bất ngờ là chữ ký của $$\sqrt{D}$$; RAM tăng đều theo lượng người dùng là chữ ký của cardinality không chặn.
 2. **Bước 2 — Tính bậc độ lớn trước khi viết code:** Chỉ cần 5 phép tính nháp ($$L=\lambda W$$, $$\prod v_i$$, $$1{,}177\sqrt{D}$$, số byte/ký tự, $$\prod \vert V_i \vert$$) đã loại bỏ được phần lớn lỗi kiến trúc ngay trên giấy.
 3. **Bước 3 — Hệ thống bền vững nhờ chặn cận trên:** Mọi tài nguyên hữu hạn (kết nối DB, số ca CI, bộ nhớ metric) phải được chặn bằng các đại lượng có cận trên tường minh thay vì để tăng tự do theo lưu lượng người dùng.

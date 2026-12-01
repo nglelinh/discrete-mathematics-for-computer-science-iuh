@@ -348,5 +348,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('pool-little', 'pool_little', 'pool_little.py', 'LittlePool', 'pool-little.mp4'),
            ('pairwise', 'pairwise', 'pairwise.py', 'PairwisePay', 'pairwise.mp4'),
            ('hash-collisions', 'hash_collisions', 'hash_collisions.py', 'MightMatches', 'hash-collisions.mp4'),
-           ('hll-cardinality', 'hll_cardinality', 'hll_cardinality.py', 'HllCard', 'hll-cardinality.mp4')]:
+           ('hll-cardinality', 'hll_cardinality', 'hll_cardinality.py', 'HllCard', 'hll-cardinality.mp4'),
+           ('login-scale', 'login_scale', 'login_scale.py', 'TaskFlowLogin', 'login-scale.mp4')]:
     _circuit(*_a)
