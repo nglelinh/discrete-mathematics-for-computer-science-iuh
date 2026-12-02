@@ -135,6 +135,10 @@ Cho $$A = \{a_1, a_2, \ldots, a_m\}$$ và $$B = \{b_1, b_2, \ldots, b_n\}$$. Ma 
 
 ### Giải thích: Biểu diễn quan hệ chia hết trên $$A = \{1, 2, 3, 4\}$$ theo đủ 4 cách
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/divides-rel.mp4"></video>
+</div>
+
 Xét tập $$A = \{1, 2, 3, 4\}$$ và quan hệ $$R$$ trên $$A$$ định nghĩa bởi $$aRb \iff a \mid b$$ ($$a$$ là ước của $$b$$).
 
 1. **Cách 1 — Mô tả bằng tính chất**:
