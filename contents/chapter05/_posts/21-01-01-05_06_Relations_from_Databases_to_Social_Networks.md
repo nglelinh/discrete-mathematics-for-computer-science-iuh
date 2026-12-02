@@ -150,6 +150,10 @@ Khi dữ liệu ngày càng có nhiều liên kết phức tạp, vai trò của
 
 ### Giải thích: Tính tay tính năng "Bạn có thể biết" bằng bình phương ma trận quan hệ $$M_R^2$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/friend-mr2.mp4"></video>
+</div>
+
 Giả sử một mạng xã hội nhỏ có 4 người dùng `1: An`, `2: Bình`, `3: Chi`, `4: Dũng` với quan hệ bạn bè đối xứng gồm 4 cặp: `(An–Bình)`, `(An–Chi)`, `(Bình–Dũng)`, `(Chi–Dũng)` (chú ý: `An` và `Dũng` **chưa** kết bạn với nhau).
 
 1. **Ma trận kề đối xứng $$M_R$$**:
