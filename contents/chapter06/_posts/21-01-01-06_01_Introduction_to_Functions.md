@@ -209,6 +209,10 @@ class MockModel:
 
 ### Phân biệt quan hệ với hàm số, tách bạch Domain–Codomain–Range và đếm số hàm trên tập nhỏ
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/func-check.mp4"></video>
+</div>
+
 Xét hai tập hữu hạn $$A = \{1, 2, 3\}$$ và $$B = \{a, b\}$$.
 
 **Phần A — Kiểm tra 3 quan hệ $$R \subseteq A \times B$$ xem cái nào là hàm toàn phần $$A \to B$$**:
