@@ -605,6 +605,10 @@ def lambda_handler(event: dict, context) -> dict:
 
 ### Giải thích: Chạy tay một chuỗi `filter–map–reduce` và một bước học tham số của hàm $$f_w(x)$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pipe-grad.mp4"></video>
+</div>
+
 **Phần A — Chuỗi xử lý hàm thuần khiết (Pure Pipeline)**
 
 Cho danh sách điểm số `S = [4, 7, 9, 5, 10]`. Ta ghép 3 hàm bậc cao nối tiếp nhau (không hề làm biến đổi mảng gốc `S`):
