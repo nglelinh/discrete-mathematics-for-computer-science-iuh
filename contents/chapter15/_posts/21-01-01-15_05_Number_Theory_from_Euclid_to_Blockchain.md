@@ -71,6 +71,11 @@ Công bố công khai số nguyên tố $$p = 23$$ và phần tử sinh $$g = 5$
 Cả hai cùng thu được **khóa chung $$K = 2$$** ngay trước mắt kẻ nghe lén Eve (chỉ thấy $$23, 5, 8, 19$$)!
 
 ### Giải thích: 4 cột mốc biến Lý thuyết Số thành hạ tầng niềm tin số
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dh-key.mp4"></video>
+</div>
+
 #### Bước 1: Sự ra đời của Hàm một chiều (1976)
 Diffie–Hellman chứng minh hai người lạ hoàn toàn có thể thiết lập bí mật chung trên kênh công khai nhờ độ khó của logarit rời rạc.
 

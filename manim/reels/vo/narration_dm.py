@@ -380,5 +380,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('binsearch-inv', 'binsearch_inv', 'binsearch_inv.py', 'BinsearchInv', 'binsearch-inv.mp4'),
            ('nt-apps', 'nt_apps', 'nt_apps.py', 'NtApps', 'nt-apps.mp4'),
            ('lwe-pq', 'lwe_pq', 'lwe_pq.py', 'LwePq', 'lwe-pq.mp4'),
-           ('loop-count', 'loop_count', 'loop_count.py', 'LoopCount', 'loop-count.mp4')]:
+           ('loop-count', 'loop_count', 'loop_count.py', 'LoopCount', 'loop-count.mp4'),
+           ('dh-key', 'dh_key', 'dh_key.py', 'DhKey', 'dh-key.mp4')]:
     _circuit(*_a)
