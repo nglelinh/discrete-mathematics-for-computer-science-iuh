@@ -72,6 +72,11 @@ Sau khi có ngôn ngữ tiệm cận Big-O ở bài trước, mục này trình 
    $$
 
 ### Giải thích: Quy trình 4 bước tính độ phức tạp của mọi đoạn mã
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/loop-count.mp4"></video>
+</div>
+
 #### Bước 1: Chọn phép toán cơ bản (Basic Operation)
 Thường là phép so sánh (trong sắp xếp/tìm kiếm) hoặc phép nhân/cộng nằm ở vòng lặp sâu nhất.
 
