@@ -43,6 +43,11 @@ Giả sử khóa bí mật là $$\mathbf{s} = (3, 5)^\top \in \mathbb{Z}_{17}^2$
 Nếu kẻ tấn công thử khử Gauss trực tiếp trên hệ $$(2s_1 + s_2 = 12,\; 4s_1 + 3s_2 = 9) \pmod{17}$$: lấy PT2 trừ $$2\times$$PT1 được $$s_2 \equiv 9 - 24 = -15 \equiv 2 \pmod{17}$$ — **sai hoàn toàn so với đáp án thật $$s_2 = 5$$**! Ở kích thước thực tế $$n = 512..1024$$, tổ hợp tuyến tính làm nhiễu khuếch đại che phủ hoàn toàn khóa bí mật!
 
 ### Giải thích: 4 bước chuyển đổi Internet sang Kỷ nguyên Hậu lượng tử
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/lwe-pq.mp4"></video>
+</div>
+
 #### Bước 1: Phòng thủ sớm trước tấn công "Thu thập hôm nay, giải mã tương lai"
 Dữ liệu mã hóa bằng RSA/ECC truyền hôm nay có thể bị lưu lại chờ máy tính lượng tử giải mã sau 10–15 năm.
 #### Bước 2: Chuyển nền tảng toán học từ Số học Nhân sang Đại số Tuyến tính có Nhiễu (LWE/Module-LWE)
