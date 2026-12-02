@@ -178,6 +178,11 @@ Nguyên lý chuồng chim cho thấy sức mạnh của một sự thật hiển
    Với gói tin $$n = 7$$ bit ($$2^7 = 128$$ chuỗi), mỗi từ mã sửa được 1 bit lỗi chiếm đúng $$1 + 7 = 8$$ chuỗi. Số từ mã tối đa là $$\lfloor 128 / 8 \rfloor = 16 = 2^4$$ — nghĩa là dùng **3 bit kiểm tra** bảo vệ **4 bit dữ liệu** đạt đúng giới hạn lý thuyết không thừa một trạng thái nào!
 
 ### Giải thích: 3 bước dùng Dirichlet để phản biện các tuyên bố công nghệ "quá tốt để là thật"
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pigeon-compress.mp4"></video>
+</div>
+
 #### Bước 1: Đếm kích thước tập đầu vào (miền xác định) và tập đầu ra (miền giá trị)
 Mọi thuật toán không mất mát (mã hóa, nén, băm không va chạm) đều đòi hỏi ánh xạ **đơn ánh** $$f: A \to B$$, tức bắt buộc $$\vert A\vert \le \vert B\vert$$.
 
