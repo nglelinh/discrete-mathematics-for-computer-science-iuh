@@ -372,5 +372,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('compose-undo', 'compose_undo', 'compose_undo.py', 'ComposeUndo', 'compose-undo.mp4'),
            ('pipe-grad', 'pipe_grad', 'pipe_grad.py', 'PipeGrad', 'pipe-grad.mp4'),
            ('crack-time', 'crack_time', 'crack_time.py', 'CrackTime', 'crack-time.mp4'),
-           ('pigeon-compress', 'pigeon_compress', 'pigeon_compress.py', 'PigeonCompress', 'pigeon-compress.mp4')]:
+           ('pigeon-compress', 'pigeon_compress', 'pigeon_compress.py', 'PigeonCompress', 'pigeon-compress.mp4'),
+           ('filter-floor', 'filter_floor', 'filter_floor.py', 'FilterFloor', 'filter-floor.mp4')]:
     _circuit(*_a)

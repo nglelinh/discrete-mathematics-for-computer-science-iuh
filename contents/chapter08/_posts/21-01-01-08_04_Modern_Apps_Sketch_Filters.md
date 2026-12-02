@@ -34,6 +34,11 @@ Trong công trình trên tạp chí *J. Exp. Algorithmics* (2022), Graf và Lemi
 3. **Bộ lọc tĩnh 2022–2026 (Binary Fuse & Ribbon):** Bộ lọc Binary Fuse (Graf & Lemire, 2022) tiến sát sàn lý thuyết chỉ còn dư $$8\text{–}13\%$$ — gọn hơn hẳn mức dư $$44\%$$ ($$1.44\log_2(1/\varepsilon)$$) của Bloom filter kinh điển!
 
 ### Giải thích: Tính tay số MB RAM cho 10 triệu khóa ở mức $$\varepsilon = 1/256$$
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/filter-floor.mp4"></video>
+</div>
+
 #### Bước 1: Tính sàn lý thuyết chuồng bồ câu
 Với tỷ lệ dương tính giả $$\varepsilon = 2^{-8} \approx 0.39\%$$, sàn lý thuyết tối thiểu là:
 $$
