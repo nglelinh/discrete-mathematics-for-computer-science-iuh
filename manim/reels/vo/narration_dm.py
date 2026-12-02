@@ -393,5 +393,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('pump-01', 'pump_01', 'pump_01.py', 'Pump01', 'pump-01.mp4'),
            ('sat3', 'sat3', 'sat3.py', 'Sat3', 'sat3.mp4'),
            ('mealy-moore', 'mealy_moore', 'mealy_moore.py', 'MealyMoore', 'mealy-moore.mp4'),
-           ('kleene', 'kleene', 'kleene.py', 'Kleene', 'kleene.mp4')]:
+           ('kleene', 'kleene', 'kleene.py', 'Kleene', 'kleene.mp4'),
+           ('closure-regular', 'closure_regular', 'closure_regular.py', 'ClosureRegular', 'closure-regular.mp4')]:
     _circuit(*_a)

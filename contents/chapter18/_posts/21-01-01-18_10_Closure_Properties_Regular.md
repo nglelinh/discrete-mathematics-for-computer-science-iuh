@@ -90,6 +90,10 @@ Ta chứng minh bằng các phép dựng tường minh sau:
 
 ## Ô-tô-mát tích — chứng minh phép giao
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/closure-regular.mp4"></video>
+</div>
+
 Với ô-tô-mát tích của hai DFA $$M_1$$ và $$M_2$$, ta có bất biến: sau khi đọc chuỗi $$w$$, máy tích ở trạng thái $$(p,q)$$ khi và chỉ khi $$w$$ đưa $$M_1$$ đến $$p$$ và đưa $$M_2$$ đến $$q$$. Vì $$F = F_1 \times F_2$$, chuỗi $$w$$ được chấp nhận khi và chỉ khi nó được chấp nhận bởi cả hai máy. $$\square$$
 
 ## Bài tập
