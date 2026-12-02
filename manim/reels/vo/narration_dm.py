@@ -366,5 +366,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('divides-rel', 'divides_rel', 'divides_rel.py', 'DividesRel', 'divides-rel.mp4'),
            ('relation-props', 'relation_props', 'relation_props.py', 'RelationProps', 'relation-props.mp4'),
            ('closures-rst', 'closures_rst', 'closures_rst.py', 'ClosuresRst', 'closures-rst.mp4'),
-           ('friend-mr2', 'friend_mr2', 'friend_mr2.py', 'FriendMr2', 'friend-mr2.mp4')]:
+           ('friend-mr2', 'friend_mr2', 'friend_mr2.py', 'FriendMr2', 'friend-mr2.mp4'),
+           ('rdl-message', 'rdl_message', 'rdl_message.py', 'RdlMessage', 'rdl-message.mp4')]:
     _circuit(*_a)

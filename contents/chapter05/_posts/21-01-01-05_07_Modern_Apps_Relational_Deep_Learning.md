@@ -42,6 +42,10 @@ Không cần đi sâu vào lý thuyết GNN, ta vẫn thấy rõ phần lõi to�
 
 ### Giải thích: Chuyển tay 3 bảng dữ liệu thành đồ thị quan hệ và tính 1 bước truyền thông điệp
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/rdl-message.mp4"></video>
+</div>
+
 Xét cơ sở dữ liệu mini gồm 3 bảng:
 - **`Users`**: `U1 (An)`, `U2 (Bình)`
 - **`Orders`** (có khóa ngoại `user_id` $$\to$$ `Users` và `prod_id` $$\to$$ `Products`):
