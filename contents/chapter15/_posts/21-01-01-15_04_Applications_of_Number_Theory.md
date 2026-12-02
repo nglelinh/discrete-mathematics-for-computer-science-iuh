@@ -72,6 +72,11 @@ $$
 Vì $$d_k \neq d_{k+1}$$ nằm trong $$\{0,\dots,10\}$$ nên $$1 \le \lvert d_k - d_{k+1}\rvert \le 10$$ — **không bao giờ chia hết cho số nguyên tố 11**! Do đó ISBN-10 phát hiện 100% mọi lỗi đảo chỗ hai chữ số liền kề!
 
 ### Giải thích: 4 nguyên tắc chọn công cụ Lý thuyết Số trong Phần mềm
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/nt-apps.mp4"></video>
+</div>
+
 #### Bước 1: Dùng số nguyên tố làm kích thước bảng băm và modulo kiểm tra
 Số nguyên tố triệt tiêu mọi ước chung bất ngờ (như lý do ISBN-10 chọn $$p = 11$$ thay vì $$10$$!).
 
