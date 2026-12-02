@@ -370,5 +370,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('rdl-message', 'rdl_message', 'rdl_message.py', 'RdlMessage', 'rdl-message.mp4'),
            ('func-check', 'func_check', 'func_check.py', 'FuncCheck', 'func-check.mp4'),
            ('compose-undo', 'compose_undo', 'compose_undo.py', 'ComposeUndo', 'compose-undo.mp4'),
-           ('pipe-grad', 'pipe_grad', 'pipe_grad.py', 'PipeGrad', 'pipe-grad.mp4')]:
+           ('pipe-grad', 'pipe_grad', 'pipe_grad.py', 'PipeGrad', 'pipe-grad.mp4'),
+           ('crack-time', 'crack_time', 'crack_time.py', 'CrackTime', 'crack-time.mp4')]:
     _circuit(*_a)

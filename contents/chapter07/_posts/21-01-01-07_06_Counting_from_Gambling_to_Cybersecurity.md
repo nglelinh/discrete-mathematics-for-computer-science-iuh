@@ -323,6 +323,11 @@ Giả sử kẻ tấn công dùng dàn GPU thử được $$10^{10}$$ mật kh�
    - Entropy: $$H = 4 \times 11 = \mathbf{44\text{ bit}}$$ (tăng lên 5 từ đạt $$55\text{ bit}$$, tức hơn **57 ngày** ở tốc độ 10 tỷ/giây — và nếu băm chậm bằng Argon2 ở $$10^4$$ lần/giây thì mất tới **57 triệu năm**!).
 
 ### Giải thích: 3 bước kiểm định độ an toàn của một mã bí mật bằng phép đếm
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/crack-time.mp4"></video>
+</div>
+
 #### Bước 1: Tính không gian khóa THỰC TẾ, không phải lý thuyết
 Một mật khẩu 8 ký tự có chữ hoa/thường/số/ký tự đặc biệt có không gian lý thuyết $$94^8 \approx 6\times 10^{15}$$, nhưng nếu người dùng chọn theo mẫu `Ten + NamSinh + !`, không gian thực tế tụt xuống chỉ còn vài triệu — kẻ tấn công dùng từ điển phá trong chưa đầy 1 giây!
 
