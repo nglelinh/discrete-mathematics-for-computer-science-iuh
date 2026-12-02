@@ -206,6 +206,11 @@ Cho đồ thị vô hướng 4 đỉnh $$V = \{0, 1, 2, 3\}$$ với 4 cạnh $$E
    - Danh sách kề (4 byte/ID): $$2 \times 500\,000 \times 4 = 4\text{ MB}$$ — nhỏ hơn **2.500 lần**!
 
 ### Giải thích: Quy tắc 3 bước chọn cấu trúc biểu diễn đồ thị trong thực tế
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/graph-repr.mp4"></video>
+</div>
+
 1. **Bước 1 — Ước lượng mật độ $$\vert E \vert / \vert V \vert^2$$:** Hầu hết đồ thị ngoài đời thực đều thưa ($$\vert E \vert \ll \vert V \vert^2$$), nên **Danh sách kề** là lựa chọn mặc định cho 90% bài toán thuật toán (BFS, DFS, Dijkstra).
 2. **Bước 2 — Khi nào chọn Ma trận kề?** Chỉ chọn khi $$\vert V \vert$$ nhỏ (thường $$\le 5\,000$$), đồ thị dày, cần tra cứu `(u, v) in E` liên tục trong $$O(1)$$, hoặc cần chạy các thuật toán ma trận như Floyd–Warshall, PageRank, đếm đường đi bằng $$A^k$$.
 3. **Bước 3 — Tối ưu bộ nhớ đệm CPU (CSR):** Với đồ thị tĩnh khổng lồ (như lưới GraphCast hay đồ thị web), nén danh sách kề thành 2 mảng phẳng liên tiếp (*Compressed Sparse Row — CSR*) để vừa tiết kiệm RAM $$\Theta(V+E)$$ vừa thân thiện với CPU/GPU cache.
