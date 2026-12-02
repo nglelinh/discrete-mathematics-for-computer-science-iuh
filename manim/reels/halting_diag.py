@@ -31,7 +31,7 @@ class HaltingDiag(GlowReel):
         # 1 ---- hook: bộ soi mã hoàn hảo
         hb = box("H: bộ soi mã", [0, 3.6, 0], CYAN, w=3.0, h=1.0, size=24)
         inp = arrow([-3.6, 3.6, 0], [-1.55, 3.6, 0], SOFT)
-        li = txt("chương trình P, đầu vào w", 17, SOFT).move_to([-2.6, 4.15, 0])
+        li = txt("P và đầu vào w", 17, SOFT).move_to([-2.6, 4.1, 0])
         o1, o2 = arrow([1.55, 3.8, 0], [3.4, 4.4, 0], LIME), arrow([1.55, 3.4, 0], [3.4, 2.8, 0], WARN)
         t1, t2 = txt("dừng", 18, LIME).move_to([3.3, 4.8, 0]), txt("lặp mãi", 18, WARN).move_to([3.2, 2.4, 0])
         q = VGroup(txt("Có tồn tại H luôn trả lời đúng, mọi P, mọi w?", 21, INK), txt("Turing 1936: KHÔNG, và chứng minh được.", 22, GOLD)).arrange(DOWN, buff=0.22).move_to([0, 0.9, 0])
@@ -73,9 +73,9 @@ class HaltingDiag(GlowReel):
         # 3 ---- định lý bù: chạy song song
         ya, yb = 4.2, 2.8
         ta = VGroup(txt("máy nhận L", 19, CYAN).move_to([-2.7, ya + 0.45, 0]), Line([-3.4, ya, 0], [3.4, ya, 0], color=DIM, stroke_width=3))
-        tb = VGroup(txt("máy nhận phần bù L̄", 19, PEACH).move_to([-2.2, yb + 0.45, 0]), Line([-3.4, yb, 0], [3.4, yb, 0], color=DIM, stroke_width=3))
+        tb = VGroup(txt("máy nhận phần bù của L", 19, PEACH).move_to([-1.9, yb + 0.45, 0]), Line([-3.4, yb, 0], [3.4, yb, 0], color=DIM, stroke_width=3))
         stp = txt("dừng!", 24, LIME).move_to([0.6, yb - 0.55, 0])
-        n3 = VGroup(txt("chạy luân phiên từng bước: chắc chắn một máy dừng", 19, INK), txt("L và L̄ cùng RE ⇒ L quyết định được", 21, GOLD)).arrange(DOWN, buff=0.25).move_to([0, 0.6, 0])
+        n3 = VGroup(txt("chạy luân phiên từng bước: chắc chắn một máy dừng", 19, INK), txt("L và phần bù cùng RE ⇒ L quyết định được", 20, GOLD)).arrange(DOWN, buff=0.25).move_to([0, 0.6, 0])
         self.beat("comp", "L và phần bù cùng RE ⇒ quyết định được",
                   "Một định lý đẹp: nếu cả ngôn ngữ L và phần bù của nó đều là RE thì L quyết định được. Lý do: chạy hai máy nhận dạng luân phiên từng bước. Chuỗi w hoặc thuộc L, hoặc thuộc phần bù, nên chắc chắn một trong hai máy sẽ dừng. Ai dừng trước thì ta có câu trả lời. Hãy nhớ định lý này, lát nữa ta sẽ dùng.",
                   FadeIn(ta), FadeIn(tb), title="Chạy song song hai máy")
