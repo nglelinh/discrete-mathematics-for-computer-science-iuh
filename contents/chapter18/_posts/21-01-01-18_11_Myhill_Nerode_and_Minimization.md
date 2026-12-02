@@ -35,6 +35,10 @@ excerpt: "Quan hệ tương đương Myhill–Nerode ~L, định lý Myhill–Ne
 
 ## Kiến thức cần nhớ: Định lý Myhill–Nerode & Tối tiểu hóa DFA
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/myhill-nerode.mp4"></video>
+</div>
+
 ### 1. Quan hệ Tương đương Myhill–Nerode ($$x \equiv_L y$$)
 - **Bản chất:** Hai chuỗi tiền tố $$x, y \in \Sigma^*$$ gọi là **không phân biệt được theo $$L$$** ($$x \equiv_L y$$) nếu với **MỌI** hậu tố $$z \in \Sigma^*$$:
   $$
