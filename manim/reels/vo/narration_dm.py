@@ -357,5 +357,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('lean-induct', 'lean_induct', 'lean_induct.py', 'LeanInduct', 'lean-induct.mp4'),
            ('smt-mid', 'smt_mid', 'smt_mid.py', 'SmtMid', 'smt-mid.mp4'),
            ('flash-hbm', 'flash_hbm', 'flash_hbm.py', 'FlashHbm', 'flash-hbm.mp4'),
-           ('sat-miter', 'sat_miter', 'sat_miter.py', 'SatMiter', 'sat-miter.mp4')]:
+           ('sat-miter', 'sat_miter', 'sat_miter.py', 'SatMiter', 'sat-miter.mp4'),
+           ('powerset-bits', 'powerset_bits', 'powerset_bits.py', 'PowersetBits', 'powerset-bits.mp4')]:
     _circuit(*_a)

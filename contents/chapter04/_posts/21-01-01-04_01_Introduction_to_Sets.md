@@ -288,6 +288,10 @@ $\text{pow}(\text{pow}(\{1\})) = \{\emptyset, \{\emptyset\}, \{\{1\}\}, \{\empty
 
 ### Giải thích: Ánh xạ 1–1 giữa Tập lũy thừa $$\mathcal{P}(\{a, b, c\})$$ và 8 chuỗi nhị phân 3-bit
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/powerset-bits.mp4"></video>
+</div>
+
 Với tập $$A = \{a, b, c\}$$ có $$n = 3$$ phần tử, mỗi phần tử có đúng 2 lựa chọn độc lập (`1` = chọn vào tập con, `0` = không chọn), tạo ra đúng $$2^3 = 8$$ tập con:
 
 | Bitmask `(a, b, c)` | Giá trị thập phân | Tập con tương ứng trong $$\mathcal{P}(A)$$ | Số phần tử |
