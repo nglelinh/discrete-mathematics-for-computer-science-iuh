@@ -376,5 +376,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('filter-floor', 'filter_floor', 'filter_floor.py', 'FilterFloor', 'filter-floor.mp4'),
            ('graph-repr', 'graph_repr', 'graph_repr.py', 'GraphRepr', 'graph-repr.mp4'),
            ('paths-dag', 'paths_dag', 'paths_dag.py', 'PathsDag', 'paths-dag.mp4'),
-           ('graphcast-mesh', 'graphcast_mesh', 'graphcast_mesh.py', 'GraphcastMesh', 'graphcast-mesh.mp4')]:
+           ('graphcast-mesh', 'graphcast_mesh', 'graphcast_mesh.py', 'GraphcastMesh', 'graphcast-mesh.mp4'),
+           ('binsearch-inv', 'binsearch_inv', 'binsearch_inv.py', 'BinsearchInv', 'binsearch-inv.mp4')]:
     _circuit(*_a)

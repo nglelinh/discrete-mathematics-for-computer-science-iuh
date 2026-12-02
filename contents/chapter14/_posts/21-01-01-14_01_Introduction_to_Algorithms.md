@@ -62,6 +62,11 @@ Tìm khóa $$x = 23$$ trong mảng đã sắp xếp $$A[0..7] = [3, 7, 11, 15, 1
 - **Tổng quát cho $$n = 10^9$$:** Sau mỗi bước độ dài đoạn giảm một nửa, nên số bước tối đa là $$\lfloor \log_2(10^9) \rfloor + 1 = 30$$!
 
 ### Giải thích: Quy trình 4 bước thiết kế một Thuật toán đáng tin cậy
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/binsearch-inv.mp4"></video>
+</div>
+
 #### Bước 1: Phát biểu rõ Tiền điều kiện (Precondition) và Hậu điều kiện (Postcondition)
 Ví dụ: tìm kiếm nhị phân đòi hỏi tiền điều kiện **mảng phải đã được sắp xếp**; nếu thiếu điều kiện này, thuật toán sẽ trả kết quả sai dù code không báo lỗi!
 
