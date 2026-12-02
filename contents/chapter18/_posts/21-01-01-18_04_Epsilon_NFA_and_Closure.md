@@ -57,6 +57,11 @@ Xét $$\varepsilon$$-NFA có các cung: $$q_0 \xrightarrow{\varepsilon} q_1$$, $
    - Lấy $$\mathrm{ECLOSE}$$ một lần nữa: $$\mathrm{ECLOSE}(\{q_2, q_3\}) = \{q_2\} \cup \{q_2, q_3\} = \{q_2, q_3\}$$!
 
 ### Giải thích: 4 bước khử cung $$\varepsilon$$ an toàn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/eps-nfa.mp4"></video>
+</div>
+
 #### Bước 1: Tính sẵn bảng $$\mathrm{ECLOSE}(q)$$ cho mọi trạng thái $$q$$
 Chỉ đi theo cung $$\varepsilon$$; nhớ rằng mọi trạng thái luôn chứa chính nó trong $$\mathrm{ECLOSE}$$.
 
