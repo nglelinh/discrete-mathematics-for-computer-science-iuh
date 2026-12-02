@@ -85,6 +85,10 @@ Việc luyện tập trên nhiều dạng bài khác nhau giúp hệ thống hó
 
 ### Giải thích: Giải mẫu trọn vẹn một bài thi tổng hợp từ $$R$$ đến ba loại bao đóng
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/closures-rst.mp4"></video>
+</div>
+
 Cho tập $$A = \{1, 2, 3\}$$ và quan hệ $$R = \{(1,1), (1,2), (2,3), (3,3)\}$$. Hãy xác định 4 tính chất cơ bản và tìm $$r(R), s(R), t(R)$$.
 
 1. **Bước 1 — Viết ma trận quan hệ $$M_R$$**:
