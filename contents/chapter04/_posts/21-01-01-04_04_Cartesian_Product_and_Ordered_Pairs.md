@@ -148,6 +148,10 @@ Nếu $$A = \emptyset$$ hoặc $$B = \emptyset$$ thì $$A \times B = \emptyset$$
 
 ### Giải thích: Tính tay kích thước `CROSS JOIN` (Tích Descartes) và tránh bẫy bùng nổ dòng trong SQL
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/cross-join.mp4"></video>
+</div>
+
 Giả sử cửa hàng áo thun có:
 - Tập kích cỡ $$S = \{\text{M}, \text{L}\}$$ ($$\vert S \vert = 2$$)
 - Tập màu sắc $$C = \{\text{Đen}, \text{Trắng}, \text{Xanh}\}$$ ($$\vert C \vert = 3$$)
