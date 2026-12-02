@@ -210,6 +210,10 @@ not (x in A and x in B) == (x not in A) or (x not in B)
 
 ### Giải thích: Tính tay 4 phép toán tập hợp bằng cả Tập hợp và Bitvector 6-bit
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/set-bitops.mp4"></video>
+</div>
+
 Cho tập vũ trụ 6 quyền truy cập $$U = \{0:\text{read}, 1:\text{write}, 2:\text{exec}, 3:\text{del}, 4:\text{share}, 5:\text{admin}\}$$.
 - Vai trò `Editor`: $$A = \{0, 1, 4\}$$ → bitvector 6-bit (bit 5 bên trái → bit 0 bên phải): `010011`.
 - Vai trò `Reviewer`: $$B = \{0, 2, 4\}$$ → bitvector 6-bit: `010101`.
