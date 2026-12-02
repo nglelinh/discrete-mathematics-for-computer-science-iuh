@@ -112,7 +112,7 @@ class Kleene(GlowReel):
 
         # 4 ---- công thức R00 mới
         fm = VGroup(mono("R00' = R00 + R01 · R11* · R10", 20, GOLD), mono("= 0 + 1 · 0* · 1", 22, CYAN)).arrange(DOWN, buff=0.3).move_to([0, 0.5, 0])
-        ll0b = mono("0 + 10*1", 22, CYAN).move_to(P["q0"] + [0, 1.35, 0])
+        ll0b = mono("0 + 10*1", 22, CYAN).move_to(P["q0"] + [0, 1.65, 0])
         self.beat("formula", "R00 mới = R00 + R01 · R11* · R10",
                   "Xoá q một, nhưng phải giữ lại mọi khả năng. Trên q không, đã có vòng lặp nhãn không. Ta cộng thêm đường đi tắt qua q một: một, rồi không sao, rồi một. Nhãn mới của vòng lặp là không cộng một, không sao, một. Công thức tổng quát là R i j cộng R i k nhân R k k sao nhân R k j.",
                   FadeIn(fm[0]), title="Công thức khử trạng thái")
@@ -120,7 +120,7 @@ class Kleene(GlowReel):
         self.adv(1.2, *[FadeOut(m) for m in (q1, e01, e10, lp1, l01, l10, ll1)])
         self.adv(1.4, FadeIn(fm[1]))
         self.adv(1.2, FadeTransform(ll0, ll0b))
-        self.pulse(P["q0"] + [0, 1.35, 0], CYAN, r=0.9, at=0.2)
+        self.pulse(P["q0"] + [0, 1.65, 0], CYAN, r=0.9, at=0.2)
         self.adv(4.0)
         self.later(fm)
 
