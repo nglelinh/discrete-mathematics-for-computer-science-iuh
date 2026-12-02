@@ -16,6 +16,7 @@ class Tot24(GlowReel):
         R = np.array([0, 4.9, 0])
         PA, PB, PC = np.array([-2.5, 3.6, 0]), np.array([0, 3.6, 0]), np.array([2.5, 3.6, 0])
         root = box("4  9  10  13", R, GOLD, w=2.6, size=22)
+        rc = root.copy().move_to([0, 4.9, 0])
 
         # 1 ---- hook
         cards = VGroup(*[cell(v, [-1.8 + 1.2 * i, 3.4, 0], w=0.95, h=1.2, color=GOLD, size=32) for i, v in enumerate([4, 9, 10, 13])])
@@ -36,7 +37,7 @@ class Tot24(GlowReel):
         n2 = txt("chuỗi suy nghĩ thẳng một mạch: sai từ bước đầu là hỏng cả bài", 21, WARN).move_to([0, 0.5, 0])
         self.beat("cot", "Chuỗi suy nghĩ: đi một mạch, không quay đầu",
                   "Cách thường gặp là chuỗi suy nghĩ: viết từng bước một mạch từ trên xuống. 13 nhân 10 bằng 130, trừ 9 được 121, chia 4 ra ba mươi phẩy hai lăm. Sai rồi, nhưng mô hình không có cách quay lại. Bước đầu đã đi lạc thì cả bài hỏng.",
-                  ReplacementTransform(cards, root.copy().move_to([0, 4.9, 0])), title="Chuỗi suy nghĩ")
+                  ReplacementTransform(cards, rc), title="Chuỗi suy nghĩ")
         for k in range(3):
             if k:
                 self.adv(0.5, GrowArrow(arr[k - 1]))
@@ -90,7 +91,7 @@ class Tot24(GlowReel):
         self.pen([R, A.get_center(), A2.get_center(), A3.get_center()], 2.0, GOLD, trail=0.7)
         self.adv(2.0)
         self.adv(0.6, FadeIn(sol))
-        self.later(root, A, B, C, cross, ev, e1, A2, A3, e2, e3, sol)
+        self.later(root, rc, A, B, C, cross, ev, e1, A2, A3, e2, e3, sol)
 
         # 5 ---- bùng nổ tổ hợp
         lv = [("gốc", 1), ("tầng 1", 36), ("tầng 2", 648), ("tầng 3", 3888)]
