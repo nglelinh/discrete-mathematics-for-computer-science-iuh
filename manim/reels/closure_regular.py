@@ -50,9 +50,9 @@ class ClosureRegular(GlowReel):
         aA = VGroup(arrow(*ends(A[0].get_center(), A[1].get_center()), GOLD), arrow(*ends(A[1].get_center(), A[0].get_center()), GOLD))
         aA[0].shift(UP * 0.12); aA[1].shift(DOWN * 0.12)
         aB = VGroup(*[arrow(*ends(B[k].get_center(), B[(k + 1) % 3].get_center()), GOLD) for k in range(2)])
-        wrap = ArcBetweenPoints(B[2].get_bottom() + [0, -0.05, 0], B[0].get_bottom() + [0, -0.05, 0], angle=-PI * 0.55, stroke_width=2.6, color=GOLD).add_tip(tip_length=0.2)
-        lA, lB = txt("đọc 0: đổi p", 18, CYAN).move_to([0, 5.15, 0]), txt("đọc 1: r tăng 1 (mod 3)", 18, PEACH).move_to([0, 1.7, 0])
-        wc = VGroup(*[cell(ch, [-1.4 + 0.7 * j, 0.7, 0], w=0.62, h=0.62, color=SOFT, size=24) for j, ch in enumerate(WORD)])
+        wrap = ArcBetweenPoints(B[2].get_bottom() + [0, -0.05, 0], B[0].get_bottom() + [0, -0.05, 0], angle=-PI * 0.4, stroke_width=2.6, color=GOLD).add_tip(tip_length=0.2)
+        lA, lB = txt("đọc 0: đổi p", 18, CYAN).move_to([0, 5.15, 0]), txt("đọc 1: r tăng 1 (mod 3)", 18, PEACH).move_to([0, 1.2, 0])
+        wc = VGroup(*[cell(ch, [-1.4 + 0.7 * j, 0.3, 0], w=0.62, h=0.62, color=SOFT, size=24) for j, ch in enumerate(WORD)])
         self.beat("two", "Hai máy đọc chung một chuỗi",
                   "Hãy cho cả hai máy đọc cùng một chuỗi, một một không một không. Máy A chỉ đếm số bit không theo chẵn lẻ. Máy B chỉ đếm số bit một theo dư ba. Mỗi ký tự làm cả hai máy nhích một bước. Để ý: ở mỗi thời điểm, chỉ cần nhớ hai thứ, trạng thái của A và trạng thái của B.",
                   *[FadeIn(m) for m in A], *[FadeIn(m) for m in B], FadeIn(accA), FadeIn(accB), title="Chạy hai máy cùng lúc")
@@ -80,8 +80,8 @@ class ClosureRegular(GlowReel):
         for p in range(2):
             for r in range(2):
                 hz.append(arrow(*ends(G[(p, r)], G[(p, r + 1)]), GOLD))
-        wr0 = ArcBetweenPoints(G[(0, 2)] + [0, 0.42, 0], G[(0, 0)] + [0, 0.42, 0], angle=PI * 0.55, stroke_width=2.6, color=GOLD).add_tip(tip_length=0.2)
-        wr1 = ArcBetweenPoints(G[(1, 2)] + [0, -0.42, 0], G[(1, 0)] + [0, -0.42, 0], angle=-PI * 0.55, stroke_width=2.6, color=GOLD).add_tip(tip_length=0.2)
+        wr0 = ArcBetweenPoints(G[(0, 2)] + [0, 0.42, 0], G[(0, 0)] + [0, 0.42, 0], angle=PI * 0.3, stroke_width=2.6, color=GOLD).add_tip(tip_length=0.2)
+        wr1 = ArcBetweenPoints(G[(1, 2)] + [0, -0.42, 0], G[(1, 0)] + [0, -0.42, 0], angle=-PI * 0.3, stroke_width=2.6, color=GOLD).add_tip(tip_length=0.2)
         vt = [DoubleArrow(G[(0, r)] + [0, -0.4, 0], G[(1, r)] + [0, 0.4, 0], buff=0, stroke_width=2.6, color=CYAN, tip_length=0.18) for r in range(3)]
         vl = [mono("0", 18, CYAN).move_to(G[(0, r)] + [0.3, -0.85, 0]) for r in range(3)]
         hl = mono("1", 18, GOLD).move_to([-1.2, 4.55, 0])
@@ -163,7 +163,7 @@ class ClosureRegular(GlowReel):
                          cell("✓" if a and b else "✗", [2.7, y, 0], w=1.6, h=0.6, color=LIME if a and b else WARN, size=20, label_color=LIME if a and b else WARN, font=BODY_FONT))
             rws.append(row)
         n7 = VGroup(mono("L = {#0 = #1}", 20, GOLD), mono("L ∩ 0*1* = {0ⁿ1ⁿ}  không chính quy", 19, CYAN),
-                    txt("⇒ nếu L chính quy thì giao cũng chính quy: mâu thuẫn", 18, INK)).arrange(DOWN, buff=0.26).move_to([0, 0.3, 0])
+                    txt("⇒ nếu L chính quy thì giao cũng chính quy: mâu thuẫn", 18, INK)).arrange(DOWN, buff=0.26).move_to([0, -0.1, 0])
         self.beat("nonreg", "Dùng tính đóng để chứng minh KHÔNG chính quy",
                   "Tính đóng còn là vũ khí chứng minh ngôn ngữ không chính quy. Xét L gồm các chuỗi có số bit không bằng số bit một. Giao L với không sao một sao, tức mọi bit không đứng trước bit một. Chỉ các chuỗi không mũ n một mũ n sống sót. Ngôn ngữ đó không chính quy, vậy L cũng không, vì nếu có thì giao sẽ chính quy.",
                   FadeIn(tb), title="Chứng minh bằng phép giao")
@@ -215,17 +215,17 @@ class ClosureRegular(GlowReel):
         n9 = txt("lật mọi mũi tên, đầu thành cuối, cuối thành đầu", 20, INK).move_to([0, 0.8, 0])
         self.beat("reverse", "Đảo ngược: lật mũi tên, đổi đầu và cuối",
                   "Còn phép đảo ngược. Lấy ô-tô-mát nhận chuỗi a b. Lật chiều mọi mũi tên, biến trạng thái cuối cũ thành trạng thái đầu, trạng thái đầu cũ thành trạng thái cuối. Nếu có nhiều trạng thái cuối thì thêm một trạng thái đầu mới nối epsilon tới tất cả. Máy mới nhận đúng chuỗi b a.",
-                  title="Đảo ngược chuỗi", *[FadeIn(m[0]) for m in n1], *[FadeIn(m) for m in (st1, ac1, t1)])
+                  title="Đảo ngược chuỗi", *[FadeIn(m) for m in n1], *[FadeIn(m) for m in (st1, ac1, t1)])
         self.adv(1.2, *[Create(m) for m in e1], *[FadeIn(m) for m in l1])
-        self.pen([n1[0][0].get_center(), n1[1][0].get_center(), n1[2][0].get_center()], 2.4, GOLD, lit=True, pulse_end=True, pulse_r=0.6)
+        self.pen([n1[0][0].get_center(), n1[1][0].get_center(), n1[2][0].get_center()], 2.4, GOLD, lit=False, pulse_end=True, pulse_r=0.6)
         self.adv(2.8)
-        self.adv(1.2, *[FadeIn(m[0]) for m in n2], *[FadeIn(m) for m in (st2, ac2, t2)])
+        self.adv(1.2, *[FadeIn(m) for m in n2], *[FadeIn(m) for m in (st2, ac2, t2)])
         self.adv(1.2, *[Create(m) for m in e2], *[FadeIn(m) for m in l2])
-        self.pen([n2[0][0].get_center(), n2[1][0].get_center(), n2[2][0].get_center()], 2.4, PEACH, lit=True, pulse_end=True, pulse_r=0.6)
+        self.pen([n2[0][0].get_center(), n2[1][0].get_center(), n2[2][0].get_center()], 2.4, PEACH, lit=False, pulse_end=True, pulse_r=0.6)
         self.adv(2.8)
         self.adv(1.0, FadeIn(n9))
         self.adv(2.0)
-        self.later(*[m[0] for m in n1], *[m[0] for m in n2], *e1, *e2, *l1, *l2, st1, st2, ac1, ac2, t1, t2, n9)
+        self.later(*n1, *n2, *e1, *e2, *l1, *l2, st1, st2, ac1, ac2, t1, t2, n9)
 
         # 10 ---- tóm tắt + đố
         s = VGroup(txt("giao, hợp: ô-tô-mát tích (tích Descartes các trạng thái)", 19, CYAN),
