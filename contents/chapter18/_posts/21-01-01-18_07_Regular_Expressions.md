@@ -77,6 +77,11 @@ $$L(r+s)=L(r)\cup L(s),\quad L(rs)=L(r)L(s),\quad L(r^*)=\bigcup_{k\ge 0}L(r)^k.
    - Kiểm tra `1001`: sau `0` đầu tiên không phải `1` mà lại là `0` $$\implies$$ không thể tách được! ✓
 
 ### Giải thích: 4 mẹo viết Biểu thức Chính quy gọn và không sót biên
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/regex-no00.mp4"></video>
+</div>
+
 #### Bước 1: Dùng $$(0 + 1)^*$$ làm "ký tự đại diện tùy ý"
 Gặp yêu cầu "bắt đầu bằng...", "kết thúc bằng...", "chứa..." hãy dùng $$(0+1)^*$$ bọc vào các vị trí tự do.
 
