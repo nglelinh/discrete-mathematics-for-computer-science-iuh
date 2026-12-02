@@ -58,6 +58,11 @@ Mục tiêu: xuất `1` ngay khi vừa nhận xong chuỗi con `01`, các vị t
    - **Chạy trên `0101`:** $$q_0[0] \xrightarrow{0} q_1[0] \xrightarrow{1} q_2[1] \xrightarrow{0} q_1[0] \xrightarrow{1} q_2[1] \implies$$ đầu ra **`00101`** (độ dài 5 — thêm đúng 1 bit khởi đầu `0`!).
 
 ### Giải thích: 4 bước chọn và chuyển đổi giữa Moore và Mealy
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/mealy-moore.mp4"></video>
+</div>
+
 #### Bước 1: Kiểm tra độ dài đầu ra
 Nếu đầu ra dài $$n$$ (phản ứng đồng thời với đầu vào) $$\to$$ **Mealy**; nếu dài $$n + 1$$ (có trạng thái khởi tạo ban đầu) $$\to$$ **Moore**.
 
