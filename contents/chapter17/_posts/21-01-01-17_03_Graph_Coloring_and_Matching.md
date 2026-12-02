@@ -67,6 +67,11 @@ Cho 3 ứng viên $$L = \{A, B, C\}$$ và 3 công việc $$R = \{J_1, J_2, J_3\}
   Thỏa mãn 100% điều kiện Hall $$\implies$$ tồn tại ghép cặp hoàn hảo: **$$A-J_1,\; B-J_2,\; C-J_3$$**!
 
 ### Giải thích: 4 bước giải quyết bài toán Lập lịch và Phân công bằng Đồ thị
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/color-match.mp4"></video>
+</div>
+
 #### Bước 1: Mô hình hóa "Xung đột" thành Tô màu, "Ghép đôi" thành Matching
 Hễ hai đối tượng *không được dùng chung tài nguyên* (hai môn thi trùng sinh viên, hai biến sống đồng thời trong hàm) $$\to$$ nối cạnh và **tô màu**. Hễ cần *ghép 1–1* giữa hai nhóm (tài xế–khách, ứng viên–việc) $$\to$$ dựng đồ thị hai phía và tìm **ghép cặp cực đại**.
 
