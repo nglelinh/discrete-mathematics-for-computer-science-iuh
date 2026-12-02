@@ -37,6 +37,11 @@ Với nhân hai ma trận $$n \times n$$ bằng chia để trị thành 4 khối
 - Nếu hạ được $$4\times 4$$ từ $$49$$ xuống $$47$$ (AlphaTensor trên $$\mathbb{F}_2$$): số mũ giảm từ $$\log_4 49 \approx 2.807$$ xuống $$\log_4 47 \approx 2.777$$!
 
 ### Giải thích: 4 bước kết hợp AI với Lý thuyết Thuật toán Cổ điển
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/learned-algo.mp4"></video>
+</div>
+
 #### Bước 1: Mã hóa bài toán thành không gian trạng thái rời rạc
 Với nhân ma trận là tensor bậc 3 (cỡ $$n^2 \times n^2 \times n^2$$); với sắp xếp là trạng thái thanh ghi CPU và tập lệnh hợp ngữ.
 #### Bước 2: Dùng Học tăng cường (MCTS) tìm kiếm chuỗi thao tác ngắn hơn con người từng nghĩ ra
