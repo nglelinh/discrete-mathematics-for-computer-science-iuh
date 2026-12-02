@@ -197,6 +197,10 @@ Kiểu hợp phân biệt (discriminated union) như `{ ok: true, data: T } | { 
 
 ### Giải thích: Tính tay phép tập hợp SQL, kích thước `JOIN` và một Bloom Filter 10-bit
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sql-bloom10.mp4"></video>
+</div>
+
 **Phần A — So sánh các phép toán SQL trên hai bảng nhỏ**
 
 Giả sử bảng `A` (khách mua sách) có 4 dòng `ID = {1, 2, 2, 3}` (có trùng `2`) và bảng `B` (khách mua khóa học) có 3 dòng `ID = {2, 3, 4}`:

@@ -360,5 +360,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('sat-miter', 'sat_miter', 'sat_miter.py', 'SatMiter', 'sat-miter.mp4'),
            ('powerset-bits', 'powerset_bits', 'powerset_bits.py', 'PowersetBits', 'powerset-bits.mp4'),
            ('set-bitops', 'set_bitops', 'set_bitops.py', 'SetBitops', 'set-bitops.mp4'),
-           ('cross-join', 'cross_join', 'cross_join.py', 'CrossJoin', 'cross-join.mp4')]:
+           ('cross-join', 'cross_join', 'cross_join.py', 'CrossJoin', 'cross-join.mp4'),
+           ('sql-bloom10', 'sql_bloom10', 'sql_bloom10.py', 'SqlBloom10', 'sql-bloom10.mp4')]:
     _circuit(*_a)

@@ -155,7 +155,7 @@ class GlowReel(Scene):
     # ---------- bút sáng ----------
     def pen(self, points, dur, color=GOLD, closed=False, trail=0.55, width=3.2, lit=True,
             lit_width=2.6, lit_opacity=0.9, radius=0.045, halo=0.2, pulse_end=False, pulse_r=0.7,
-            delay=0.0, z=5):
+            delay=0.0, z=5, linger=0.35, fade=0.5):
         """Chấm sáng đi đều theo đường gấp khúc trong dur giây (bắt đầu sau delay giây),
         vệt sao chổi mờ dần, đường đã đi được thắp sáng; tuỳ chọn chớp sáng ở đích."""
         f = PathFollower(points, closed)
@@ -172,7 +172,17 @@ class GlowReel(Scene):
             g.add(lit_path(f, lambda: uu(self.t.get_value()), color, lit_width, lit_opacity))
         g.add(comet_trail(pos, self.t, color=color, length=trail, width=(width, 0.3), t_min=t0))
         dot = glow_dot(pos(t0), color, radius, halo)
-        dot.add_updater(lambda m: m.move_to(pos(self.t.get_value())))
+        for sub in dot:
+            sub._o0 = sub.get_fill_opacity()
+
+        def dot_upd(m):
+            now = self.t.get_value()
+            m.move_to(pos(now))
+            if linger is not None:
+                k = 1.0 - min(max((now - (t0 + dur + linger)) / fade, 0.0), 1.0)
+                for sub in m:
+                    sub.set_fill(opacity=sub._o0 * k)
+        dot.add_updater(dot_upd)
         g.add(dot)
         if pulse_end:
             g.add(TimedPulse(self.t, [t0 + dur], f.point_at(1.0), color=color, r_max=pulse_r))
