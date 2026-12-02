@@ -395,5 +395,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('mealy-moore', 'mealy_moore', 'mealy_moore.py', 'MealyMoore', 'mealy-moore.mp4'),
            ('kleene', 'kleene', 'kleene.py', 'Kleene', 'kleene.mp4'),
            ('closure-regular', 'closure_regular', 'closure_regular.py', 'ClosureRegular', 'closure-regular.mp4'),
-           ('myhill-nerode', 'myhill_nerode', 'myhill_nerode.py', 'MyhillNerode', 'myhill-nerode.mp4')]:
+           ('myhill-nerode', 'myhill_nerode', 'myhill_nerode.py', 'MyhillNerode', 'myhill-nerode.mp4'),
+           ('halting-diag', 'halting_diag', 'halting_diag.py', 'HaltingDiag', 'halting-diag.mp4')]:
     _circuit(*_a)

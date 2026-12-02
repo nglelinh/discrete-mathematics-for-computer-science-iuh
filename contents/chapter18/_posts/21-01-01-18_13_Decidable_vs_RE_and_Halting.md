@@ -65,6 +65,10 @@ Bài toán dừng $$\mathrm{HALT}=\{\langle M,w\rangle:M\text{ dừng trên }w\}
 
 ### Giải thích: Theo dõi tận mắt nghịch lý tự quy chiếu của máy $$D$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/halting-diag.mp4"></video>
+</div>
+
 Giả sử tồn tại một bộ quyết định hoàn hảo $$H(\langle M, w \rangle)$$ luôn dừng và trả về:
 - `ACCEPT` nếu máy $$M$$ chấp nhận chuỗi $$w$$;
 - `REJECT` nếu máy $$M$$ từ chối hoặc chạy vô hạn trên $$w$$.
