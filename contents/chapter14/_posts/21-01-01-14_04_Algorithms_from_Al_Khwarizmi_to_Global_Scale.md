@@ -60,6 +60,11 @@ Giả sử máy tính cũ thực hiện được tối đa $$M$$ phép tính tro
    Siêu máy tính đắt gấp nghìn lần chỉ giúp thuật toán hàm mũ giải thêm được đúng **9 phần tử**! (Đó là minh chứng sắc bén nhất vì sao **thiết kế thuật toán tốt luôn thắng mua phần cứng mạnh**!)
 
 ### Giải thích: 4 bài học chiến lược từ lịch sử Thuật toán
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/hw-speedup.mp4"></video>
+</div>
+
 #### Bước 1: Luôn kiểm tra "trần $$n$$ thực tế" trước khi chọn thuật toán
 Với CPU $$\sim 10^8$$ phép toán/giây: $$O(2^n)$$ chỉ chạy nổi $$n \le 25$$; $$O(n^2)$$ chạy tốt tới $$n \le 10^4$$; $$O(n\log n)$$ dễ dàng xử lý $$n \sim 10^7$$!
 
