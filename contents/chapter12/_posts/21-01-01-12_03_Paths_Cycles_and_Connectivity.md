@@ -197,6 +197,11 @@ $$A \to B, \quad A \to C, \quad B \to D, \quad C \to D, \quad D \to E.$$
    - Tập $$\{B, D, E\}$$ gộp thành một **thành phần liên thông mạnh (SCC)** 3 đỉnh — không thể chạy build theo thứ tự tuyến tính được nữa!
 
 ### Giải thích: Liên kết từ cục bộ (cạnh) đến toàn cục (cấu trúc mạng)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/paths-dag.mp4"></video>
+</div>
+
 1. **Bước 1 — Bổ đề rút gọn Walk thành Path:** Nếu tồn tại một walk bất kỳ từ $$u$$ tới $$v$$, bằng cách cắt bỏ mọi vòng lặp trung gian ta **luôn thu được một đường đi đơn (path)** từ $$u$$ tới $$v$$ với độ dài ngắn hơn hoặc bằng.
 2. **Bước 2 — Đếm số cạnh tối thiểu để giữ liên thông:** Một đồ thị vô hướng liên thông có $$n$$ đỉnh cần ít nhất $$n - 1$$ cạnh (khi đó nó là một **cây** và mọi cạnh đều là **cầu** — đứt 1 cạnh là đứt mạng!).
 3. **Bước 3 — Thu gọn mọi đồ thị có hướng về một DAG:** Nếu gom mỗi thành phần liên thông mạnh (SCC) thành một "siêu đỉnh" duy nhất, đồ thị thu gọn (condensation graph) thu được **luôn luôn là một DAG** — kết nối trọn vẹn hai khái niệm SCC và DAG thành một bức tranh thống nhất.
