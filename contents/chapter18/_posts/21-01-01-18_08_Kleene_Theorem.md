@@ -115,6 +115,10 @@ Thực hiện bằng phép xây dựng tập con (*subset construction*) đã tr
 
 ## Chiều DFA → biểu thức chính quy
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/kleene.mp4"></video>
+</div>
+
 Ta sử dụng phương pháp loại bỏ trạng thái (*state elimination*) hoặc giải hệ phương trình ngôn ngữ bằng bổ đề Arden: phương trình $$X=A X+B$$ có nghiệm $$X=A^*B$$ (khi $$\varepsilon\notin L(A)$$, hoặc cần xử lý cẩn thận trường hợp chứa $$\varepsilon$$).
 
 ### Thử nghiệm: loại trạng thái để thu biểu thức chính quy
