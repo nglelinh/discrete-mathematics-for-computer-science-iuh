@@ -397,5 +397,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('closure-regular', 'closure_regular', 'closure_regular.py', 'ClosureRegular', 'closure-regular.mp4'),
            ('myhill-nerode', 'myhill_nerode', 'myhill_nerode.py', 'MyhillNerode', 'myhill-nerode.mp4'),
            ('halting-diag', 'halting_diag', 'halting_diag.py', 'HaltingDiag', 'halting-diag.mp4'),
-           ('automata-roadmap', 'automata_roadmap', 'automata_roadmap.py', 'AutomataRoadmap', 'automata-roadmap.mp4')]:
+           ('automata-roadmap', 'automata_roadmap', 'automata_roadmap.py', 'AutomataRoadmap', 'automata-roadmap.mp4'),
+           ('transformer-automata', 'transformer_automata', 'transformer_automata.py', 'TransformerAutomata', 'transformer-automata.mp4')]:
     _circuit(*_a)

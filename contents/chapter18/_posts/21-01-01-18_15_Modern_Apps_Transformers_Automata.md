@@ -39,6 +39,10 @@ Hãy nắm vững các chứng minh cổ điển theo phong cách Sipser trướ
 
 ### Giải thích: Minh họa vì sao bài toán `PARITY` dễ với DFA 2 trạng thái nhưng khó với Transformer một lượt
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/transformer-automata.mp4"></video>
+</div>
+
 Xét ngôn ngữ `PARITY` gồm các chuỗi nhị phân có **số bit `1` là chẵn**:
 - **Với DFA**: Chỉ cần đúng **2 trạng thái** ($$q_{\text{chẵn}}, q_{\text{lẻ}}$$). Đọc chuỗi dài 10 bit hay 10.000 bit đều dùng đúng 2 trạng thái và đạt độ chính xác **100%**.
 - **Với Transformer một lượt không có CoT**: Để tính `PARITY` của chuỗi dài $$n$$ trong 1 bước, lớp attention phải tổng hợp đồng thời toàn bộ $$n$$ vị trí chỉ qua vài tầng cộng trọng số dấu phẩy động. Khi huấn luyện ở $$n \le 20$$ rồi thử ở $$n = 100$$, sai số cộng dồn làm mô hình nhanh chóng rơi xuống mức đoán ngẫu nhiên ($$50\%$$).
