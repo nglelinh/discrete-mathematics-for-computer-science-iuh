@@ -363,5 +363,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('cross-join', 'cross_join', 'cross_join.py', 'CrossJoin', 'cross-join.mp4'),
            ('sql-bloom10', 'sql_bloom10', 'sql_bloom10.py', 'SqlBloom10', 'sql-bloom10.mp4'),
            ('fingerprint-eps', 'fingerprint_eps', 'fingerprint_eps.py', 'FingerprintEps', 'fingerprint-eps.mp4'),
-           ('divides-rel', 'divides_rel', 'divides_rel.py', 'DividesRel', 'divides-rel.mp4')]:
+           ('divides-rel', 'divides_rel', 'divides_rel.py', 'DividesRel', 'divides-rel.mp4'),
+           ('relation-props', 'relation_props', 'relation_props.py', 'RelationProps', 'relation-props.mp4')]:
     _circuit(*_a)

@@ -195,6 +195,10 @@ $$
 
 ### Giải thích: Chẩn đoán tay 4 tính chất trên 3 quan hệ $$3 \times 3$$ dễ bẫy nhất
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/relation-props.mp4"></video>
+</div>
+
 Xét tập $$A = \{1, 2, 3\}$$ với ba quan hệ sau:
 - $$R_1 = \{(1,1), (2,2), (3,3), (1,2)\}$$
 - $$R_2 = \{(1,1), (2,2), (3,3)\}$$ (quan hệ đồng nhất)
