@@ -61,6 +61,11 @@ Xây dựng DFA trên $$\Sigma = \{0, 1\}$$ nhận mọi chuỗi nhị phân có
    - `101`: $$q_0 \xrightarrow{1} q_1 \xrightarrow{0} q_2 \xrightarrow{1} q_2 \notin F$$ (5 chia 3 dư 2!). ✓
 
 ### Giải thích: Quy trình 4 bước thiết kế DFA chuẩn không lỗi
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dfa-div3.mp4"></video>
+</div>
+
 #### Bước 1: Xác định thông tin tối thiểu cần lưu (Đặt tên trạng thái rõ nghĩa)
 Viết ra câu mô tả bằng lời cho từng trạng thái $$q_i$$ (như "dư 0, dư 1, dư 2" hay "đã khớp 0, 1, 2 ký tự").
 

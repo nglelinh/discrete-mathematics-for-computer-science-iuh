@@ -386,5 +386,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('learned-algo', 'learned_algo', 'learned_algo.py', 'LearnedAlgo', 'learned-algo.mp4'),
            ('tot-24', 'tot_24', 'tot_24.py', 'Tot24', 'tot-24.mp4'),
            ('color-match', 'color_match', 'color_match.py', 'ColorMatch', 'color-match.mp4'),
-           ('gnn-bf', 'gnn_bf', 'gnn_bf.py', 'GnnBf', 'gnn-bf.mp4')]:
+           ('gnn-bf', 'gnn_bf', 'gnn_bf.py', 'GnnBf', 'gnn-bf.mp4'),
+           ('dfa-div3', 'dfa_div3', 'dfa_div3.py', 'DfaDiv3', 'dfa-div3.mp4')]:
     _circuit(*_a)
