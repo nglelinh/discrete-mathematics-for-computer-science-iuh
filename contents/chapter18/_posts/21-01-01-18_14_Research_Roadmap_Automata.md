@@ -34,6 +34,10 @@ Sau 13 bài học từ DFA nhỏ bé đến bài toán dừng bất khả quyế
 
 ## Tóm tắt các mục 18.1–18.13
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/automata-roadmap.mp4"></video>
+</div>
+
 Mạch lý thuyết của chương đi theo trình tự: DFA → sự tương đương NFA ≡ DFA → biểu thức chính quy và định lý Kleene → bổ đề bơm và định lý Myhill–Nerode → máy Turing → tính không quyết định được.
 
 ## Các nhánh nghiên cứu chính
