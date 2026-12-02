@@ -66,7 +66,7 @@ class MyhillNerode(GlowReel):
         self.adv(0.8, FadeIn(q))
         self.orbit_box(q, GOLD, period=6.0)
         self.adv(1.5)
-        self.later(q)
+        self.later(tb, q)
 
         # 2 ---- phân biệt bằng hậu tố
         rows = [("ε  vs  0", "z = 1", "1 ∉ L", "01 ∈ L"), ("0  vs  01", "z = ε", "0 ∉ L", "01 ∈ L"), ("ε  vs  01", "z = ε", "ε ∉ L", "01 ∈ L")]
