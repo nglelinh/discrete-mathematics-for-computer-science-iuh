@@ -383,5 +383,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('loop-count', 'loop_count', 'loop_count.py', 'LoopCount', 'loop-count.mp4'),
            ('dh-key', 'dh_key', 'dh_key.py', 'DhKey', 'dh-key.mp4'),
            ('hw-speedup', 'hw_speedup', 'hw_speedup.py', 'HwSpeedup', 'hw-speedup.mp4'),
-           ('learned-algo', 'learned_algo', 'learned_algo.py', 'LearnedAlgo', 'learned-algo.mp4')]:
+           ('learned-algo', 'learned_algo', 'learned_algo.py', 'LearnedAlgo', 'learned-algo.mp4'),
+           ('tot-24', 'tot_24', 'tot_24.py', 'Tot24', 'tot-24.mp4')]:
     _circuit(*_a)

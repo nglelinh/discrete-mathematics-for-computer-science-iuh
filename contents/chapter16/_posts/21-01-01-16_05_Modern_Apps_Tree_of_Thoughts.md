@@ -41,6 +41,11 @@ Mục tiêu: dùng cộng, trừ, nhân, chia đúng 4 số `(4, 9, 10, 13)` đ�
 3. **Tầng 3 (Đích):** `4 × 6 = 24` $$\implies$$ lời giải hoàn chỉnh: **$$(10 - (13 - 9)) \times 4 = 24$$** (hoặc $$(10 - 4) \times (13 - 9) = 24$$)!
 
 ### Giải thích: 4 bước nối Lý thuyết Cây Chương 16 với AI Suy luận
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/tot-24.mp4"></video>
+</div>
+
 #### Bước 1: Định nghĩa "nút" là một bước tư duy hoàn chỉnh (không phải từng từ rời)
 Giúp độ sâu cây $$d$$ chỉ khoảng 3–10 tầng thay vì hàng trăm token.
 #### Bước 2: Chọn chiến lược duyệt BFS (Beam Search) hay DFS (Backtracking)
