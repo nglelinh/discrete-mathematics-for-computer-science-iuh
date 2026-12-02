@@ -36,6 +36,11 @@ Trên đồ thị 3 đỉnh $$S \xrightarrow{2} A \xrightarrow{3} T$$ và cạnh
 - **Tầng 2:** $$h_T^{(2)} = \min(8, 0 + 8, 2 + 3) = 5$$ — tái tạo chính xác đường đi ngắn nhất!
 
 ### Giải thích: 4 bước nối Thuật toán Đồ thị Chương 17 với Mạng Nơ-ron
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/gnn-bf.mp4"></video>
+</div>
+
 #### Bước 1: Chọn phép gom (Aggregator) khớp với cấu trúc đại số của thuật toán
 Đường đi ngắn nhất (Bellman–Ford/Dijkstra) cần phép gom `min`; BFS cần `max/or`; đếm đường đi cần `sum` (thiên kiến quy nạp thuật toán!).
 #### Bước 2: Huấn luyện kèm "gợi ý trung gian" (Algorithmic Hints — CLRS-30)
