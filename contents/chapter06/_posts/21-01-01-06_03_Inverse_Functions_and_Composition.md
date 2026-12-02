@@ -207,6 +207,10 @@ Hàm $$f:\mathbb{R}\to\mathbb{R}$$, $$f(x)=x^2$$ không có nghịch đảo trê
 
 ### Giải thích: Tính tay $$g \circ f$$, $$f \circ g$$ và kiểm chứng quy tắc $$(g \circ f)^{-1} = f^{-1} \circ g^{-1}$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/compose-undo.mp4"></video>
+</div>
+
 Cho hai hàm song ánh trên $$\mathbb{R}$$: $$f(x) = 2x + 3$$ và $$g(x) = x - 5$$.
 
 1. **Tính hai chiều hàm hợp và thử tại $$x = 4$$**:
