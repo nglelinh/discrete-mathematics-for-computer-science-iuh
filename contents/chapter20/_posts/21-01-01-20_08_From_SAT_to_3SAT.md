@@ -23,6 +23,10 @@ Phần lớn các phép chứng minh NP-complete trên đồ thị đều xuất
 
 ## Kiến thức cần nhớ: Ba trụ cột của phép rút gọn $$\mathrm{SAT} \le_p 3\mathrm{SAT}$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sat3.mp4"></video>
+</div>
+
 ![Quy giản Đa thức từ SAT tổng quát về 3-SAT](/discrete-mathematics-for-computer-science-iuh/img/course/sat_to_3sat_reduction.svg)
 
 1. **Tính bảo toàn khả thỏa (Equisatisfiability) vs. Tương đương logic**:
