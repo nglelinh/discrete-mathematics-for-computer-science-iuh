@@ -97,8 +97,8 @@ class Tot24(GlowReel):
         bars, labs = VGroup(), VGroup()
         for k, (nm, n) in enumerate(lv):
             y = 4.6 - 0.9 * k
-            w = 1.6 * np.log10(n) + 0.06
-            bars.add(Rectangle(width=w, height=0.45, stroke_width=0, fill_color=spectral_n(k, 4), fill_opacity=0.85).move_to([-2.0, y, 0], aligned_edge=LEFT))
+            w = 1.0 * np.log10(n) + 0.06
+            bars.add(Rectangle(width=w, height=0.45, stroke_width=0, fill_color=spectral_n(k, 4), fill_opacity=0.85).move_to([-1.9, y, 0], aligned_edge=LEFT))
             labs.add(VGroup(txt(nm, 20, SOFT).move_to([-3.0, y, 0]), mono(f"{n:,}".replace(",", "."), 20, INK).next_to(bars[-1], RIGHT, buff=0.15)))
         n5 = VGroup(mono("6 cặp × 6 phép = 36 nhánh ở tầng 1", 20, INK), txt("số nút tăng như bᵈ: phải cắt tỉa sớm", 22, GOLD)).arrange(DOWN, buff=0.2).move_to([0, 0.5, 0])
         self.beat("explode", "Không cắt tỉa: cây nổ tung theo bᵈ",
