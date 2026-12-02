@@ -44,6 +44,10 @@ Bạn nên đọc phần này sau các mục tập hợp bắt buộc để th�
 
 ### Giải thích: Tính tay dung lượng RAM cho 10 triệu phần tử ở mức sai số $$\varepsilon \approx 0{,}39\%$$
 
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/fingerprint-eps.mp4"></video>
+</div>
+
 Giả sử hệ thống cần lưu một tập tĩnh gồm $$\lvert S \rvert = 10{,}000{,}000$$ URL độc hại và yêu cầu tỷ lệ dương tính giả $$\varepsilon = 2^{-8} = \frac{1}{256} \approx 0{,}39\%$$ (tương ứng dấu vân tay dài $$f = 8$$ bit):
 
 1. **Cận dưới lý thuyết thông tin (không thuật toán nào vượt qua được)**:
