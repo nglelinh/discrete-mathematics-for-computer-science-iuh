@@ -389,5 +389,6 @@ for _a in [('half-adder', 'half_adder', 'half_adder.py', 'HalfAdder', 'half-adde
            ('gnn-bf', 'gnn_bf', 'gnn_bf.py', 'GnnBf', 'gnn-bf.mp4'),
            ('dfa-div3', 'dfa_div3', 'dfa_div3.py', 'DfaDiv3', 'dfa-div3.mp4'),
            ('eps-nfa', 'eps_nfa', 'eps_nfa.py', 'EpsNfa', 'eps-nfa.mp4'),
-           ('regex-no00', 'regex_no00', 'regex_no00.py', 'RegexNo00', 'regex-no00.mp4')]:
+           ('regex-no00', 'regex_no00', 'regex_no00.py', 'RegexNo00', 'regex-no00.mp4'),
+           ('pump-01', 'pump_01', 'pump_01.py', 'Pump01', 'pump-01.mp4')]:
     _circuit(*_a)

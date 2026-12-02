@@ -57,6 +57,11 @@ Giả sử phản chứng $$L$$ là ngôn ngữ chính quy, gọi $$p \ge 1$$ l�
 4. **Mâu thuẫn:** Vì $$k \ge 1$$ nên $$p + k > p \implies 0^{p+k} 1^p \notin L$$! Trái với Bổ đề Bơm $$\implies$$ **$$L = \{0^n 1^n\}$$ KHÔNG phải ngôn ngữ chính quy**! (Hệ quả thực tế: không thể dùng Regex thuần để kiểm tra dấu ngoặc lồng nhau tùy ý `((()))` hay cú pháp HTML!)
 
 ### Giải thích: 4 bước áp dụng Bổ đề Bơm chuẩn không bị đối thủ "lách luật"
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pump-01.mp4"></video>
+</div>
+
 #### Bước 1: Không bao giờ chọn hằng số $$p$$ cụ thể!
 $$p$$ là ẩn số bất kỳ do đối thủ đưa ra — chuỗi $$s$$ bạn chọn phải được viết **theo biến $$p$$** (như $$0^p 1^p$$, $$a^p b^{p+1}$$, $$0^{p^2}$$).
 
