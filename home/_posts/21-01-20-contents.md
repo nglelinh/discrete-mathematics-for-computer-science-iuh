@@ -16,7 +16,7 @@ Khóa học toàn diện về toán rời rạc, bao gồm logic, lý thuyết t
 
 - Phát triển kỹ năng mô hình hóa và giải quyết các bài toán thực tế bằng các cấu trúc toán học rời rạc.
 
-Một lập trình viên có thể viết mã chạy được chỉ bằng kinh nghiệm, nhưng muốn thiết kế thuật toán không sập ở quy mô triệu người dùng, chứng minh hệ thống không có lỗ hổng logic hay đọc hiểu các công trình AI hiện đại, ta cần **Toán Rời Rạc** làm xương sống. Trang mục lục này giúp bạn nhìn bao quát lộ trình 20 chương của khóa học tại IUH.
+Một lập trình viên có thể viết mã chạy được chỉ bằng kinh nghiệm, nhưng muốn thiết kế thuật toán không sập ở quy mô triệu người dùng, chứng minh hệ thống không có lỗ hổng logic hay đọc hiểu các công trình AI hiện đại, ta cần **Toán Rời Rạc** làm xương sống. Trang mục lục này giúp bạn nhìn bao quát lộ trình 20 chương của khóa học.
 
 ## Kiến thức cần nhớ: Bốn khối kiến thức lớn của Khóa học Toán Rời Rạc
 

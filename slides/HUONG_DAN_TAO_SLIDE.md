@@ -2,7 +2,7 @@
 
 **Quan trọng**: Tất cả slide được xây dựng theo **CHƯƠNG TRÌNH GIẢNG DẠY 2026** (xem file `slides/program_2026.md`).
 
-Tài liệu này hướng dẫn cách tạo **slide Markdown** để trình bày trong Obsidian, phù hợp với các tiết học **45 phút** của môn **Toán Rời Rạc cho Khoa học Máy tính — IUH**.
+Tài liệu này hướng dẫn cách tạo **slide Markdown** để trình bày trong Obsidian, phù hợp với các tiết học **45 phút** của môn **Toán Rời Rạc cho Khoa học Máy tính**.
 
 ## Yêu cầu
 
@@ -212,7 +212,7 @@ enableTimeBar: true
 
 # Tên Tiết Học
 
-**Toán Rời Rạc — IUH**
+**Toán Rời Rạc**
 
 Tiết XX (45 phút) — Chủ đề ngắn gọn
 
