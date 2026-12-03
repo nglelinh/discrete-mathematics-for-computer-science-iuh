@@ -21,7 +21,7 @@ excerpt: "Cây là đồ thị liên thông không chu trình; cây có gốc, l
 
 Chương 12 đã giới thiệu khái niệm đồ thị tổng quát. **Cây** (*tree*) là một lớp con đặc biệt của đồ thị, thỏa mãn hai điều kiện: **liên thông** và **không có chu trình**. Hệ thống tệp (file system), cây DOM của HTML, cây cú pháp (parse tree / AST), cây biểu thức và nhiều cấu trúc chỉ mục đều mang cấu trúc cây. Bài học này trình bày định nghĩa cây, cây có gốc và các điều kiện tương đương của cây.
 
-![Cây có gốc](/discrete-mathematics-for-computer-science-iuh/img/course/Tree_rooted_example.svg)
+![Cây có gốc](/discrete-mathematics-self-learning/img/course/Tree_rooted_example.svg)
 
 <p class="textbook-figure-caption" data-figure="16.1">Cây có gốc: mỗi đỉnh khác gốc có đúng một đỉnh cha và có đường đi duy nhất từ gốc đến mọi đỉnh.</p>
 
@@ -161,7 +161,7 @@ tree = {
 
 Lưu ý rằng các liên kết mềm (*symlink*) hoặc tham chiếu chéo có thể tạo ra **chu trình**; khi đó cấu trúc không còn là cây thuần túy và hệ thống cần cơ chế phát hiện vòng lặp.
 
-![Parse tree](/discrete-mathematics-for-computer-science-iuh/img/course/Parse_tree.png)
+![Parse tree](/discrete-mathematics-self-learning/img/course/Parse_tree.png)
 
 <p class="textbook-figure-caption" data-figure="16.2">Cây phân tích cú pháp (parse tree) — biểu diễn cấu trúc câu hoặc biểu thức trong phân tích cú pháp.</p>
 

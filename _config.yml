@@ -2,8 +2,8 @@
 title:               "Discrete Mathematics for Computer Science"
 description:         'Discrete Mathematics for Computer Science'
 url:                 https://nglelinh.github.io
-baseurl:             '/discrete-mathematics-for-computer-science-iuh'
-imgurl:              https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/img
+baseurl:             '/discrete-mathematics-self-learning'
+imgurl:              https://nglelinh.github.io/discrete-mathematics-self-learning/img
 paginate:            5
 permalink:           pretty
 

@@ -54,7 +54,7 @@ Các quy tắc suy luận mệnh đề vẫn được sử dụng bình thườn
 
 **Ký hiệu**: $$\vdash$$ đọc là "suy ra được trong hệ chứng minh".
 
-![Modus Ponens](/discrete-mathematics-for-computer-science-iuh/img/course/Modus_ponens.png)
+![Modus Ponens](/discrete-mathematics-self-learning/img/course/Modus_ponens.png)
 
 <p class="textbook-figure-caption" data-figure="2.11">Modus Ponens — từ $p \to q$ và $p$ suy ra $q$; quy tắc suy luận mệnh đề nền tảng, thường kết hợp với UI trong logic vị từ.</p>
 ## Universal Instantiation (UI) — Cụ thể hóa toàn thể
@@ -99,7 +99,7 @@ UI là quy tắc **hợp lệ** (valid): nếu tiền đề đúng thì kết lu
 2. $$Prime(7) \to HasNoDivisor(7)$$.
 3. UI chỉ suy ra $$P(c)$$ khi đã có một phần tử $$c$$ thuộc miền xác định; nếu miền rỗng thì không tồn tại phần tử nào để khẳng định $$\exists x\,P(x)$$.
 
-![Modus Tollens](/discrete-mathematics-for-computer-science-iuh/img/course/Modus_tollens.png)
+![Modus Tollens](/discrete-mathematics-self-learning/img/course/Modus_tollens.png)
 
 <p class="textbook-figure-caption" data-figure="2.12">Modus Tollens — từ $p \to q$ và $\neg q$ suy ra $\neg p$; bổ sung cho Modus Ponens trong chuỗi suy luận.</p>
 ## Universal Generalization (UG) — Tổng quát hóa toàn thể
@@ -182,7 +182,7 @@ $$\frac{P(c)}{\exists x\,P(x)}$$
 <div class="textbook-example" markdown="1">
 **Ví dụ**: Biết $$Prime(2)$$, ta suy ra $$\exists x\,Prime(x)$$.
 
-![Cây thuật ngữ logic](/discrete-mathematics-for-computer-science-iuh/img/course/Termstammbaum.png)
+![Cây thuật ngữ logic](/discrete-mathematics-self-learning/img/course/Termstammbaum.png)
 
 <p class="textbook-figure-caption" data-figure="2.13">Cây phân tích thuật ngữ (term tree) — minh họa cấu trúc công thức khi áp dụng quy tắc suy luận từng bước.</p>
 </div>
@@ -214,7 +214,7 @@ $$\frac{P(c)}{\exists x\,P(x)}$$
 Bảng chứng minh trên tuân theo cấu trúc chuẩn: cột **Bước** đánh số thứ tự từng dòng; cột **Mệnh đề** ghi công thức logic thu được; cột **Lý do** nêu rõ tiền đề hoặc quy tắc áp dụng (UI, MP, ...).
 </div>
 
-![Socrates](/discrete-mathematics-for-computer-science-iuh/img/course/Socrates_Louvre.jpg)
+![Socrates](/discrete-mathematics-self-learning/img/course/Socrates_Louvre.jpg)
 
 <p class="textbook-figure-caption" data-figure="2.14">Socrates — ví dụ kinh điển trong tam đoạn luận: "Người Hy Lạp là người; người thì phải chết; Socrates là người Hy Lạp" → Socrates phải chết.</p>
 ## Suy luận với lượng từ tồn tại
@@ -236,7 +236,7 @@ Xét lập luận:
 6. Dùng EG: $$\exists x\,(Student(x)\land CanLearnDiscreteMath(x))$$.
 </div>
 
-![Cây quyết định](/discrete-mathematics-for-computer-science-iuh/img/course/Decision_tree.svg)
+![Cây quyết định](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="2.15">Cây quyết định — mô hình suy luận có cấu trúc phân nhánh, tương tự chuỗi suy luận UI/EI/MP trong logic vị từ.</p>
 ## Bài tập thực hành

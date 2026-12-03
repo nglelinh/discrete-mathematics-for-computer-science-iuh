@@ -32,7 +32,7 @@ Một đồ thị trên giấy chỉ là vài chấm tròn nối nét, nhưng b�
 
 Bài học này trình bày cách xây dựng hai biểu diễn, so sánh độ phức tạp và nêu nguyên tắc lựa chọn tùy theo mật độ cạnh.
 
-![Ma trận kề và danh sách kề](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_adjacency_matrix_list.svg)
+![Ma trận kề và danh sách kề](/discrete-mathematics-self-learning/img/course/Graph_adjacency_matrix_list.svg)
 
 <p class="textbook-figure-caption" data-figure="12.5">Cùng một đồ thị 4 đỉnh biểu diễn bằng ma trận $$n\times n$$ và bằng danh sách láng giềng của từng đỉnh.</p>
 

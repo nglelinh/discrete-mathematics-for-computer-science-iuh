@@ -17,7 +17,7 @@ excerpt: "Bốn lớp văn phạm Chomsky (Type 0 đến Type 3), dạng luật 
 
 </div>
 
-![Chomsky](/discrete-mathematics-for-computer-science-iuh/img/course/Lang_chomsky_nested.svg)
+![Chomsky](/discrete-mathematics-self-learning/img/course/Lang_chomsky_nested.svg)
 
 <p class="textbook-figure-caption" data-figure="19.2">Quan hệ lồng nhau giữa bốn lớp ngôn ngữ: Type-3 ⊂ Type-2 ⊂ Type-1 ⊂ Type-0.</p>
 
@@ -46,9 +46,9 @@ Khi Noam Chomsky phân loại các văn phạm hình thức thành bốn tầng 
 
 ## Bảng phân loại Chomsky
 
-![Hệ thống phân cấp Chomsky](/discrete-mathematics-for-computer-science-iuh/img/course/Chomsky_hierarchy.svg)
+![Hệ thống phân cấp Chomsky](/discrete-mathematics-self-learning/img/course/Chomsky_hierarchy.svg)
 
-![Chân dung Noam Chomsky](/discrete-mathematics-for-computer-science-iuh/img/course/Noam_Chomsky.jpg)
+![Chân dung Noam Chomsky](/discrete-mathematics-self-learning/img/course/Noam_Chomsky.jpg)
 
 | Loại | Tên lớp ngôn ngữ | Dạng luật sinh (ý chính) | Mô hình máy tương ứng |
 |:---:|:---|:---|:---|

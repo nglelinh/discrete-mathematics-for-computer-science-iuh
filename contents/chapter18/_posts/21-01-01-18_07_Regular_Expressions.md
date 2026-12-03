@@ -21,7 +21,7 @@ excerpt: "Định nghĩa đệ quy biểu thức chính quy (regex), ngôn ngữ
 
 ## Mục tiêu
 
-![Chuyển đổi Biểu thức Chính quy sang ε-NFA (Thompson)](/discrete-mathematics-for-computer-science-iuh/img/course/regex_to_nfa_flow.svg)
+![Chuyển đổi Biểu thức Chính quy sang ε-NFA (Thompson)](/discrete-mathematics-self-learning/img/course/regex_to_nfa_flow.svg)
 
 <div class="textbook-objectives" markdown="1">
 

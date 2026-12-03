@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 22 (45 phút) — ch07 `07_06`, ch08 `08_03`
 
-*Bài học: [`07_06`](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter07/21/01/01/Counting_from_Gambling_to_Cybersecurity.html) · [`08_03`](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter08/21/01/01/Pigeonhole_Principle_in_Computing.html)*
+*Bài học: [`07_06`](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter07/21/01/01/Counting_from_Gambling_to_Cybersecurity.html) · [`08_03`](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter08/21/01/01/Pigeonhole_Principle_in_Computing.html)*
 
 ---
 

@@ -126,10 +126,10 @@ Cho $$A = \{a_1, a_2, \ldots, a_m\}$$ và $$B = \{b_1, b_2, \ldots, b_n\}$$. Ma 
 - **Cột** tương ứng với phần tử đích (thuộc $$B$$).
 - Khi $$A = B$$, ma trận quan hệ là **ma trận vuông**.
 
-![Đồ thị có hướng](/discrete-mathematics-for-computer-science-iuh/img/course/Example_of_simple_directed_graph.svg)
+![Đồ thị có hướng](/discrete-mathematics-self-learning/img/course/Example_of_simple_directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.1">Biểu diễn quan hệ bằng đồ thị có hướng — mỗi cung biểu diễn một cặp (a, b) ∈ R.</p>
-![Tích Cartesian A × B](/discrete-mathematics-for-computer-science-iuh/img/course/Cartesian_Product_qtl1.svg)
+![Tích Cartesian A × B](/discrete-mathematics-self-learning/img/course/Cartesian_Product_qtl1.svg)
 
 <p class="textbook-figure-caption" data-figure="5.2">Tích Descartes A × B — mỗi cặp (a, b) ghép một phần tử từ A với một phần tử từ B.</p>
 
@@ -162,7 +162,7 @@ Mô hình quan hệ (relational model) do Edgar F. Codd đề xuất năm 1970 l
 
 Chẳng hạn, bảng `Enrollments(student_id, course_id)` là một tập con của tích Descartes `Students × Courses`, chỉ lưu các cặp thực sự tồn tại như `(S01, CS101)`. Quan hệ một–nhiều (one-to-many) xuất hiện giữa `Departments` và `Students`, còn quan hệ nhiều–nhiều (many-to-many) xuất hiện giữa `Students` và `Courses`.
 
-![Biểu tượng cơ sở dữ liệu quan hệ](/discrete-mathematics-for-computer-science-iuh/img/course/Database.svg)
+![Biểu tượng cơ sở dữ liệu quan hệ](/discrete-mathematics-self-learning/img/course/Database.svg)
 
 <p class="textbook-figure-caption" data-figure="5.3">Mô hình quan hệ — mỗi bảng là một quan hệ, mỗi hàng là một bộ (tuple).</p>
 ### Quan hệ và truy vấn SQL
@@ -178,7 +178,7 @@ WHERE c.department = 'CS';
 
 Trong câu lệnh trên, `JOIN` liên kết các bộ tương ứng giữa ba bảng, `WHERE` giữ lại các bản ghi thuộc khoa `CS`, và `SELECT` chỉ chiếu ra hai thuộc tính cần hiển thị.
 
-![Phép JOIN trong SQL](/discrete-mathematics-for-computer-science-iuh/img/course/Square_join.png)
+![Phép JOIN trong SQL](/discrete-mathematics-self-learning/img/course/Square_join.png)
 
 <p class="textbook-figure-caption" data-figure="5.4">Phép JOIN ghép hai quan hệ qua thuộc tính chung — tương đương lọc tích Descartes theo điều kiện khớp khóa.</p>
 ```python
@@ -193,10 +193,10 @@ cs_only = {sid for (sid, cid) in enrollments if cid == "CS101"}
 ### Đồ thị và mạng xã hội
 Quan hệ "bạn bè" trên Facebook hay "theo dõi" trên mạng xã hội đều là các quan hệ hai ngôi. Biểu diễn chúng bằng đồ thị giúp phân tích cấu trúc mạng xã hội như xác định nút trung tâm hay các cộng đồng liên kết chặt.
 
-![Đồ thị có hướng minh họa quan hệ](/discrete-mathematics-for-computer-science-iuh/img/course/Directed_graph.svg)
+![Đồ thị có hướng minh họa quan hệ](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.5">Đồ thị có hướng — mỗi cung có hướng biểu diễn một cặp thuộc quan hệ.</p>
-![Phân tích mạng xã hội](/discrete-mathematics-for-computer-science-iuh/img/course/Social_Network_Analysis_Visualization.png)
+![Phân tích mạng xã hội](/discrete-mathematics-self-learning/img/course/Social_Network_Analysis_Visualization.png)
 
 <p class="textbook-figure-caption" data-figure="5.6">Mạng xã hội là đồ thị quan hệ quy mô lớn — phân tích liên kết giúp nhận diện nhóm, mức độ ảnh hưởng và cấu trúc cộng đồng.</p>
 ### Lý thuyết đồ thị

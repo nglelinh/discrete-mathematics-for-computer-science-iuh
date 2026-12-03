@@ -19,7 +19,7 @@ excerpt: "Hai định nghĩa tương đương của lớp NP qua bộ kiểm ch�
 
 Với bài toán người du lịch (TSP), **kiểm tra** một hành trình cho sẵn rất dễ, nhưng **tìm ra** hành trình tối ưu lại rất khó. Lớp $$NP$$ hình thức hóa đúng trực giác “mọi câu trả lời Có đều có một chứng chỉ ngắn kiểm tra được nhanh”.
 
-![Verifier](/discrete-mathematics-for-computer-science-iuh/img/course/Complexity_verifier.svg)
+![Verifier](/discrete-mathematics-self-learning/img/course/Complexity_verifier.svg)
 
 <p class="textbook-figure-caption" data-figure="20.2">$$x\in L$$ khi và chỉ khi tồn tại chứng chỉ $$c$$ đủ ngắn sao cho bộ kiểm chứng $$V(x,c)=\mathrm{Yes}$$.</p>
 

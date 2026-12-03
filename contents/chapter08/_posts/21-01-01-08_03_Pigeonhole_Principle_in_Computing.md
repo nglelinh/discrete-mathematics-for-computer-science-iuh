@@ -44,7 +44,7 @@ Nguyên lý chuồng chim không chỉ ra đối tượng cần tìm nằm *ở 
 - phải tồn tại hai thông điệp không thể phân biệt,
 - phải tồn tại một cấu hình lặp lại.
 
-![Johann Peter Gustav Lejeune Dirichlet](/discrete-mathematics-for-computer-science-iuh/img/course/Dirichlet.jpg)
+![Johann Peter Gustav Lejeune Dirichlet](/discrete-mathematics-self-learning/img/course/Dirichlet.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.11">Một lập luận đếm ngắn gọn của Dirichlet đã trở thành công cụ nền cho nhiều kết quả quan trọng trong khoa học máy tính hiện đại.</p>
 ---
@@ -68,7 +68,7 @@ Mục tiêu của kỹ sư không phải là “triệt tiêu hoàn toàn va ch�
 
 Trong các bảng băm (hash tables), va chạm được xử lý bằng kỹ thuật nối kết (chaining), địa chỉ mở (open addressing) hoặc các chiến lược phân giải khác. Nguyên lý chuồng chim giải thích ngay từ đầu vì sao xử lý va chạm không phải là một trường hợp ngoại lệ phụ, mà là thành phần cốt lõi trong thiết kế cấu trúc dữ liệu này.
 
-![Nguyên lý chuồng chim — hash collision](/discrete-mathematics-for-computer-science-iuh/img/course/Pigeonhole.jpg)
+![Nguyên lý chuồng chim — hash collision](/discrete-mathematics-self-learning/img/course/Pigeonhole.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.12">Va chạm băm là hệ quả logic tất yếu — khi số đầu vào lớn hơn số đầu ra, ít nhất hai đầu vào phải ánh xạ về cùng một giá trị.</p>
 ---
@@ -89,10 +89,10 @@ Hệ quả trực tiếp là với mọi thuật toán nén không mất mát:
 
 Đây là giới hạn logic của lý thuyết thông tin chứ không phải giới hạn kỹ thuật tạm thời. Nhờ đó, ta hiểu đúng bản chất của nén dữ liệu: thuật toán nén chỉ hiệu quả khi khai thác được cấu trúc, tính dư thừa và phân bố không đều trong dữ liệu; với dữ liệu ngẫu nhiên hoàn toàn, không thể có thuật toán nào nén nhỏ lại được.
 
-![Quá nhiều file — không thể nén tất cả](/discrete-mathematics-for-computer-science-iuh/img/course/TooManyPigeons.jpg)
+![Quá nhiều file — không thể nén tất cả](/discrete-mathematics-self-learning/img/course/TooManyPigeons.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.13">Nguyên lý chuồng chim giải thích vì sao thuật toán nén không mất mát không thể rút gọn mọi tệp đầu vào.</p>
-![Birthday paradox — giới hạn ánh xạ song ánh](/discrete-mathematics-for-computer-science-iuh/img/course/Birthdaymatch.svg)
+![Birthday paradox — giới hạn ánh xạ song ánh](/discrete-mathematics-self-learning/img/course/Birthdaymatch.svg)
 
 <p class="textbook-figure-caption" data-figure="8.14">Nén không mất mát đòi hỏi ánh xạ đơn ánh — khi số tệp gốc lớn hơn số chuỗi đích ngắn hơn, va chạm là không thể tránh khỏi.</p>
 ---
@@ -115,7 +115,7 @@ Không gian các chuỗi nhận được có kích thước lớn, trong khi s�
 
 Các bộ mã mạnh hơn như Hamming, Reed–Solomon hay LDPC đều giải quyết cùng một bài toán cốt lõi: với một lượng bit dư thừa hữu hạn, ta có thể phân tách không gian lỗi đến mức nào? Phía sau các cận lý thuyết của mã sửa lỗi vẫn là lập luận chuồng chim so sánh số mẫu lỗi cần phân biệt với số trạng thái kiểm tra sẵn có.
 
-![Cây quyết định — phân tách không gian lỗi](/discrete-mathematics-for-computer-science-iuh/img/course/Decision_tree.svg)
+![Cây quyết định — phân tách không gian lỗi](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="8.15">Với số bit kiểm tra hữu hạn, số mẫu lỗi có thể phân biệt cũng hữu hạn — nguyên lý chuồng chim đặt ra cận lý thuyết cho lý thuyết mã hóa.</p>
 ---
@@ -137,7 +137,7 @@ Tư duy kiểu Ramsey xuất hiện trong nhiều chủ đề nghiên cứu:
 
 Điều này cho thấy từ một nguyên lý đếm rất ngắn gọn, toán học có thể mở rộng sang nhiều kết quả sâu sắc.
 
-![Ramsey theory — mẫu trật tự bắt buộc](/discrete-mathematics-for-computer-science-iuh/img/course/Venn3.svg)
+![Ramsey theory — mẫu trật tự bắt buộc](/discrete-mathematics-self-learning/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="8.16">Lý thuyết Ramsey xác định ngưỡng kích thước mà từ đó một mẫu cấu trúc con nhất định bắt buộc phải xuất hiện.</p>
 ---

@@ -39,7 +39,7 @@ Các bài học từ đầu chương — Joel Spolsky và email tiếng Nhật, 
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-for-computer-science-iuh/img/course/OSI_Model_v1.svg"
+  <img src="/discrete-mathematics-self-learning/img/course/OSI_Model_v1.svg"
        alt="Mô hình OSI 7 tầng — mỗi request đăng nhập đi qua nhiều lớp xử lý"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.10a: Một yêu cầu đăng nhập đi qua nhiều tầng hệ thống — năm sự cố tương ứng với năm bài học trước cùng bộc lộ trong một buổi sáng tại TaskFlow (nguồn: <a href="https://commons.wikimedia.org/wiki/File:OSI_Model_v1.svg">Wikimedia Commons</a>, CC BY-SA 4.0).</figcaption>
@@ -62,7 +62,7 @@ Browser ──HTTPS JSON──► Load Balancer ──► 6 app server (K8s)
                                               └── HikariCP ──► PgBouncer ──► PostgreSQL 8-core
 ```
 
-![Luồng client–server](/discrete-mathematics-for-computer-science-iuh/img/course/Client-server-model.svg)
+![Luồng client–server](/discrete-mathematics-self-learning/img/course/Client-server-model.svg)
 
 <p class="textbook-figure-caption" data-figure="9.17">Luồng đăng nhập nhìn như một mũi tên đơn giản nhưng thực chất là chuỗi nhiều quyết định định lượng.</p>
 

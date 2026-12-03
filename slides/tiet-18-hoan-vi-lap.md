@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 18 (45 phút) — ch07 `07_05`
 
-*Bài học: [Hoán vị và Tổ hợp Mở rộng](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter07/21/01/01/Generalized_Permutations_and_Combinations.html)*
+*Bài học: [Hoán vị và Tổ hợp Mở rộng](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter07/21/01/01/Generalized_Permutations_and_Combinations.html)*
 
 ---
 

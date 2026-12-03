@@ -65,7 +65,7 @@ Chạy thử một hàm với 1.000 số chẵn thấy bình phương của chú
 **Bước 4**: **Đưa kết quả về** đúng dạng của $$Q$$.  
 **Bước 5**: **Kết luận** mệnh đề đã được chứng minh.
 
-![Chân dung Euclid](/discrete-mathematics-for-computer-science-iuh/img/course/Euclid.jpg)
+![Chân dung Euclid](/discrete-mathematics-self-learning/img/course/Euclid.jpg)
 
 <p class="textbook-figure-caption" data-figure="3.1">Euclid — tác giả *Elements*, người đặt nền móng cho mô hình chứng minh trực tiếp từ giả thiết đến kết luận qua các bước suy luận hợp lệ.</p>
 #### Minh họa trực quan: Cấu trúc chứng minh như một "đường hầm"
@@ -114,7 +114,7 @@ Bước then chốt là bước 2 — triển khai định nghĩa "số chẵn" 
 </div>
 
 
-![Chứng minh định lý Pythagore](/discrete-mathematics-for-computer-science-iuh/img/course/Pythagorean_proof.svg)
+![Chứng minh định lý Pythagore](/discrete-mathematics-self-learning/img/course/Pythagorean_proof.svg)
 
 <p class="textbook-figure-caption" data-figure="3.2">Chứng minh trực tiếp định lý Pythagore — minh họa cách đi từ giả thiết hình học đến kết luận bằng suy luận từng bước.</p>
 <div class="textbook-example" markdown="1">
@@ -157,7 +157,7 @@ Bước then chốt là bước 2 — triển khai định nghĩa "số chẵn" 
 4. Vì $$mn \in \mathbb{Z}$$, nên $$a \mid c$$.
 </div>
 
-![Trang chứng minh Euclid](/discrete-mathematics-for-computer-science-iuh/img/course/Euclid-proof.jpg)
+![Trang chứng minh Euclid](/discrete-mathematics-self-learning/img/course/Euclid-proof.jpg)
 
 <p class="textbook-figure-caption" data-figure="3.3">Trang chứng minh trong *Elements* — mẫu trình bày chứng minh trực tiếp cổ điển gồm giả thiết, định nghĩa, suy luận và kết luận.</p>
 ## Ví dụ trong Khoa học Máy tính
@@ -183,7 +183,7 @@ def is_even(n: int) -> bool:
 
 Ví dụ này cho thấy chứng minh không chỉ dành cho toán học thuần túy: ta có thể chứng minh một hàm thực hiện đúng đặc tả mà nó cam kết.
 
-![Đồ thị luồng điều khiển](/discrete-mathematics-for-computer-science-iuh/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
+![Đồ thị luồng điều khiển](/discrete-mathematics-self-learning/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
 
 <p class="textbook-figure-caption" data-figure="3.4">Đồ thị luồng điều khiển — mỗi nhánh tương ứng với một bước suy luận khi chứng minh trực tiếp tính đúng đắn của chương trình.</p>
 </div>
@@ -284,7 +284,7 @@ Ngược lại, để khẳng định một mệnh đề tồn tại có dạng 
 
 > **Ví dụ**: Xét mệnh đề "Tồn tại số nguyên $$n$$ sao cho $$n^2 - n + 41$$ là hợp số." Chọn $$n = 41$$, ta được $$41^2 - 41 + 41 = 41^2$$, là hợp số.
 
-![Bản in Elements của Euclid](/discrete-mathematics-for-computer-science-iuh/img/course/Euclid_s_Elements__1482.jpg)
+![Bản in Elements của Euclid](/discrete-mathematics-self-learning/img/course/Euclid_s_Elements__1482.jpg)
 
 <p class="textbook-figure-caption" data-figure="3.5">Bản in *Elements* (1482) — hình mẫu của chứng minh trực tiếp: mỗi bước suy luận đều có căn cứ rõ ràng, không nhảy bước.</p>
 Kỹ thuật phản ví dụ rất hữu ích trong khoa học máy tính: khi có nhận định rằng "thuật toán này luôn chạy trong thời gian $$O(n)$$", chỉ cần chỉ ra một đầu vào khiến thuật toán chạy mất $$O(n^2)$$ là đủ để bác bỏ.

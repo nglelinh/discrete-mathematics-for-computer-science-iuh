@@ -83,7 +83,7 @@ $$\left\vert \alpha - p/q\right\vert  < 1/(qN)$$
 **Ý tưởng chứng minh**: Xét $$N+1$$ phần lẻ $$\{0\}, \{\alpha\}, \{2\alpha\}, \ldots, \{N\alpha\}$$ nằm trong nửa khoảng $$[0,1)$$. Chia $$[0,1)$$ thành $$N$$ đoạn con bằng nhau, mỗi đoạn có độ dài $$1/N$$. Theo nguyên lý Dirichlet, có ít nhất hai giá trị $$\{i\alpha\}$$ và $$\{j\alpha\}$$ ($$0 \le i < j \le N$$) rơi vào cùng một đoạn con, từ đó suy ra tồn tại $$q = j - i$$ và $$p$$ thỏa mãn bất đẳng thức trên.
 </div>
 
-![Dirichlet — ứng dụng trong lý thuyết số](/discrete-mathematics-for-computer-science-iuh/img/course/Dirichlet.jpg)
+![Dirichlet — ứng dụng trong lý thuyết số](/discrete-mathematics-self-learning/img/course/Dirichlet.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.7">Định lý Dirichlet về xấp xỉ Diophantine — chia đoạn [0,1) thành $$N$$ chuồng để ép hai phần lẻ nằm sát nhau.</p>
 ### Bài toán tồn tại nghiệm đồng dư
@@ -96,7 +96,7 @@ $$\left\vert \alpha - p/q\right\vert  < 1/(qN)$$
 
 ## Ứng dụng trong Hình học và Tổ hợp
 
-![Biểu đồ Venn — phân vùng không gian](/discrete-mathematics-for-computer-science-iuh/img/course/Venn3.svg)
+![Biểu đồ Venn — phân vùng không gian](/discrete-mathematics-self-learning/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="8.8">Phân vùng không gian thành các ô — mỗi ô là một chuồng và mỗi điểm là một bồ câu trong các bài toán hình học.</p>
 ### Định lý Erdős–Ko–Rado
@@ -127,7 +127,7 @@ $$\left\vert \alpha - p/q\right\vert  < 1/(qN)$$
 **Ý tưởng chứng minh**: Chọn một người A bất kỳ và chia 5 người còn lại thành 2 nhóm: nhóm quen A và nhóm không quen A. Theo nguyên lý Dirichlet, ít nhất một nhóm có từ 3 người trở lên; xét các mối quan hệ giữa 3 người trong nhóm đó sẽ thu được ngay bộ ba thỏa mãn.
 </div>
 
-![Ramsey theory — trật tự bắt buộc xuất hiện](/discrete-mathematics-for-computer-science-iuh/img/course/TooManyPigeons.jpg)
+![Ramsey theory — trật tự bắt buộc xuất hiện](/discrete-mathematics-self-learning/img/course/TooManyPigeons.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.9">Lý thuyết Ramsey mở rộng tinh thần chuồng chim — khi cấu trúc đủ lớn, một mẫu trật tự nhất định tất yếu phải xuất hiện.</p>
 ## Ứng dụng trong Khoa học Máy tính
@@ -160,7 +160,7 @@ print(f"Birthday attack: ~2^64 attempts")
 print(f"Pigeonhole guarantee: 2^128 + 1 attempts")
 ```
 
-![Birthday attack — va chạm hash](/discrete-mathematics-for-computer-science-iuh/img/course/Birthdaymatch.svg)
+![Birthday attack — va chạm hash](/discrete-mathematics-self-learning/img/course/Birthdaymatch.svg)
 
 <p class="textbook-figure-caption" data-figure="8.10">Phân tích va chạm hàm băm kết hợp nguyên lý chuồng chim và ngưỡng sinh nhật — hai công cụ nền tảng trong mật mã học.</p>
 ### Cân bằng tải và hệ thống phân tán

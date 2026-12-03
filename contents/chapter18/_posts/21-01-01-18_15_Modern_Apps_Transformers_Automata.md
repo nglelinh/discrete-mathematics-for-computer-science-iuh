@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Biểu diễn Ôtômat Hữu hạn trong Kiến trúc Transformer](/discrete-mathematics-for-computer-science-iuh/img/course/transformers_automata_limits.svg)
+![Biểu diễn Ôtômat Hữu hạn trong Kiến trúc Transformer](/discrete-mathematics-self-learning/img/course/transformers_automata_limits.svg)
 
 Một câu hỏi cực kỳ hấp dẫn xuất hiện trong kỷ nguyên mô hình ngôn ngữ lớn (LLM): *Nếu một mạng Transformer có độ sâu cố định và độ chính xác dấu phẩy động hữu hạn, nó có thực sự "biết tính toán" như máy Turing hay thực chất chỉ là một máy trạng thái hữu hạn khổng lồ?* Các công trình nghiên cứu giai đoạn 2022–2026 đã dùng chính công cụ của Chương 18 (DFA, máy Turing, mạch ngưỡng) để đo chính xác trần năng lực của Transformer.
 

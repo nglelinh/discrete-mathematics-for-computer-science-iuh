@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 17 (45 phút) — ch07 `07_02`
 
-*Bài học: [Hoán vị và Tổ hợp](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter07/21/01/01/Permutations_and_Combinations.html)*
+*Bài học: [Hoán vị và Tổ hợp](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter07/21/01/01/Permutations_and_Combinations.html)*
 
 ---
 

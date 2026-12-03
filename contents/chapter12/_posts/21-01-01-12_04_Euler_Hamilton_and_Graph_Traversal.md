@@ -30,7 +30,7 @@ Hai câu hỏi nghe gần như sinh đôi: *"Có đi qua mọi **cạnh** đúng
 
 Năm 1736, Leonhard Euler giải quyết một bài toán thực tế tại Königsberg: liệu có thể đi qua mỗi cây cầu đúng một lần rồi quay về điểm xuất phát hay không? Câu trả lời hoàn toàn phụ thuộc vào **bậc** của các đỉnh trong mô hình đồ thị, không phụ thuộc vào hình vẽ địa lý. Khi đổi mục tiêu từ đi qua mọi cạnh sang đi qua mọi đỉnh đúng một lần, ta gặp bài toán **chu trình Hamilton** và bài toán người du lịch (TSP), vốn có độ khó tính toán cao hơn nhiều. Cuối bài, ta tìm hiểu **BFS** và **DFS** — hai thuật toán duyệt đồ thị cơ bản có thời gian chạy tuyến tính theo kích thước danh sách kề.
 
-![Leonhard Euler](/discrete-mathematics-for-computer-science-iuh/img/course/Leonhard_Euler.jpg)
+![Leonhard Euler](/discrete-mathematics-self-learning/img/course/Leonhard_Euler.jpg)
 
 <p class="textbook-figure-caption" data-figure="12.8">Leonhard Euler (1707–1783) và bài toán bảy cây cầu Königsberg — khởi nguồn của lý thuyết đồ thị.</p>
 
@@ -76,7 +76,7 @@ Năm 1736, Leonhard Euler giải quyết một bài toán thực tế tại Kön
 
 *Ý tưởng chứng minh.* Mỗi lần hành trình đi vào rồi rời khỏi một đỉnh trung gian, nó sử dụng đúng 2 cạnh kề với đỉnh đó. Riêng tại hai đầu mút của đường đi mở, số cạnh sử dụng bị lẻ đi 1. Khi điều kiện tồn tại được thỏa mãn, thuật toán **Hierholzer** xây dựng chu trình Euler trong thời gian $$O(\vert E\vert )$$ bằng cách liên tục ghép các chu trình con dọc theo các cạnh chưa đi qua.
 
-![Mô hình 7 cầu Königsberg](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_konigsberg_euler.svg)
+![Mô hình 7 cầu Königsberg](/discrete-mathematics-self-learning/img/course/Graph_konigsberg_euler.svg)
 
 <p class="textbook-figure-caption" data-figure="12.9">Bốn khu đất và bảy cây cầu được mô hình hóa thành đa đồ thị có 4 đỉnh bậc lẻ, nên không tồn tại đường đi Euler.</p>
 
@@ -115,7 +115,7 @@ Euler mô hình hóa bốn khu đất thành 4 đỉnh và bảy cây cầu thà
 
 Đối tượng cần đi qua hết ở đây là **đỉnh**; không bắt buộc phải đi qua toàn bộ các cạnh.
 
-![Euler so với Hamilton](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_euler_vs_hamilton.svg)
+![Euler so với Hamilton](/discrete-mathematics-self-learning/img/course/Graph_euler_vs_hamilton.svg)
 
 <p class="textbook-figure-caption" data-figure="12.10">Trái: chu trình Euler yêu cầu đi qua mọi cạnh đúng một lần. Phải: chu trình Hamilton yêu cầu đi qua mọi đỉnh đúng một lần.</p>
 
@@ -140,7 +140,7 @@ Video dài khoảng 3 phút 6 giây: chạy BFS (hàng đợi) và DFS (ngăn x�
 
 **BFS** (*Breadth-First Search*) duyệt đồ thị theo từng **tầng** khoảng cách tăng dần tính từ đỉnh nguồn $$s$$, sử dụng cấu trúc dữ liệu **hàng đợi** (*queue*).
 
-![BFS theo tầng](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_bfs_layers.svg)
+![BFS theo tầng](/discrete-mathematics-self-learning/img/course/Graph_bfs_layers.svg)
 
 <p class="textbook-figure-caption" data-figure="12.11">BFS xuất phát từ $$s$$: tầng $$k$$ gồm các đỉnh có đường đi ngắn nhất (tính theo số cạnh) bằng $$k$$.</p>
 
@@ -169,7 +169,7 @@ def bfs(graph, start):
 
 **DFS** (*Depth-First Search*) ưu tiên đi sâu theo một nhánh tới các đỉnh chưa thăm trước khi quay lui, sử dụng **ngăn xếp** (*stack*) tường minh hoặc ngăn xếp gọi hàm khi cài đặt bằng đệ quy.
 
-![Thứ tự DFS](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_dfs_order.svg)
+![Thứ tự DFS](/discrete-mathematics-self-learning/img/course/Graph_dfs_order.svg)
 
 <p class="textbook-figure-caption" data-figure="12.12">DFS mở rộng theo nhánh sâu trước; cạnh ngược trên cây/rừng DFS giúp phát hiện chu trình.</p>
 

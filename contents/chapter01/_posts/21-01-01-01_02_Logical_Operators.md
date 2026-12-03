@@ -212,7 +212,7 @@ Khi phủ định một bất đẳng thức, ta thực hiện theo 3 bước:
 | F | T | F |
 | F | F | F |
 
-![Biểu đồ Venn: phép AND (∧)](/discrete-mathematics-for-computer-science-iuh/img/course/Venn-Diagram-AND.png)
+![Biểu đồ Venn: phép AND (∧)](/discrete-mathematics-self-learning/img/course/Venn-Diagram-AND.png)
 
 <p class="textbook-figure-caption" data-figure="1.7">Phép hội p ∧ q — chỉ đúng khi cả p và q đều đúng (vùng giao trên biểu đồ Venn).</p>
 <div class="textbook-example" markdown="1">
@@ -254,7 +254,7 @@ Phép tuyển đúng khi có **ít nhất một** toán hạng đúng: chỉ c�
 | F | T | T |
 | F | F | F |
 
-![Biểu đồ Venn: phép OR (∨)](/discrete-mathematics-for-computer-science-iuh/img/course/Venn-Diagram-OR.png)
+![Biểu đồ Venn: phép OR (∨)](/discrete-mathematics-self-learning/img/course/Venn-Diagram-OR.png)
 
 <p class="textbook-figure-caption" data-figure="1.8">Phép tuyển p ∨ q — đúng khi ít nhất một trong hai mệnh đề đúng (OR bao hàm).</p>
 <div class="textbook-example" markdown="1">
@@ -305,13 +305,13 @@ Kết quả gồm các sản phẩm thuộc ít nhất một trong hai loại. T
 - $$q$$ được gọi là **kết luận** (conclusion).
 - Khi $$p$$ sai, $$p \to q$$ luôn đúng (vacuously true).
 
-![Biểu đồ Venn: mệnh đề kéo theo (→)](/discrete-mathematics-for-computer-science-iuh/img/course/Venn-Diagram-Implication.PNG)
+![Biểu đồ Venn: mệnh đề kéo theo (→)](/discrete-mathematics-self-learning/img/course/Venn-Diagram-Implication.PNG)
 
 <p class="textbook-figure-caption" data-figure="1.9">Mệnh đề kéo theo p → q — chỉ sai khi p đúng mà q sai; khi p sai thì luôn đúng (vacuously true).</p>
-![Biểu đồ Venn: phép XOR (⊕)](/discrete-mathematics-for-computer-science-iuh/img/course/Venn-Diagram-XOR.png)
+![Biểu đồ Venn: phép XOR (⊕)](/discrete-mathematics-self-learning/img/course/Venn-Diagram-XOR.png)
 
 <p class="textbook-figure-caption" data-figure="1.10">Phép XOR p ⊕ q — đúng khi đúng một trong hai mệnh đề đúng (loại trừ lẫn nhau).</p>
-![Luật De Morgan trên biểu đồ Venn](/discrete-mathematics-for-computer-science-iuh/img/course/Intersections_of_two_sets_and_their_complements.svg)
+![Luật De Morgan trên biểu đồ Venn](/discrete-mathematics-self-learning/img/course/Intersections_of_two_sets_and_their_complements.svg)
 
 <p class="textbook-figure-caption" data-figure="1.11">Luật De Morgan — ¬(p ∧ q) ≡ ¬p ∨ ¬q và ¬(p ∨ q) ≡ ¬p ∧ ¬q, rất quan trọng khi viết điều kiện phủ định trong mã nguồn.</p>
 ## Ứng dụng trong lập trình

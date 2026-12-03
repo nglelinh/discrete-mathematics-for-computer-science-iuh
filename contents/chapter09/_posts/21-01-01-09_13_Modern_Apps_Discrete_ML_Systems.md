@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Toán rời rạc trong Hạ tầng Hệ thống Học máy](/discrete-mathematics-for-computer-science-iuh/img/course/discrete_ml_systems.svg)
+![Toán rời rạc trong Hạ tầng Hệ thống Học máy](/discrete-mathematics-self-learning/img/course/discrete_ml_systems.svg)
 
 Chương 9 đã kết nối toán rời rạc với các hệ thống vận hành thực tế (endianness, connection pool, kiểm thử pairwise, va chạm băm). Ghi chú ngắn này bổ sung **ba công trình tiêu biểu** giai đoạn 2022–2024 để người học có thể tham khảo mở rộng:
 

@@ -21,7 +21,7 @@ excerpt: "Khảo sát nguồn gốc thuật ngữ algorithm, tác động của 
 
 Các mục 14.1–14.3 đã trình bày định nghĩa thuật toán và các ký hiệu phân tích tiệm cận. Bài khảo sát này liên hệ **nguồn gốc lịch sử của thuật ngữ** với các **bài toán ở quy mô hệ thống lớn** như tìm kiếm web, sắp xếp dữ liệu lớn và đánh đổi giữa thời gian thực thi với tài nguyên phần cứng.
 
-![Al-Khwarizmi](/discrete-mathematics-for-computer-science-iuh/img/course/Al-Khwarizmi.jpg)
+![Al-Khwarizmi](/discrete-mathematics-self-learning/img/course/Al-Khwarizmi.jpg)
 
 <p class="textbook-figure-caption" data-figure="14.6">Nhà toán học Al-Khwarizmi — nguồn gốc của hai thuật ngữ *al-jabr* (đại số) và *algorithm* (thuật toán) trong truyền thống học thuật châu Âu trung cổ.</p>
 
@@ -89,7 +89,7 @@ Các quy trình tính toán số học trong truyền thống Ả Rập–Ba Tư
 
 ## Tác động khi kích thước $$n$$ tăng lên
 
-![Chân dung Muhammad ibn Musa al-Khwarizmi](/discrete-mathematics-for-computer-science-iuh/img/course/Muhammad_ibn_Musa_al-Khwarizmi.jpg)
+![Chân dung Muhammad ibn Musa al-Khwarizmi](/discrete-mathematics-self-learning/img/course/Muhammad_ibn_Musa_al-Khwarizmi.jpg)
 
 | $$n$$ | $$n$$ | $$n\log n$$ | $$n^2$$ | $$2^n$$ |
 |:---:|:---:|:---:|:---:|:---:|

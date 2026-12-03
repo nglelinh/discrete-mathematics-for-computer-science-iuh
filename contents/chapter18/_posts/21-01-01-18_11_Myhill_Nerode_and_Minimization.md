@@ -23,7 +23,7 @@ excerpt: "Quan hệ tương đương Myhill–Nerode ~L, định lý Myhill–Ne
 
 ## Mục tiêu
 
-![Định lý Myhill–Nerode & Tối tiểu hóa DFA](/discrete-mathematics-for-computer-science-iuh/img/course/myhill_nerode_min.svg)
+![Định lý Myhill–Nerode & Tối tiểu hóa DFA](/discrete-mathematics-self-learning/img/course/myhill_nerode_min.svg)
 
 <div class="textbook-objectives" markdown="1">
 

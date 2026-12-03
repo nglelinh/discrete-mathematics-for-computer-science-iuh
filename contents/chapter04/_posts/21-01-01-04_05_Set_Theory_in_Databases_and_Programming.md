@@ -57,13 +57,13 @@ Một lỗi thường gặp trong thực tế là chiến dịch email gửi hai
 
 Georg Cantor đặt nền móng cho lý thuyết tập hợp hiện đại, và câu hỏi "phần tử có thuộc tập hay không" xuất hiện khắp nơi trong lập trình. Khi viết `SELECT DISTINCT`, hệ quản trị cơ sở dữ liệu loại bỏ các bản ghi trùng lặp trong một tập bộ; khi khai báo `type ID = string | number`, ta mô tả **hợp** của hai tập giá trị hợp lệ.
 
-![Georg Cantor](/discrete-mathematics-for-computer-science-iuh/img/course/Georg_Cantor_1894.jpg)
+![Georg Cantor](/discrete-mathematics-self-learning/img/course/Georg_Cantor_1894.jpg)
 
 <p class="textbook-figure-caption" data-figure="4.21">Georg Cantor (1845–1918) — người đặt nền móng cho lý thuyết tập hợp.</p>
 
 Tuy nhiên, Bertrand Russell đã chỉ ra một **nghịch lý** khi định nghĩa tập hợp một cách tự do không ràng buộc: xét tập hợp tất cả các tập hợp **không** chứa chính nó. Nếu tập hợp này chứa chính nó thì theo định nghĩa nó không được chứa chính nó; ngược lại, nếu nó không chứa chính nó thì theo định nghĩa nó lại phải chứa chính nó, dẫn đến mâu thuẫn logic.
 
-![Bertrand Russell](/discrete-mathematics-for-computer-science-iuh/img/course/Bertrand_Russell_photo.jpg)
+![Bertrand Russell](/discrete-mathematics-self-learning/img/course/Bertrand_Russell_photo.jpg)
 
 <p class="textbook-figure-caption" data-figure="4.22">Bertrand Russell — người chỉ ra nghịch lý tự tham chiếu trong lý thuyết tập hợp ngây thơ.</p>
 
@@ -71,7 +71,7 @@ Vấn đề này cũng có ý nghĩa thực tế trong thiết kế phần mềm
 
 ## SQL — Mỗi bảng là một tập hợp
 
-![Cơ sở dữ liệu quan hệ](/discrete-mathematics-for-computer-science-iuh/img/course/Database.svg)
+![Cơ sở dữ liệu quan hệ](/discrete-mathematics-self-learning/img/course/Database.svg)
 
 <p class="textbook-figure-caption" data-figure="4.23">Mỗi bảng là một tập các bộ (tuple); truy vấn là thao tác chọn tập con.</p>
 
@@ -113,7 +113,7 @@ EXCEPT
 Diễn giải theo ngôn ngữ tập hợp: truy vấn này tìm các sinh viên học cả hai môn DM và DB, nhưng không học môn AI.
 </div>
 
-![Biểu đồ Venn ba tập](/discrete-mathematics-for-computer-science-iuh/img/course/Venn3.svg)
+![Biểu đồ Venn ba tập](/discrete-mathematics-self-learning/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="4.24">Hợp, giao và hiệu giữ nguyên ý nghĩa khi chuyển từ sơ đồ Venn sang truy vấn SQL.</p>
 
@@ -157,7 +157,7 @@ Một tầng bộ nhớ đệm Redis đặt trước PostgreSQL có thể sử d
 - Có thể xảy ra **dương tính giả (false positive)**: bộ lọc báo người dùng đã mua dù thực tế chưa, khiến hệ thống truy vấn cơ sở dữ liệu thêm một lần.
 - Không xảy ra **âm tính giả (false negative)**: không bao giờ bỏ sót người dùng thực sự đã mua.
 
-![Bloom filter](/discrete-mathematics-for-computer-science-iuh/img/course/Bloom_filter.svg)
+![Bloom filter](/discrete-mathematics-self-learning/img/course/Bloom_filter.svg)
 
 <p class="textbook-figure-caption" data-figure="4.25">Bloom filter — kiểm tra phần tử thuộc tập theo xác suất, giảm dung lượng bộ nhớ đổi lấy tỷ lệ dương tính giả có kiểm soát.</p>
 
@@ -167,7 +167,7 @@ Cấu trúc này được dùng phổ biến trong bộ nhớ đệm chống tru
 
 Bảng băm tổ chức một tập khóa bằng cách ánh xạ từng khóa vào một ngăn chứa (bucket) qua hàm băm và xử lý va chạm khi cần. Đây là nền tảng của `dict`, `set` và nhiều bộ nhớ đệm trong bộ nhớ chính.
 
-![Hash table](/discrete-mathematics-for-computer-science-iuh/img/course/Hash_table_simple_999.svg)
+![Hash table](/discrete-mathematics-self-learning/img/course/Hash_table_simple_999.svg)
 
 <p class="textbook-figure-caption" data-figure="4.26">Bảng băm — hỗ trợ kiểm tra phần tử thuộc tập với thời gian trung bình O(1).</p>
 
@@ -189,7 +189,7 @@ type ID = string | number;
 
 Kiểu `string | number` chính là **phép hợp** của hai tập giá trị hợp lệ, còn kiểu `bool` là tập $$\{\text{true}, \text{false}\}$$. Trình kiểm tra kiểu (type checker) thực hiện nhiệm vụ xác minh xem giá trị khi chạy có **thuộc** tập giá trị mà kiểu đó cho phép hay không.
 
-![Hợp hai tập](/discrete-mathematics-for-computer-science-iuh/img/course/Union_of_sets_A_and_B.svg)
+![Hợp hai tập](/discrete-mathematics-self-learning/img/course/Union_of_sets_A_and_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.27">Union type — phép hợp các tập giá trị hợp lệ trong hệ thống kiểu.</p>
 

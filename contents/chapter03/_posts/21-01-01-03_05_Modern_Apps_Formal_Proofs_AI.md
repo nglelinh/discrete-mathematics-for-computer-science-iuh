@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Kiểm chứng Chứng minh Toán học bằng Trợ lý Hình thức & AI](/discrete-mathematics-for-computer-science-iuh/img/course/formal_proofs_ai_lean.svg)
+![Kiểm chứng Chứng minh Toán học bằng Trợ lý Hình thức & AI](/discrete-mathematics-self-learning/img/course/formal_proofs_ai_lean.svg)
 
 Các bài học bắt buộc xem một chứng minh là chuỗi hữu hạn các bước suy luận hợp lệ. Hai hệ thống công bố trong giai đoạn 2024–2025 đã đưa định nghĩa đó vào vận hành ở quy mô bài toán Olympic.
 

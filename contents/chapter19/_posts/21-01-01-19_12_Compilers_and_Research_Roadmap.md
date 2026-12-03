@@ -17,7 +17,7 @@ excerpt: "Phân tách tầng từ vựng (lexer) và phân tích cú pháp (pars
 
 </div>
 
-![Phases](/discrete-mathematics-for-computer-science-iuh/img/course/compiler_phases.svg)
+![Phases](/discrete-mathematics-self-learning/img/course/compiler_phases.svg)
 
 <p class="textbook-figure-caption" data-figure="19.4">Phân tách kinh điển trong trình biên dịch: bộ phân tích từ vựng dùng ngôn ngữ chính quy, còn bộ phân tích cú pháp dùng văn phạm phi ngữ cảnh.</p>
 
@@ -38,7 +38,7 @@ Mạch nội dung của chương đi từ $$\Sigma^*$$ và phép toán ngôn ng�
 
 ## Ứng dụng trong trình biên dịch
 
-![Giai đoạn phân tích từ vựng trong trình biên dịch](/discrete-mathematics-for-computer-science-iuh/img/course/lexical_analysis.svg)
+![Giai đoạn phân tích từ vựng trong trình biên dịch](/discrete-mathematics-self-learning/img/course/lexical_analysis.svg)
 
 | Giai đoạn | Lớp ngôn ngữ | Công cụ điển hình |
 |:---|:---|:---|

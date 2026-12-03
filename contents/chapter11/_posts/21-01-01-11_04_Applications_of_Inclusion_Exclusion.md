@@ -22,19 +22,19 @@ Một công thức tưởng chỉ dùng để giải đố biểu đồ Venn l�
 
 Ở mục trước, chúng ta đã chứng minh công thức bao hàm–loại trừ tổng quát. Mục này áp dụng nguyên lý đó vào các bài toán cổ điển: **sàng Legendre**, **hàm phi Euler** $$\phi(n)$$, **số toàn ánh**, **derangement** và đếm cấu hình có ràng buộc (như tô màu đồ thị). Bước quan trọng nhất thường không nằm ở phép cộng trừ mà ở việc **mô hình hóa** chính xác các tập vi phạm $$A_i$$ và phần giao của chúng; sau khi xác định xong các tập con này, phần còn lại chỉ là thay số vào công thức đã biết.
 
-![Ứng dụng bao hàm–loại trừ](/discrete-mathematics-for-computer-science-iuh/img/course/Inclusion-exclusion-3sets.svg)
+![Ứng dụng bao hàm–loại trừ](/discrete-mathematics-self-learning/img/course/Inclusion-exclusion-3sets.svg)
 
 <p class="textbook-figure-caption" data-figure="11.16">Sàng Legendre và hàm phi Euler đều tuân theo cùng cấu trúc: cộng tập đơn, trừ giao đôi và cộng lại giao bậc cao hơn.</p>
-![Phân tích thừa số nguyên tố](/discrete-mathematics-for-computer-science-iuh/img/course/PrimeDecompositionExample.svg)
+![Phân tích thừa số nguyên tố](/discrete-mathematics-self-learning/img/course/PrimeDecompositionExample.svg)
 
 <p class="textbook-figure-caption" data-figure="11.17">Hàm $$\phi(n)$$ loại bỏ các số chia hết cho từng thừa số nguyên tố của $$n$$.</p>
-![Cấu trúc số nguyên](/discrete-mathematics-for-computer-science-iuh/img/course/Euler_diagram_of_number_sets.svg)
+![Cấu trúc số nguyên](/discrete-mathematics-self-learning/img/course/Euler_diagram_of_number_sets.svg)
 
 <p class="textbook-figure-caption" data-figure="11.18">Đếm số nguyên tố cùng nhau, số toàn ánh và derangement đều là các bài toán đếm tiêu biểu trên tập rời rạc.</p>
-![Đếm cấu hình có ràng buộc](/discrete-mathematics-for-computer-science-iuh/img/course/Decision_tree.svg)
+![Đếm cấu hình có ràng buộc](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="11.19">Trong bài toán tô màu, mỗi cạnh vi phạm tạo thành một tập con; bao hàm–loại trừ giúp đếm số cách tô hợp lệ.</p>
-![Ánh xạ và đếm](/discrete-mathematics-for-computer-science-iuh/img/course/Hash_table_simple_999.svg)
+![Ánh xạ và đếm](/discrete-mathematics-self-learning/img/course/Hash_table_simple_999.svg)
 
 <p class="textbook-figure-caption" data-figure="11.20">Số toàn ánh đếm các ánh xạ phủ kín tập đích, có ứng dụng trong phân bố dữ liệu và bảng băm (hashing).</p>
 ## Mục tiêu học tập

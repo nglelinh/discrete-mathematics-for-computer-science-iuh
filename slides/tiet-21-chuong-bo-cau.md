@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 21 (45 phút) — ch08 `08_01`, `08_02`
 
-*Bài học: [`08_01`](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter08/21/01/01/Pigeonhole_Principle_Basics.html) · [`08_02`](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter08/21/01/01/Advanced_Pigeonhole_Applications.html)*
+*Bài học: [`08_01`](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter08/21/01/01/Pigeonhole_Principle_Basics.html) · [`08_02`](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter08/21/01/01/Advanced_Pigeonhole_Applications.html)*
 
 ---
 

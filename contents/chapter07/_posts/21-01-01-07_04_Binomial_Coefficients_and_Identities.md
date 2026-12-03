@@ -58,7 +58,7 @@ $$
 </div>
 Quy ước $$\binom{n}{k}=0$$ nếu $$k<0$$ hoặc $$k>n$$.
 
-![Hệ số nhị thức — n chọn k](/discrete-mathematics-for-computer-science-iuh/img/course/Combination.svg)
+![Hệ số nhị thức — n chọn k](/discrete-mathematics-self-learning/img/course/Combination.svg)
 
 <p class="textbook-figure-caption" data-figure="7.16">Hệ số nhị thức $\binom{n}{k}$ đếm số cách chọn $k$ phần tử từ $n$ phần tử, không xét thứ tự.</p>
 
@@ -102,7 +102,7 @@ $$
 mỗi hạng tử được tạo thành bằng cách chọn $$x$$ hoặc $$y$$ từ từng ngoặc. Để thu được hạng tử $$x^{n-k}y^k$$, ta phải chọn $$y$$ từ đúng $$k$$ trong tổng số $$n$$ ngoặc (và chọn $$x$$ từ $$n-k$$ ngoặc còn lại). Vì có $$\binom{n}{k}$$ cách chọn $$k$$ ngoặc đó nên hệ số của $$x^{n-k}y^k$$ chính là $$\binom{n}{k}$$.
 </div>
 
-![Trực quan định lý nhị thức](/discrete-mathematics-for-computer-science-iuh/img/course/Binomial_theorem_visualisation.svg)
+![Trực quan định lý nhị thức](/discrete-mathematics-self-learning/img/course/Binomial_theorem_visualisation.svg)
 
 <p class="textbook-figure-caption" data-figure="7.17">Mỗi hạng tử trong khai triển $(x+y)^n$ tương ứng với một cách chọn $k$ vị trí lấy $y$ từ $n$ ngoặc.</p>
 <div class="textbook-example" markdown="1">
@@ -129,7 +129,7 @@ n=4:    1 4 6 4 1
 n=5:   1 5 10 10 5 1
 ```
 
-![Tam giác Pascal](/discrete-mathematics-for-computer-science-iuh/img/course/Pascal_triangle.svg)
+![Tam giác Pascal](/discrete-mathematics-self-learning/img/course/Pascal_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="7.18">Tam giác Pascal — mỗi hệ số bằng tổng hai hệ số ngay phía trên theo đồng nhất thức Pascal.</p>
 **Đồng nhất thức Pascal**:
@@ -142,7 +142,7 @@ $$
 </div>
 **Chứng minh tổ hợp**: Xét bài toán chọn $$k$$ người từ $$n$$ người và cố định một người tên An. Mọi nhóm được chọn chia thành hai trường hợp rời nhau: nhóm có mặt An (cần chọn thêm $$k-1$$ người từ $$n-1$$ người còn lại, có $$\binom{n-1}{k-1}$$ cách) và nhóm không có mặt An (cần chọn đủ $$k$$ người từ $$n-1$$ người còn lại, có $$\binom{n-1}{k}$$ cách). Hai trường hợp này bao phủ toàn bộ khả năng nên ta thu được đẳng thức trên.
 
-![Khai triển nhị thức và tam giác Pascal](/discrete-mathematics-for-computer-science-iuh/img/course/Binomial_expansion_with_Pascal_s_triangle.svg)
+![Khai triển nhị thức và tam giác Pascal](/discrete-mathematics-self-learning/img/course/Binomial_expansion_with_Pascal_s_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="7.19">Khai triển $(a+b)^n$ — hệ số của mỗi hạng tử chính là $\binom{n}{k}$ nằm ở hàng thứ $n$ của tam giác Pascal.</p>
 <div class="interactive-demo" markdown="1">
@@ -160,7 +160,7 @@ Quan sát tam giác Pascal được xây dựng từng hàng từ đỉnh: với
 
 ## Các đồng nhất thức quan trọng
 
-![Tam giác Pascal mở rộng](/discrete-mathematics-for-computer-science-iuh/img/course/Pascal_triangle_extended.svg)
+![Tam giác Pascal mở rộng](/discrete-mathematics-self-learning/img/course/Pascal_triangle_extended.svg)
 
 ### Tính đối xứng
 
@@ -334,7 +334,7 @@ Cả hai cách cùng đếm đúng một tập hợp nên luôn bằng nhau: $$\
 
 ## Ứng dụng trong Khoa học Máy tính
 
-![Blaise Pascal — nhà toán học Pháp](/discrete-mathematics-for-computer-science-iuh/img/course/Blaise_Pascal_Versailles.JPG)
+![Blaise Pascal — nhà toán học Pháp](/discrete-mathematics-self-learning/img/course/Blaise_Pascal_Versailles.JPG)
 
 <p class="textbook-figure-caption" data-figure="7.20">Blaise Pascal (1623–1662) — cùng Fermat đặt nền móng cho lý thuyết xác suất và tổ hợp hiện đại.</p>
 Hệ số nhị thức xuất hiện trong phân tích thuật toán chia để trị, xác suất Bernoulli, mã sửa lỗi, học máy và bài toán sinh ngẫu nhiên tập con. Trong kiểm thử phần mềm, nếu cần chọn mọi tập con gồm $$k$$ tính năng từ $$n$$ tính năng để kiểm tra tương tác, số nhóm cần xét là $$\binom{n}{k}$$.

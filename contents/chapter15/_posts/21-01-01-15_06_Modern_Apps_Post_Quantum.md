@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Mật mã Hậu Lượng tử dựa trên Lưới (Learning With Errors)](/discrete-mathematics-for-computer-science-iuh/img/course/post_quantum_lwe.svg)
+![Mật mã Hậu Lượng tử dựa trên Lưới (Learning With Errors)](/discrete-mathematics-self-learning/img/course/post_quantum_lwe.svg)
 
 RSA và Diffie–Hellman trong chương này dựa trên bài toán phân tích thừa số nguyên tố và logarit rời rạc. Ngày **13/08/2024**, NIST đã ban hành ba chuẩn FIPS cho các thuật toán khóa công khai hướng tới khả năng chống chịu trước máy tính lượng tử quy mô lớn:
 

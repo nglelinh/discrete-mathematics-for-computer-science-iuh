@@ -21,7 +21,7 @@ excerpt: "Tô màu đỉnh, sắc số χ(G) và tô màu tham lam; ghép cặp 
 
 Khi xếp lịch thi, hai môn học có chung sinh viên không thể thi cùng một ca; khi biên dịch chương trình, hai biến có khoảng sống chồng lấp không thể dùng chung một thanh ghi. Cả hai bài toán đều được mô hình hóa bằng **tô màu đỉnh**. Trong khi đó, bài toán ghép công việc với máy móc hoặc ghép sinh viên với đề tài lại thuộc lớp **ghép cặp (*matching*)** trên đồ thị hai phía. Bài học tùy chọn này giới thiệu hai họ bài toán đó và đặt chúng vào phổ độ khó giữa các thuật toán đa thức (Dijkstra, sắp xếp topo) với các bài toán NP-hard (TSP, tô màu tối ưu ở Chương 20).
 
-![Tô màu](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_coloring_example.svg)
+![Tô màu](/discrete-mathematics-self-learning/img/course/Graph_coloring_example.svg)
 
 <p class="textbook-figure-caption" data-figure="17.3">Tô màu đỉnh: hai đỉnh kề nhau phải khác màu; số màu ít nhất cần dùng gọi là sắc số $$\chi(G)$$.</p>
 
@@ -137,7 +137,7 @@ Thay đổi thứ tự duyệt đỉnh để quan sát số màu mà chiến lư
 
 ## Đồ thị hai phía và ghép cặp
 
-![Matching](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_bipartite_matching.svg)
+![Matching](/discrete-mathematics-self-learning/img/course/Graph_bipartite_matching.svg)
 
 <p class="textbook-figure-caption" data-figure="17.4">Ghép cặp (matching): tập các cạnh không chung đầu mút; trên đồ thị hai phía, ghép cặp cực đại giải được trong thời gian đa thức.</p>
 

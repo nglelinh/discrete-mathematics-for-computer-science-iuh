@@ -59,7 +59,7 @@ excerpt: "Trình bày lực lượng tập hợp, tập lũy thừa, nguyên lý
 - Nếu $$B=\{x\in\mathbb{N}\mid 1\le x\le 100\}$$ thì $$\lvert B \rvert=100$$.
 - $$\lvert \emptyset \rvert=0$$.
 
-![Đếm phần tử trong tập hợp](/discrete-mathematics-for-computer-science-iuh/img/course/Pascal_triangle.svg)
+![Đếm phần tử trong tập hợp](/discrete-mathematics-self-learning/img/course/Pascal_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="4.17">Lực lượng $\lvert A \rvert$ đo số phần tử phân biệt — nền tảng cho bài toán đếm, thống kê và phân tích quy mô dữ liệu.</p>
 **Tính chất cơ bản**:
@@ -86,7 +86,7 @@ $$\mathcal{P}(A)=\{X\mid X\subseteq A\}.$$
 </div>
 
 
-![Sơ đồ tập lũy thừa P(A)](/discrete-mathematics-for-computer-science-iuh/img/course/Powerset.svg)
+![Sơ đồ tập lũy thừa P(A)](/discrete-mathematics-self-learning/img/course/Powerset.svg)
 
 <p class="textbook-figure-caption" data-figure="4.18">Tập lũy thừa $\mathcal{P}(A)$ chứa mọi tập con của $A$ — với $\lvert A \rvert = n$ thì $\lvert \mathcal{P}(A) \rvert = 2^n$.</p>
 <div class="textbook-proof" id="chứng-minh" markdown="1">
@@ -142,7 +142,7 @@ $$\lvert A\cup B \rvert=\lvert A \rvert+\lvert B \rvert-\lvert A\cap B \rvert.$$
 
 Khi cộng $$\lvert A \rvert+\lvert B \rvert$$, mỗi phần tử thuộc phần giao $$A\cap B$$ bị đếm hai lần. Do đó ta trừ đi $$\lvert A\cap B \rvert$$ một lần để mỗi phần tử trong $$A \cup B$$ chỉ được đếm đúng một lần.
 
-![Nguyên lý bao hàm–loại trừ: hai tập](/discrete-mathematics-for-computer-science-iuh/img/course/Venn_A_intersect_B.svg)
+![Nguyên lý bao hàm–loại trừ: hai tập](/discrete-mathematics-self-learning/img/course/Venn_A_intersect_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.19">Vùng giao $A \cap B$ bị đếm hai lần khi cộng $\lvert A \rvert + \lvert B \rvert$, nên cần trừ $\lvert A \cap B \rvert$ để tính đúng $\lvert A \cup B \rvert$.</p>
 <div class="textbook-example" markdown="1">
@@ -173,7 +173,7 @@ $$\lvert A\cup B\cup C \rvert=\lvert A \rvert+\lvert B \rvert+\lvert C \rvert-\l
 - Trừ đi ba vùng giao đôi giúp sửa phần giao đôi, nhưng lại trừ vùng giao ba đúng ba lần (thành 0 lần).
 - Cộng lại $$\lvert A\cap B\cap C \rvert$$ để vùng giao ba được đếm đúng một lần.
 
-![Nguyên lý bao hàm–loại trừ: ba tập](/discrete-mathematics-for-computer-science-iuh/img/course/Inclusion-exclusion-3sets.svg)
+![Nguyên lý bao hàm–loại trừ: ba tập](/discrete-mathematics-self-learning/img/course/Inclusion-exclusion-3sets.svg)
 
 <p class="textbook-figure-caption" data-figure="4.20">Công thức bao hàm–loại trừ cho 3 tập: cộng từng tập, trừ các giao đôi, rồi cộng lại phần giao ba.</p>
 <div class="textbook-example" markdown="1">
@@ -200,7 +200,7 @@ $$50+40+30-20-15-10+5=80.$$
 - $$\mathbb{Z}$$ là tập đếm được, vì có thể liệt kê theo thứ tự $$0,1,-1,2,-2,3,-3,\ldots$$
 - $$\mathbb{Q}$$ là tập đếm được, mặc dù các số hữu tỷ phân bố dày đặc trên trục số.
 
-![Tập đếm được — liệt kê theo thứ tự](/discrete-mathematics-for-computer-science-iuh/img/course/Countable.vs.Continuum.svg)
+![Tập đếm được — liệt kê theo thứ tự](/discrete-mathematics-self-learning/img/course/Countable.vs.Continuum.svg)
 
 <p class="textbook-figure-caption" data-figure="4.21">Tập đếm được có thể đánh số 1, 2, 3, … — các tập ℕ, ℤ, ℚ đều đếm được với lực lượng ℵ₀.</p>
 </div>
@@ -222,10 +222,10 @@ Video dài khoảng 2 phút 57 giây: xếp $$\mathbb{Z}$$ thành một hàng $$
 
 **Ý tưởng đường chéo Cantor**: Tập các số thực trong khoảng $$(0,1)$$ không đếm được. Nếu giả sử có thể liệt kê hết mọi số thực trong $$(0,1)$$ thành một danh sách đánh số bởi $$1, 2, 3, \ldots$$, ta xây dựng một số thực mới trong $$(0,1)$$ khác số thứ nhất ở chữ số thập phân thứ nhất, khác số thứ hai ở chữ số thập phân thứ hai, và cứ tiếp tục như vậy. Số mới này không thể trùng với bất kỳ số nào trong danh sách, dẫn đến mâu thuẫn.
 
-![Lập luận đường chéo Cantor](/discrete-mathematics-for-computer-science-iuh/img/course/Diagonal_argument.svg)
+![Lập luận đường chéo Cantor](/discrete-mathematics-self-learning/img/course/Diagonal_argument.svg)
 
 <p class="textbook-figure-caption" data-figure="4.22">Phương pháp đường chéo Cantor — xây dựng một số mới khác mọi số trong danh sách giả định để chứng minh (0,1) không đếm được.</p>
-![Đếm được vs continuum](/discrete-mathematics-for-computer-science-iuh/img/course/Countable.vs.Continuum.svg)
+![Đếm được vs continuum](/discrete-mathematics-self-learning/img/course/Countable.vs.Continuum.svg)
 
 <p class="textbook-figure-caption" data-figure="4.23">So sánh lực lượng — tập đếm được ($\aleph_0$) có lực lượng nhỏ hơn lực lượng continuum ($2^{\aleph_0} = \lvert \mathbb{R} \rvert$).</p>
 ### Thử nghiệm: Đường chéo Cantor, khách sạn Hilbert và hàm ghép cặp

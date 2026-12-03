@@ -21,7 +21,7 @@ excerpt: "Cây khung, cây khung nhỏ nhất (MST), tính chất tham lam (cut 
 
 Bài toán kết nối toàn bộ các trạm với **tổng chi phí cáp nhỏ nhất** sao cho mạng vẫn **liên thông** được mô hình hóa bằng **cây khung nhỏ nhất** (*Minimum Spanning Tree*, **MST**). Khác với bài toán đường đi ngắn nhất (tối ưu đường đi từ một đỉnh nguồn), MST tối ưu **tập cạnh** tạo thành một cây phủ toàn bộ tập đỉnh. Bài học này trình bày định nghĩa MST và hai thuật toán tham lam kinh điển: Kruskal và Prim.
 
-![MST](/discrete-mathematics-for-computer-science-iuh/img/course/Tree_mst_example.svg)
+![MST](/discrete-mathematics-self-learning/img/course/Tree_mst_example.svg)
 
 <p class="textbook-figure-caption" data-figure="16.4">MST gồm $$n-1$$ cạnh (nét đậm), không có chu trình và có tổng trọng số nhỏ nhất trong mọi cây khung.</p>
 

@@ -21,7 +21,7 @@ excerpt: "Mã Huffman không tiền tố (prefix-free) và thuật toán tham la
 
 Hai ứng dụng kinh điển của cây nhị phân trong khoa học máy tính là **mã hóa Huffman** (gán chuỗi bit ngắn cho các ký tự xuất hiện thường xuyên để nén dữ liệu) và **cây tìm kiếm nhị phân (BST)** (duy trì thứ tự khóa để tìm kiếm và chèn theo chiều cao cây). Bài học tùy chọn này kết nối trực tiếp cả hai cấu trúc với nội dung duyệt cây ở Mục 16.2.
 
-![Cây Huffman](/discrete-mathematics-for-computer-science-iuh/img/course/Tree_huffman_example.svg)
+![Cây Huffman](/discrete-mathematics-self-learning/img/course/Tree_huffman_example.svg)
 
 <p class="textbook-figure-caption" data-figure="16.5">Cây Huffman: mỗi nút lá ứng với một ký tự, đường từ gốc đến lá tạo thành mã bit, được xây dựng bằng cách gộp dần hai nút nhẹ nhất.</p>
 
@@ -129,7 +129,7 @@ $$
 
 ## Cây tìm kiếm nhị phân (BST)
 
-![BST](/discrete-mathematics-for-computer-science-iuh/img/course/Tree_bst_example.svg)
+![BST](/discrete-mathematics-self-learning/img/course/Tree_bst_example.svg)
 
 <p class="textbook-figure-caption" data-figure="16.6">BST: mọi khóa bên trái đều nhỏ hơn gốc, mọi khóa bên phải đều lớn hơn gốc; duyệt inorder cho dãy tăng dần.</p>
 

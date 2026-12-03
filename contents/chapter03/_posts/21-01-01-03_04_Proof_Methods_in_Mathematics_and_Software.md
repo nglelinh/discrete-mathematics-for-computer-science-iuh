@@ -32,7 +32,7 @@ Từ bộ *Cơ sở (Elements)* của Euclid hơn 2.300 năm trước đến b�
 
 Khoảng năm 300 TCN, Euclid viết *Elements* — không chỉ là một tác phẩm hình học mà còn là mô hình tổ chức tri thức suy diễn. Ông bắt đầu từ các định nghĩa, tiên đề và khái niệm cơ bản, rồi xây dựng từng định lý qua chuỗi lập luận chặt chẽ. Giá trị lâu dài của tác phẩm nằm ở phương pháp tư duy: nêu giả thiết rõ ràng, xác định điều cần chứng minh, đi từng bước hợp lệ và kết thúc bằng kết luận tất yếu. Mô hình này trở thành chuẩn mực cho lập luận toán học trong hơn hai thiên niên kỷ.
 
-![Bản in Elements của Euclid](/discrete-mathematics-for-computer-science-iuh/img/course/Euclid_s_Elements__1482.jpg)
+![Bản in Elements của Euclid](/discrete-mathematics-self-learning/img/course/Euclid_s_Elements__1482.jpg)
 
 <p class="textbook-figure-caption" data-figure="3.16">*Elements* của Euclid (1482) — một trong những mô hình tiêu biểu của tri thức suy diễn có cấu trúc.</p>
 ### Tinh thần Euclid trong khoa học máy tính
@@ -88,7 +88,7 @@ Từ nền tảng này, người ta xây dựng các quy tắc suy luận cho ph
 
 Chứng minh tính đúng đắn chương trình không chỉ mang tính lý thuyết mà đã được áp dụng trong nhiều hệ thống thực tế như kiểm chứng trình biên dịch (compiler verification), nhân hệ điều hành được kiểm chứng (verified kernels), kiểm toán hợp đồng thông minh (smart contract auditing), thư viện mật mã, phần mềm hàng không và các bộ điều khiển an toàn. Những dự án như CompCert hay seL4 cho thấy chứng minh hình thức có thể triển khai trên các thành phần phần mềm thực thụ.
 
-![Đồ thị luồng điều khiển](/discrete-mathematics-for-computer-science-iuh/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
+![Đồ thị luồng điều khiển](/discrete-mathematics-self-learning/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
 
 <p class="textbook-figure-caption" data-figure="3.17">Từ bất biến vòng lặp đến Hoare logic — đồ thị luồng điều khiển nối lập trình với suy luận toán học thông qua tiền điều kiện và hậu điều kiện.</p>
 ---
@@ -158,7 +158,7 @@ Khi chia $$N$$ cho bất kỳ $$p_i$$ nào trong danh sách, số dư đều b�
 
 Các chứng minh kinh điển rèn luyện nhiều kỹ năng quan trọng: chọn chiến lược chứng minh phù hợp, chuyển trực giác thành lập luận chặt chẽ, vận dụng phản chứng đúng chỗ, xây dựng phản ví dụ và phân biệt rõ giữa "đúng trong một số ví dụ" với "đúng trong mọi trường hợp". Những kỹ năng này đều cần thiết khi thiết kế thuật toán, đọc tài liệu khoa học hoặc phát hiện giả định sai khi gỡ lỗi phần mềm.
 
-![Số nguyên tố](/discrete-mathematics-for-computer-science-iuh/img/course/Prime_numbers.svg)
+![Số nguyên tố](/discrete-mathematics-self-learning/img/course/Prime_numbers.svg)
 
 <p class="textbook-figure-caption" data-figure="3.18">Sàng Eratosthenes — chứng minh có vô hạn số nguyên tố của Euclid là ví dụ tiêu biểu của chứng minh phản chứng.</p>
 ---
@@ -177,7 +177,7 @@ Chứng minh hình thức cung cấp bảo đảm tổng quát hơn vì không p
 
 Đặt kiểm thử và chứng minh ở thế đối lập là không hợp lý. Trong kỹ thuật phần mềm, các nhóm thường kết hợp nhiều lớp bảo vệ: chứng minh hình thức cho phần lõi quan trọng, kiểm thử cho tích hợp và hồi quy, giám sát (monitoring) trong môi trường vận hành, đánh giá mã nguồn (review) và phân tích tĩnh (static analysis).
 
-![Tam giác mâu thuẫn](/discrete-mathematics-for-computer-science-iuh/img/course/Absurd_triangle.svg)
+![Tam giác mâu thuẫn](/discrete-mathematics-self-learning/img/course/Absurd_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="3.19">Reductio ad absurdum — phản chứng là công cụ chứng minh tính bất khả thi trong cả toán học lẫn kiểm chứng phần mềm.</p>
 ### Góc nhìn thực tế cho sinh viên
@@ -190,7 +190,7 @@ Không phải dự án nào cũng cần sử dụng các công cụ như Coq hay
 
 Khi phần mềm ngày càng đóng vai trò thiết yếu trong nhiều lĩnh vực, yêu cầu về tính đúng đắn cũng tăng theo. Các xu hướng đang phát triển gồm: mở rộng ứng dụng công cụ hỗ trợ chứng minh (proof assistants) trong công nghiệp, dùng AI hỗ trợ tìm và viết chứng minh, đưa các thành phần đã kiểm chứng vào chuỗi cung ứng phần mềm, viết đặc tả hình thức song hành cùng mã nguồn và xây dựng công cụ tự động tìm bất biến hoặc phản ví dụ. Dù công cụ hỗ trợ ngày càng tiến bộ, tiêu chuẩn về một lập luận hợp lệ vẫn không thay đổi.
 
-![Trực quan hóa quy nạp](/discrete-mathematics-for-computer-science-iuh/img/course/Visualization_of_induction.svg)
+![Trực quan hóa quy nạp](/discrete-mathematics-self-learning/img/course/Visualization_of_induction.svg)
 
 <p class="textbook-figure-caption" data-figure="3.20">Quy nạp toán học — nền tảng của bất biến vòng lặp và chứng minh tính đúng đắn chương trình theo từng bước.</p>
 ---

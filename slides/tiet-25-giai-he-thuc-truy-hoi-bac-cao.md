@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 25 (45 phút) — ch10 `10_02`
 
-*Bài học: [Giải Quan hệ Truy hồi Tuyến tính](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter10/21/01/01/Solving_Linear_Recurrence_Relations.html)*
+*Bài học: [Giải Quan hệ Truy hồi Tuyến tính](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter10/21/01/01/Solving_Linear_Recurrence_Relations.html)*
 
 ---
 

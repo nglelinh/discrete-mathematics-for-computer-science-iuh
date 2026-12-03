@@ -66,7 +66,7 @@ Hiểu đúng lượng từ lồng nhau giống như đọc đúng **vòng lặp
 
 **Miền xác định** quy định tập giá trị mà biến có thể nhận, còn vị từ mô tả tính chất cần kiểm tra trên miền đó. Chẳng hạn trên miền $$\mathbb{R}$$, mệnh đề "Mọi $$x$$ đều có $$x^2 \geq 0$$" là đúng, nhưng "Mọi $$x$$ đều có nghịch đảo" lại sai vì miền chứa số 0. Tổng quát, miền càng rộng thì mệnh đề toàn thể càng khó đúng, còn miền càng hẹp thì càng dễ thỏa mãn.
 
-![Miền xác định](/discrete-mathematics-for-computer-science-iuh/img/course/Universe_of_discourse_1.png)
+![Miền xác định](/discrete-mathematics-self-learning/img/course/Universe_of_discourse_1.png)
 
 <p class="textbook-figure-caption" data-figure="2.6">Miền xác định (universe of discourse) — tập hợp tất cả giá trị mà biến trong vị từ có thể nhận; phạm vi miền ảnh hưởng trực tiếp đến chân trị của mệnh đề lượng từ.</p>
 **Ví dụ trong SQL**:
@@ -97,7 +97,7 @@ SELECT * FROM students WHERE gpa >= 3.5;      -- Có thể đúng/sai
 
 **Chứng minh một mệnh đề toàn thể** thường thực hiện bằng cách xét một phần tử tùy ý. Chẳng hạn, để chứng minh $$\forall n \in \mathbb{Z},\ n(n+1)$$ chẵn, lấy $$n \in \mathbb{Z}$$ tùy ý: trong hai số nguyên liên tiếp $$n$$ và $$n + 1$$ luôn có một số chẵn, nên tích của chúng chia hết cho 2.
 
-![Bảng đối lập với một vị từ](/discrete-mathematics-for-computer-science-iuh/img/course/Square_of_opposition__one_predicate.svg)
+![Bảng đối lập với một vị từ](/discrete-mathematics-self-learning/img/course/Square_of_opposition__one_predicate.svg)
 
 <p class="textbook-figure-caption" data-figure="2.7">Bảng đối lập (square of opposition) với một vị từ — minh họa quan hệ logic giữa các mệnh đề lượng từ toàn thể và phủ định.</p>
 </div>
@@ -120,7 +120,7 @@ SELECT * FROM students WHERE gpa >= 3.5;      -- Có thể đúng/sai
 
 **Chứng minh tồn tại** có thể thực hiện bằng cách chỉ ra một nhân chứng (witness). Ví dụ, để chứng minh $$\exists x \in \mathbb{Z},\ x^2 = 16$$, chỉ cần nêu $$x = 4$$.
 
-![Lượng từ tồn tại](/discrete-mathematics-for-computer-science-iuh/img/course/Existential_Quantification.png)
+![Lượng từ tồn tại](/discrete-mathematics-self-learning/img/course/Existential_Quantification.png)
 
 <p class="textbook-figure-caption" data-figure="2.8">Ký hiệu ∃ (existential quantification) — khẳng định tồn tại ít nhất một phần tử trong miền thỏa mãn vị từ.</p>
 </div>
@@ -192,7 +192,7 @@ Giả sử có ba sinh viên An, Bình, Chi và ba môn Toán, Lý, Tin:
 
 Khi đó $$\forall x\exists y\,T(x,y)$$ đúng vì sinh viên nào cũng có ít nhất một môn yêu thích, nhưng $$\exists y\forall x\,T(x,y)$$ sai vì không có môn nào được cả ba sinh viên cùng thích.
 
-![Lượng từ lồng nhau](/discrete-mathematics-for-computer-science-iuh/img/course/Square_of_opposition__set_diagrams.svg)
+![Lượng từ lồng nhau](/discrete-mathematics-self-learning/img/course/Square_of_opposition__set_diagrams.svg)
 
 <p class="textbook-figure-caption" data-figure="2.9">Sơ đồ tập hợp minh họa quan hệ giữa các mệnh đề lượng từ — hỗ trợ đọc đúng ý nghĩa khi nhiều lượng từ lồng nhau.</p>
 ## Phủ định lượng từ
@@ -224,7 +224,7 @@ $$\exists x\,\neg N(x)$$
 </div>
 Không được phủ định thành "mọi sinh viên đều không nộp bài".
 
-![Biểu đồ Venn AND/OR](/discrete-mathematics-for-computer-science-iuh/img/course/venn_diagram_and_or.svg)
+![Biểu đồ Venn AND/OR](/discrete-mathematics-self-learning/img/course/venn_diagram_and_or.svg)
 
 <p class="textbook-figure-caption" data-figure="2.10">Biểu đồ Venn cho phép AND và OR — trực quan hóa luật De Morgan khi phủ định lượng từ (∀ ↔ ∃).</p>
 </div>

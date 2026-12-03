@@ -116,11 +116,11 @@ $$
 
 Toàn bộ các khối cộng, nhân, MUX, decoder và so sánh xét trong bài này đều là mạch tổ hợp.
 
-![Cổng XOR](/discrete-mathematics-for-computer-science-iuh/img/course/Gate_XOR.svg)
+![Cổng XOR](/discrete-mathematics-self-learning/img/course/Gate_XOR.svg)
 
 <p class="textbook-figure-caption" data-figure="13.35a">Cổng XOR tạo bit tổng của half adder.</p>
 
-![Cổng AND](/discrete-mathematics-for-computer-science-iuh/img/course/Gate_AND.svg)
+![Cổng AND](/discrete-mathematics-self-learning/img/course/Gate_AND.svg)
 
 <p class="textbook-figure-caption" data-figure="13.35b">Cổng AND tạo bit nhớ của half adder.</p>
 
@@ -160,7 +160,7 @@ $$
 
 Tên gọi **half adder** (“nửa” bộ cộng) xuất phát từ việc mạch **không** có ngõ nhớ vào ($$C_{in}$$). Khối này đủ để cộng 2 bit độc lập hoặc cột bit thấp nhất, nhưng chưa đủ cho các cột giữa trong bộ cộng $$n$$-bit.
 
-![Half adder](/discrete-mathematics-for-computer-science-iuh/img/course/half_adder.svg)
+![Half adder](/discrete-mathematics-self-learning/img/course/half_adder.svg)
 
 <p class="textbook-figure-caption" data-figure="13.36">Half adder: cổng XOR cho bit tổng và cổng AND cho bit nhớ.</p>
 
@@ -231,7 +231,7 @@ Biểu thức này tương đương với $$C_{out} = AB + (A \oplus B)C_{in}$$,
 2. **HA2**: nhận $$S_1, C_{in}$$ → tạo $$S = S_1 \oplus C_{in}$$ và $$C_2 = S_1 \cdot C_{in}$$.
 3. Dùng một cổng OR để lấy $$C_{out} = C_1 + C_2$$.
 
-![Full adder — khối](/discrete-mathematics-for-computer-science-iuh/img/course/Full_Adder.svg)
+![Full adder — khối](/discrete-mathematics-self-learning/img/course/Full_Adder.svg)
 
 <p class="textbook-figure-caption" data-figure="13.37">Full adder gồm ba ngõ vào, một bit tổng và một bit nhớ ra — đơn vị cơ bản lặp lại trong bộ cộng $$n$$-bit.</p>
 
@@ -261,7 +261,7 @@ $$
 
 Kết quả gồm $$n$$ bit tổng $$S = (S_{n-1} \ldots S_0)_2$$ và bit nhớ ra cuối cùng $$C_n$$ (có thể coi là bit thứ $$n$$ nếu biểu diễn tổng bằng $$n+1$$ bit).
 
-![Ripple-carry 4-bit](/discrete-mathematics-for-computer-science-iuh/img/course/Ripple_Carry_Adder.svg)
+![Ripple-carry 4-bit](/discrete-mathematics-self-learning/img/course/Ripple_Carry_Adder.svg)
 
 <p class="textbook-figure-caption" data-figure="13.38">Bốn full adder mắc nối tiếp: bit nhớ lan truyền tuần tự từ bit thấp sang bit cao.</p>
 
@@ -277,7 +277,7 @@ Vì cột bit thấp nhất có $$C_0 = 0$$ cố định, ta có thể dùng **h
 
 Tổng 4 bit thu được là $$(s_3 s_2 s_1 s_0)_2$$ với $$s_3 = c_2$$.
 
-![Cộng 3-bit HA+FA+FA](/discrete-mathematics-for-computer-science-iuh/img/course/Ripple_3bit_HA_FA.svg)
+![Cộng 3-bit HA+FA+FA](/discrete-mathematics-self-learning/img/course/Ripple_3bit_HA_FA.svg)
 
 <p class="textbook-figure-caption" data-figure="13.38b">Cộng hai số 3-bit: half adder ở bit thấp nhất, theo sau là hai full adder với bit nhớ lan truyền $$c_0 \to c_1 \to c_2$$.</p>
 
@@ -373,7 +373,7 @@ p_2,\, p_3 &\text{ thu được từ phép cộng ở các cột cao hơn.}
 $$
 {% endraw %}
 
-![Nhân 2×2](/discrete-mathematics-for-computer-science-iuh/img/course/Array_Multiplier_2x2.svg)
+![Nhân 2×2](/discrete-mathematics-self-learning/img/course/Array_Multiplier_2x2.svg)
 
 <p class="textbook-figure-caption" data-figure="13.39">Mạch nhân 2×2: các cổng AND tạo tích riêng phần, các bộ cộng cộng dồn theo từng cột.</p>
 
@@ -417,7 +417,7 @@ $$
 
 Trong ALU, MUX chọn giữa kết quả của phép cộng, AND, OR… dựa theo mã lệnh — đóng vai trò tương tự cấu trúc `if–else` ở mức phần cứng.
 
-![MUX 2-to-1](/discrete-mathematics-for-computer-science-iuh/img/course/Mux_2to1.svg)
+![MUX 2-to-1](/discrete-mathematics-self-learning/img/course/Mux_2to1.svg)
 
 <p class="textbook-figure-caption" data-figure="13.40">MUX 2-to-1 thực hiện lựa chọn $$Y = S\,?\, I_1 : I_0$$.</p>
 
@@ -452,7 +452,7 @@ Y_3 &= A_1 A_0.
 $$
 {% endraw %}
 
-![Decoder 2-to-4](/discrete-mathematics-for-computer-science-iuh/img/course/Decoder_2to4.svg)
+![Decoder 2-to-4](/discrete-mathematics-self-learning/img/course/Decoder_2to4.svg)
 
 <p class="textbook-figure-caption" data-figure="13.41">Decoder 2-to-4: mỗi tổ hợp đầu vào kích hoạt đúng một đường đầu ra (mã one-hot).</p>
 
@@ -498,11 +498,11 @@ Như vậy, khối ALU là một mạng cổng tổ hợp có cấu trúc gồm 
 
 ## Liên hệ với tối thiểu hóa
 
-![Thiết kế mạch bước 2: bảng chân trị](/discrete-mathematics-for-computer-science-iuh/img/course/Design_step_2.svg)
+![Thiết kế mạch bước 2: bảng chân trị](/discrete-mathematics-self-learning/img/course/Design_step_2.svg)
 
-![Thiết kế mạch bước 3: tối thiểu hóa K-map](/discrete-mathematics-for-computer-science-iuh/img/course/Design_step_3.svg)
+![Thiết kế mạch bước 3: tối thiểu hóa K-map](/discrete-mathematics-self-learning/img/course/Design_step_3.svg)
 
-![Thiết kế mạch bước 4: sơ đồ cổng logic](/discrete-mathematics-for-computer-science-iuh/img/course/Design_step_4.svg)
+![Thiết kế mạch bước 4: sơ đồ cổng logic](/discrete-mathematics-self-learning/img/course/Design_step_4.svg)
 
 Half adder và full adder vốn đã có biểu thức gọn (XOR và hàm đa số). Các mạch MUX và decoder ở dạng SOP chuẩn ánh xạ trực tiếp sang các bảng tra cứu LUT trên FPGA (Mục 13.6). Khi cần hiện thực chỉ bằng cổng NAND, ta biến đổi biểu thức qua luật De Morgan và các kỹ thuật tối thiểu hóa ở Mục 13.3–13.5.
 

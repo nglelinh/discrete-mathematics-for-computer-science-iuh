@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 19 (45 phút) — ch07 `07_03`
 
-*Bài học: [Nguyên lý Bù trừ](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter07/21/01/01/Inclusion_Exclusion_Principle.html)*
+*Bài học: [Nguyên lý Bù trừ](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter07/21/01/01/Inclusion_Exclusion_Principle.html)*
 
 ---
 

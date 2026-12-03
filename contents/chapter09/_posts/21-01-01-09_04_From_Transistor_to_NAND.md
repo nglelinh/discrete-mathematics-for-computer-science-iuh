@@ -23,13 +23,13 @@ Mỗi khi bạn gõ `c = a + b` trong C hay Python, phép cộng trông trừu t
 
 Khi xem [video lập trình máy tính 8-bit](https://www.youtube.com/watch?v=9PPrrSyubG0) lần đầu, người học dễ nhận ra rằng phép `a + b` trong C thực chất là hàng chục cổng logic đang chuyển trạng thái cùng lúc — chỉ khác là trên máy tính cá nhân ta không nhìn thấy đèn LED. Nếu Chương 13 trình bày đại số Boole và bìa Karnaugh trên giấy, thì dự án của Ben Eater cho thấy các biểu thức Boole đó vận hành trực tiếp trên mạch vật lý như thế nào.
 
-![Ben Eater 8-bit computer](/discrete-mathematics-for-computer-science-iuh/img/course/maxresdefault.jpg)
+![Ben Eater 8-bit computer](/discrete-mathematics-self-learning/img/course/maxresdefault.jpg)
 
 <p class="textbook-figure-caption" data-figure="9.7">Máy tính 8-bit trên breadboard — mỗi đèn LED biểu thị trạng thái của một bit (YouTube / Ben Eater).</p>
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-for-computer-science-iuh/img/course/transistor.svg"
+  <img src="/discrete-mathematics-self-learning/img/course/transistor.svg"
        alt="Ký hiệu transistor BJT — công tắc điện tử của bit"
        width="45%" height="45%">
   <figcaption style="text-align: center;">Hình 9.4a: Từ transistor đến phép `a + b` trong C — hiện tượng tràn số Year 2038 diễn ra ngay bên trong mạch ALU (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Transistor.svg">sventeeuwen / Wikimedia Commons</a>, public domain).</figcaption>
@@ -42,7 +42,7 @@ Khi xem [video lập trình máy tính 8-bit](https://www.youtube.com/watch?v=9P
 
 Mọi mạch số đều khởi đầu từ một linh kiện cơ bản là **transistor**. Trong mạch kỹ thuật số, transistor đóng vai trò một **công tắc điện tử**: mức điện áp cao (HIGH, 1) cho dòng điện đi qua, còn mức điện áp thấp (LOW, 0) ngắt dòng. Logic rời rạc chỉ làm việc với hai trạng thái ổn định này chứ không xét trạng thái trung gian. Hàng tỷ transistor trên các bộ xử lý hiện đại như Apple M1, M2 hay AMD Ryzen đều dựa trên cùng nguyên lý đóng/mở này, chỉ được thu nhỏ kích thước và tăng tốc độ chuyển mạch lên rất nhiều lần.
 
-![Transistor symbol — Wikimedia](/discrete-mathematics-for-computer-science-iuh/img/course/transistor.svg)
+![Transistor symbol — Wikimedia](/discrete-mathematics-self-learning/img/course/transistor.svg)
 
 <p class="textbook-figure-caption" data-figure="9.8">Transistor đóng vai trò công tắc — nền tảng của mọi cổng logic.</p>
 
@@ -58,7 +58,7 @@ Trong toán rời rạc, mỗi bit là một biến Boole $$x \in \{0,1\}$$. Tra
 
 Ghép một vài transistor lại với nhau, ta thu được các **cổng logic** cơ bản như NOT, AND, OR — chính là các phép toán Boole đã học ở Chương 1 và Chương 13. Trên breadboard của Ben Eater, trạng thái sáng hoặc tắt của đèn LED tương ứng trực tiếp với từng dòng trong bảng chân trị, không còn khoảng cách giữa công thức trên giấy và mạch điện thật.
 
-![Logic gates — Wikimedia](/discrete-mathematics-for-computer-science-iuh/img/course/Logic_Gates.svg)
+![Logic gates — Wikimedia](/discrete-mathematics-self-learning/img/course/Logic_Gates.svg)
 
 <p class="textbook-figure-caption" data-figure="9.9">Ký hiệu cổng logic chuẩn — đồng nhất với sơ đồ mạch của Ben Eater.</p>
 
@@ -82,7 +82,7 @@ Khi gỡ lỗi tràn số kiểu `int` trong C, ta đang dựa vào hoạt độ
 
 Phép cộng hai bit đơn $$a$$ và $$b$$ hoàn toàn là một bài toán logic Boole: nếu cả hai bằng 0 thì tổng bằng 0 và nhớ 0; nếu đúng một bit bằng 1 thì tổng bằng 1 và nhớ 0; nếu cả hai cùng bằng 1 thì tổng bằng 0 và bit **nhớ** (carry) bằng 1. Do đó, tổng chính là phép XOR: $$\text{Sum} = a \oplus b$$, còn bit nhớ là phép AND: $$\text{Carry} = a \cdot b$$. Ở tầng transistor không tồn tại “phép cộng số học” tách biệt — chỉ có các cổng AND, OR, NOT (hoặc NAND) nối theo đúng cấu trúc.
 
-![Half adder — Wikimedia](/discrete-mathematics-for-computer-science-iuh/img/course/Half-adder.svg)
+![Half adder — Wikimedia](/discrete-mathematics-self-learning/img/course/Half-adder.svg)
 
 <p class="textbook-figure-caption" data-figure="9.10">Cổng XOR kết hợp cổng AND tạo nên mạch bán cộng (half-adder) — nền tảng của ALU 8-bit.</p>
 

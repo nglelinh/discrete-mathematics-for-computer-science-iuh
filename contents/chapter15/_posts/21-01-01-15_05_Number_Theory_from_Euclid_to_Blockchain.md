@@ -21,7 +21,7 @@ excerpt: "Bài khảo sát tổng hợp Chương 15: từ Euclid và Gauss đế
 
 Các bài trước trong Chương 15 đã lần lượt trình bày tính chia hết, đồng dư, RSA/Diffie–Hellman và các ứng dụng hệ thống. Bài bổ sung này **tổng hợp tiến trình phát triển** từ Euclid và Gauss đến hạ tầng HTTPS, hàm băm, mã sửa lỗi, chứng minh không tiết lộ thông tin (*zero-knowledge*) và blockchain, nhằm làm rõ mối liên hệ giữa các khái niệm thay vì lặp lại chi tiết kỹ thuật của các mục 15.1–15.4.
 
-![Blockchain](/discrete-mathematics-for-computer-science-iuh/img/course/Blockchain.svg)
+![Blockchain](/discrete-mathematics-self-learning/img/course/Blockchain.svg)
 
 <p class="textbook-figure-caption" data-figure="15.8">Blockchain kết hợp hàm băm, chữ ký số và cơ chế đồng thuận — điểm giao nhau giữa lý thuyết số và hệ phân tán.</p>
 

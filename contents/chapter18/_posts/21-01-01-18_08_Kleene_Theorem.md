@@ -19,7 +19,7 @@ excerpt: "Sự tương đương giữa biểu thức chính quy, ε-NFA, NFA và
 
 </div>
 
-![Kleene](/discrete-mathematics-for-computer-science-iuh/img/course/Automata_kleene_triangle.svg)
+![Kleene](/discrete-mathematics-self-learning/img/course/Automata_kleene_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="18.5">Ba biểu diễn tương đương nhau của lớp ngôn ngữ chính quy.</p>
 

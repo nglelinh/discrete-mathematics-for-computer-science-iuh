@@ -43,7 +43,7 @@ Khi biết bài toán của công ty là NP-hard, kỹ sư không thể quay l�
 
 ## Định nghĩa
 
-![Bức tranh toàn cảnh các lớp độ phức tạp](/discrete-mathematics-for-computer-science-iuh/img/course/Complexity_landscape.svg)
+![Bức tranh toàn cảnh các lớp độ phức tạp](/discrete-mathematics-self-learning/img/course/Complexity_landscape.svg)
 
 <div class="textbook-definition" markdown="1">
 

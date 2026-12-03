@@ -21,7 +21,7 @@ excerpt: "Phân tích độ phức tạp thời gian T(n) và không gian S(n): 
 
 Sau khi có ngôn ngữ tiệm cận Big-O ở bài trước, mục này trình bày cách **tính độ phức tạp thời gian** $$T(n)$$ và **độ phức tạp không gian** $$S(n)$$ của thuật toán thông qua phân tích trường hợp xấu nhất (*worst-case*), đếm số phép toán trội trong vòng lặp và một số khuôn mẫu phổ biến như vòng lặp lồng nhau hay chia để trị.
 
-![Thời gian và không gian](/discrete-mathematics-for-computer-science-iuh/img/course/Algo_time_space.svg)
+![Thời gian và không gian](/discrete-mathematics-self-learning/img/course/Algo_time_space.svg)
 
 <p class="textbook-figure-caption" data-figure="14.4">Hai đại lượng cơ bản khi đánh giá thuật toán: thời gian thực thi $$T(n)$$ (thường xét trường hợp xấu nhất) và bộ nhớ phụ $$S(n)$$.</p>
 
@@ -109,7 +109,7 @@ $$
 
 ## Phân tích vòng lặp
 
-![Minh họa sắp xếp nổi bọt O(n²)](/discrete-mathematics-for-computer-science-iuh/img/course/Bubble_sort_animation.gif)
+![Minh họa sắp xếp nổi bọt O(n²)](/discrete-mathematics-self-learning/img/course/Bubble_sort_animation.gif)
 
 - Một vòng lặp chạy từ $$1$$ đến $$n$$ với thân mất $$O(1)$$ cho $$T(n) = \Theta(n)$$.
 - Hai vòng lặp lồng nhau độc lập $$i, j = 1 \ldots n$$ cho $$T(n) = \Theta(n^2)$$.
@@ -125,7 +125,7 @@ $$
 
 Với sắp xếp trộn (*merge sort*), mảng được chia đôi rồi trộn lại trong thời gian tuyến tính, dẫn đến hệ thức truy hồi $$T(n) = 2T(n/2) + \Theta(n)$$. Áp dụng định lý thợ (*Master Theorem*) hoặc phân tích cây đệ quy cho kết quả $$T(n) = \Theta(n\log n)$$.
 
-![Merge sort](/discrete-mathematics-for-computer-science-iuh/img/course/Merge_sort_algorithm_diagram.svg)
+![Merge sort](/discrete-mathematics-self-learning/img/course/Merge_sort_algorithm_diagram.svg)
 
 <p class="textbook-figure-caption" data-figure="14.5">Sắp xếp trộn (merge sort): chia đôi mảng và trộn tuyến tính, đạt thời gian $$\Theta(n\log n)$$ và dùng bộ nhớ phụ $$\Theta(n)$$.</p>
 

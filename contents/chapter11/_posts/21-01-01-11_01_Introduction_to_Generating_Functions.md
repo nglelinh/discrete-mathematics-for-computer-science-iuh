@@ -33,19 +33,19 @@ Trong chương này, chúng ta tìm hiểu về **hàm sinh** (generating functi
 
 Bài học này trình bày định nghĩa hàm sinh, ký hiệu trích xuất hệ số $$[x^n]G(x)$$ và các phép toán cơ bản trên hàm sinh.
 
-![Chuỗi lũy thừa hình thức](/discrete-mathematics-for-computer-science-iuh/img/course/Laurent_series.svg)
+![Chuỗi lũy thừa hình thức](/discrete-mathematics-self-learning/img/course/Laurent_series.svg)
 
 <p class="textbook-figure-caption" data-figure="11.1">Chuỗi lũy thừa $$G(x)=\sum a_n x^n$$, trong đó mỗi hệ số $$a_n$$ mã hóa một số hạng của dãy.</p>
-![Hàm sinh (generating function)](/discrete-mathematics-for-computer-science-iuh/img/course/R._V._Lapshin__Generating_functions_and_squares.png)
+![Hàm sinh (generating function)](/discrete-mathematics-self-learning/img/course/R._V._Lapshin__Generating_functions_and_squares.png)
 
 <p class="textbook-figure-caption" data-figure="11.2">Hàm sinh đóng gói toàn bộ dãy số vào một biểu thức duy nhất để thao tác bằng đại số.</p>
-![Leonhard Euler](/discrete-mathematics-for-computer-science-iuh/img/course/Leonhard_Euler.jpg)
+![Leonhard Euler](/discrete-mathematics-self-learning/img/course/Leonhard_Euler.jpg)
 
 <p class="textbook-figure-caption" data-figure="11.3">Leonhard Euler (1707–1783), nhà toán học đặt nền móng cho lý thuyết hàm sinh và chuỗi lũy thừa.</p>
-![Dãy số học](/discrete-mathematics-for-computer-science-iuh/img/course/Arithmetic_progression.svg)
+![Dãy số học](/discrete-mathematics-self-learning/img/course/Arithmetic_progression.svg)
 
 <p class="textbook-figure-caption" data-figure="11.4">Cấp số cộng là một ví dụ cơ bản với các hệ số tăng tuyến tính, tương ứng với cấu trúc đếm đơn giản.</p>
-![Ký hiệu tổng Σ](/discrete-mathematics-for-computer-science-iuh/img/course/Sigma_summation_notation.svg)
+![Ký hiệu tổng Σ](/discrete-mathematics-self-learning/img/course/Sigma_summation_notation.svg)
 
 <p class="textbook-figure-caption" data-figure="11.5">Ký hiệu tổng Σ liên kết hàm sinh với các tổng hữu hạn và vô hạn trong toán tổ hợp.</p>
 ## Mục tiêu học tập

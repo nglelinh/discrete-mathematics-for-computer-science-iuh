@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Nguyên lý Chuồng bồ câu trong Count-Min Sketch](/discrete-mathematics-for-computer-science-iuh/img/course/sketch_filters_pigeonhole.svg)
+![Nguyên lý Chuồng bồ câu trong Count-Min Sketch](/discrete-mathematics-self-learning/img/course/sketch_filters_pigeonhole.svg)
 
 Nguyên lý Dirichlet giải thích vì sao không thể xây dựng một cấu trúc kiểm tra phần tử thuộc tập (membership) vừa **chính xác tuyệt đối** vừa siêu gọn: khi số khóa (bồ câu) lớn hơn số mẫu bit khả dĩ (chuồng), va chạm chắc chắn xảy ra. Các cấu trúc kiểm tra xấp xỉ chấp nhận một tỷ lệ dương tính giả $$\varepsilon$$, rồi đặt câu hỏi bộ nhớ cần dùng tiến gần đến cận dưới lý thuyết thông tin $$\approx n \log_2(1/\varepsilon)$$ bit (cho $$n$$ khóa) đến mức nào.
 

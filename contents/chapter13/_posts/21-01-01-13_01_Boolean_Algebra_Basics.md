@@ -30,7 +30,7 @@ Năm 1854, George Boole xuất bản cuốn *The Laws of Thought* với tham v�
 
 Đại số Boole là nền tảng toán học của logic số, thiết kế mạch và tối ưu hóa biểu thức điều kiện. Mọi phép đánh giá điều kiện trong chương trình máy tính cũng như mọi mạch công tắc hay cổng logic đều vận hành trên cùng một cấu trúc đại số với hai giá trị $$0$$ và $$1$$. Bài học này trình bày đại số logic $$B=\{0,1\}$$, định nghĩa hình thức của đại số Boole, hệ tiên đề Huntington và các hằng đẳng thức cơ bản.
 
-![George Boole](/discrete-mathematics-for-computer-science-iuh/img/course/George_Boole.jpg)
+![George Boole](/discrete-mathematics-self-learning/img/course/George_Boole.jpg)
 
 <p class="textbook-figure-caption" data-figure="13.1">George Boole (1815–1864), người đặt nền móng đại số cho logic.</p>
 

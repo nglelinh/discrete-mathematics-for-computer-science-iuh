@@ -59,7 +59,7 @@ Quy tắc cộng được áp dụng khi các lựa chọn loại trừ lẫn nh
 **Định nghĩa chính thức**: Nếu $$A$$ và $$B$$ là hai tập hợp rời nhau ($$A \cap B = \emptyset$$), thì $$\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert$$.
 </div>
 
-![Phép hợp hai tập rời nhau](/discrete-mathematics-for-computer-science-iuh/img/course/Union_of_sets_A_and_B.svg)
+![Phép hợp hai tập rời nhau](/discrete-mathematics-self-learning/img/course/Union_of_sets_A_and_B.svg)
 
 <p class="textbook-figure-caption" data-figure="7.2">Quy tắc cộng áp dụng khi các lựa chọn loại trừ nhau — tương ứng với phép hợp của hai tập hợp rời nhau.</p>
 <div class="textbook-example" markdown="1">
@@ -86,7 +86,7 @@ Từ thành phố A đến thành phố C có thể di chuyển bằng:
 
 **Nguyên lý**: Nếu một tác vụ gồm $$k$$ bước liên tiếp, trong đó bước thứ $$i$$ có $$n_i$$ cách thực hiện, thì tổng số cách thực hiện toàn bộ tác vụ là $$n_1 \times n_2 \times \cdots \times n_k$$.
 
-![Tính số hoán vị — quy tắc nhân](/discrete-mathematics-for-computer-science-iuh/img/course/Permutation_count_calculation.svg)
+![Tính số hoán vị — quy tắc nhân](/discrete-mathematics-self-learning/img/course/Permutation_count_calculation.svg)
 
 <p class="textbook-figure-caption" data-figure="7.3">Quy tắc nhân đếm số cách chọn và sắp xếp tuần tự — nền tảng của chỉnh hợp và hoán vị.</p>
 <div class="textbook-example" markdown="1">
@@ -124,7 +124,7 @@ Tích Descartes kết nối trực tiếp lý thuyết tập hợp với quy t�
 
 Nếu $$\lvert A \rvert = m$$ và $$\lvert B \rvert = n$$, thì $$\lvert A \times B \rvert = m \times n$$.
 
-![Tổ hợp — chọn không xét thứ tự](/discrete-mathematics-for-computer-science-iuh/img/course/Combination.svg)
+![Tổ hợp — chọn không xét thứ tự](/discrete-mathematics-self-learning/img/course/Combination.svg)
 
 <p class="textbook-figure-caption" data-figure="7.4">Tích Descartes mở rộng quy tắc nhân cho nhiều tập hợp — mỗi cặp có thứ tự là một phần tử của tích.</p>
 Tổng quát hơn, tích Descartes của $$k$$ tập hợp $$A_1 \times A_2 \times \cdots \times A_k$$ có lực lượng:

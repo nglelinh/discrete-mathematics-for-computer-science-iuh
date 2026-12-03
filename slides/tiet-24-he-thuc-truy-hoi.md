@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 24 (45 phút) — ch10 `10_01`
 
-*Bài học: [Giới thiệu Quan hệ Truy hồi](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/contents/chapter10/21/01/01/Introduction_to_Recurrence_Relations.html)*
+*Bài học: [Giới thiệu Quan hệ Truy hồi](https://nglelinh.github.io/discrete-mathematics-self-learning/contents/chapter10/21/01/01/Introduction_to_Recurrence_Relations.html)*
 
 ---
 

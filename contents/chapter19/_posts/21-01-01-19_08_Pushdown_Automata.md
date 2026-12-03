@@ -21,7 +21,7 @@ Nếu bạn trao cho một máy trạng thái hữu hạn (NFA) đúng một cô
 
 ## Kiến thức cần nhớ: Ba trụ cột của Automat Đẩy xuống (PDA)
 
-![Mô hình Ôtômat Đẩy xuống (PDA) với Ngăn xếp](/discrete-mathematics-for-computer-science-iuh/img/course/pda_stack_model.svg)
+![Mô hình Ôtômat Đẩy xuống (PDA) với Ngăn xếp](/discrete-mathematics-self-learning/img/course/pda_stack_model.svg)
 
 1. **Hàm chuyển bộ ba $$\delta(q, a, X) \ni (p, \gamma)$$**:
    Tại trạng thái $$q$$, đọc ký hiệu vào $$a$$ (hoặc $$\varepsilon$$) và lấy ký hiệu $$X$$ trên đỉnh ngăn xếp, PDA chuyển sang trạng thái $$p$$ rồi đẩy chuỗi $$\gamma$$ thay vào đỉnh ngăn xếp ($$\gamma = \varepsilon$$ nghĩa là *pop* thuần túy).

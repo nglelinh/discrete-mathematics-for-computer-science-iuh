@@ -57,7 +57,7 @@ Việc luyện tập trên nhiều dạng bài khác nhau giúp hệ thống hó
 <div class="textbook-example" markdown="1">
 **Ví dụ**: Trên $$A=\{1,2,3\}$$, quan hệ $$R=\{(1,1),(2,2),(3,3),(1,2)\}$$ có tính phản xạ nhưng không đối xứng vì có $$(1,2)$$ nhưng thiếu $$(2,1)$$.
 
-![Tích Cartesian — nền tảng quan hệ](/discrete-mathematics-for-computer-science-iuh/img/course/Cartesian_Product_qtl1.svg)
+![Tích Cartesian — nền tảng quan hệ](/discrete-mathematics-self-learning/img/course/Cartesian_Product_qtl1.svg)
 
 <p class="textbook-figure-caption" data-figure="5.25">Mọi quan hệ hai ngôi đều là một tập con của tích Descartes A × B.</p>
 </div>
@@ -79,7 +79,7 @@ Việc luyện tập trên nhiều dạng bài khác nhau giúp hệ thống hó
 
 <script src="{{ '/public/js/relation-property-checker.js' | relative_url }}"></script>
 
-![Đồ thị có hướng — kiểm tra tính chất](/discrete-mathematics-for-computer-science-iuh/img/course/Example_of_simple_directed_graph.svg)
+![Đồ thị có hướng — kiểm tra tính chất](/discrete-mathematics-self-learning/img/course/Example_of_simple_directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.26">Chuyển quan hệ sang ma trận 0-1 hoặc đồ thị có hướng giúp kiểm tra từng tính chất một cách có hệ thống.</p>
 
@@ -154,7 +154,7 @@ $$
 Mỗi hàng ứng với phần tử nguồn và mỗi cột ứng với phần tử đích: ô $(i,j)=1$ khi $(i,j)\in R$.
 </details>
 
-![Ma trận quan hệ](/discrete-mathematics-for-computer-science-iuh/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Ma trận quan hệ](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.27">Ma trận quan hệ — phần tử tại hàng i, cột j bằng 1 khi và chỉ khi (aᵢ, aⱼ) ∈ R.</p>
 ## Bài tập về tính chất
@@ -172,7 +172,7 @@ Xét $$R=\{(1,1),(2,2),(3,3),(1,2),(2,1)\}$$ trên $$A=\{1,2,3\}$$. Quan hệ n�
 - Bắc cầu: có, vì mọi chuỗi hợp lệ trên $\{1,2\}$ đều đóng (chẳng hạn $(1,2)$ và $(2,1)$ kéo theo $(1,1) \in R$, $(2,1)$ và $(1,2)$ kéo theo $(2,2) \in R$), còn $3$ chỉ liên hệ với chính nó.
 </details>
 
-![So sánh tính phản xạ, đối xứng, bắc cầu](/discrete-mathematics-for-computer-science-iuh/img/course/Undirected_graph.svg)
+![So sánh tính phản xạ, đối xứng, bắc cầu](/discrete-mathematics-self-learning/img/course/Undirected_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.28">Quan hệ đối xứng tương ứng với đồ thị vô hướng; tính bắc cầu đòi hỏi mọi đường đi độ dài 2 đều có cung trực tiếp.</p>
 ### Bài 4
@@ -212,7 +212,7 @@ Quan hệ "có cùng độ dài" trên tập các xâu nhị phân có phải l�
 Có. Mỗi xâu có cùng độ dài với chính nó (phản xạ); nếu xâu $u$ cùng độ dài với $v$ thì $v$ cùng độ dài với $u$ (đối xứng); và nếu $u$ cùng độ dài với $v$, $v$ cùng độ dài với $w$ thì $u$ cùng độ dài với $w$ (bắc cầu).
 </details>
 
-![Quan hệ tương đương — lớp và phân hoạch](/discrete-mathematics-for-computer-science-iuh/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Quan hệ tương đương — lớp và phân hoạch](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.29">Quan hệ tương đương thỏa mãn đồng thời phản xạ, đối xứng và bắc cầu, phân hoạch tập nền thành các lớp rời nhau.</p>
 ## Bài tập về thứ tự bộ phận
@@ -272,7 +272,7 @@ Cho $$R=\{(a,b),(b,c),(c,a)\}$$. Bao đóng bắc cầu của $$R$$ có chứa c
 Có. Vì tồn tại đường đi độ dài 3 là $a\to b\to c\to a$, cặp $(a,a)$ thuộc bao đóng bắc cầu $R^+$. Tương tự, $(b,b)$ và $(c,c)$ cũng thuộc $R^+$.
 </details>
 
-![Biểu đồ Hasse — thứ tự bộ phận](/discrete-mathematics-for-computer-science-iuh/img/course/Simple_hasse_diagram.svg)
+![Biểu đồ Hasse — thứ tự bộ phận](/discrete-mathematics-self-learning/img/course/Simple_hasse_diagram.svg)
 
 <p class="textbook-figure-caption" data-figure="5.30">Biểu đồ Hasse giúp nhận diện các cặp phủ và các cặp phần tử không so sánh được trong poset.</p>
 ## Ứng dụng trong Khoa học Máy tính

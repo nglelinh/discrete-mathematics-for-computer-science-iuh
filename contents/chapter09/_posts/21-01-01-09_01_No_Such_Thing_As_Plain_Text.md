@@ -38,7 +38,7 @@ Toàn bộ đường đi từ văn bản con người đọc được xuống d�
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-for-computer-science-iuh/img/course/UTF-8_Encoding_Scheme.png"
+  <img src="/discrete-mathematics-self-learning/img/course/UTF-8_Encoding_Scheme.png"
        alt="Sơ đồ UTF-8 — code point được mã hóa thành 1–4 byte theo quy tắc prefix bit"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.1a: Unicode xác định “ký tự ứng với mã số nào”, còn UTF-8 xác định “ghi mã số đó thành những byte nào”; giải mã cùng một dãy byte bằng sai bảng mã sẽ tạo ra mojibake (nguồn: <a href="https://commons.wikimedia.org/wiki/File:UTF-8_Encoding_Scheme.png">Callidus / Wikimedia Commons</a>, CC BY-SA 3.0).</figcaption>
@@ -89,13 +89,13 @@ Nếu Unicode là một cuốn danh bạ gán số cho từng ký tự, thì **e
 
 Vào thập niên 1970, **ASCII** chuẩn hóa 128 ký tự đầu tiên (giá trị 0–127), gồm chữ Latin không dấu, chữ số và các dấu câu cơ bản (ví dụ `A` = 65, khoảng trắng = 32).
 
-![Bảng ASCII — Joel on Software](/discrete-mathematics-for-computer-science-iuh/img/course/joel_ascii.png)
+![Bảng ASCII — Joel on Software](/discrete-mathematics-self-learning/img/course/joel_ascii.png)
 
 <p class="textbook-figure-caption" data-figure="9.1">ASCII — bảng mã cho ký tự tiếng Anh không dấu trong phạm vi 0–127 (Joel on Software).</p>
 
 Các ký tự tiếng Việt như `ă`, `ê`, `ố` **không tồn tại** trong ASCII. Một byte 8 bit có 256 giá trị, nhưng ASCII chỉ dùng nửa đầu (0–127). Với nửa sau (128–255), **mỗi khu vực lại tự định nghĩa một bảng mã riêng** (code page, OEM, Windows-1252, ISO-8859-1…). Joel kể về từ **résumé** trong email: byte `0xE9` hiển thị là `é` trên máy tại Mỹ, nhưng trên máy tại Israel lại có thể hiển thị thành chữ cái Hebrew — **cùng một byte, khác ký tự** vì thiếu siêu dữ liệu chỉ rõ bảng mã.
 
-![OEM character set — Joel on Software](/discrete-mathematics-for-computer-science-iuh/img/course/joel_oem.png)
+![OEM character set — Joel on Software](/discrete-mathematics-self-learning/img/course/joel_oem.png)
 
 <p class="textbook-figure-caption" data-figure="9.2">Vùng byte 128–255 — mỗi khu vực dùng một bảng mã khác nhau (Joel on Software).</p>
 
@@ -122,7 +122,7 @@ Với tên `Nguyễn`, code point `U+1EC5` (ễ) được UTF-8 mã hóa thành 
 
 Phần lớn nền tảng web, API, JSON, Git, Linux và PostgreSQL hiện đại mặc định dùng UTF-8 vì ba lý do: văn bản tiếng Anh vẫn giữ nguyên độ gọn 1 byte như ASCII; tiếng Việt, tiếng Nhật và emoji đều biểu diễn được mà không cần chọn code page theo quốc gia; và UTF-8 không phụ thuộc vào thứ tự byte (endianness) như UTF-16.
 
-![Cách UTF-8 hoạt động — Joel on Software](/discrete-mathematics-for-computer-science-iuh/img/course/joel_utf8.png)
+![Cách UTF-8 hoạt động — Joel on Software](/discrete-mathematics-self-learning/img/course/joel_utf8.png)
 
 <p class="textbook-figure-caption" data-figure="9.4">UTF-8 — ký tự ASCII chiếm 1 byte, các ký tự quốc tế chiếm nhiều byte hơn (Joel on Software).</p>
 

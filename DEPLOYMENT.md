@@ -9,7 +9,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-The site will be available at `http://127.0.0.1:4000/discrete-mathematics-for-computer-science-iuh/`
+The site will be available at `http://127.0.0.1:4000/discrete-mathematics-self-learning/`
 
 ## GitHub Pages Deployment
 

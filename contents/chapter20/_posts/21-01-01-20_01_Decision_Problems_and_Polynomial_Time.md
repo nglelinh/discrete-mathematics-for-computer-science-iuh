@@ -19,7 +19,7 @@ excerpt: "Mô hình hóa bài toán quyết định dưới dạng ngôn ngữ h
 
 Để nghiên cứu một cách chặt chẽ “bài toán nào khó”, ta cần một **khung chuẩn hóa**: mọi thể hiện đầu vào được biểu diễn thành chuỗi bit, mọi câu hỏi quy về dạng **Có/Không (Yes/No)** và chi phí được đo bằng **số bước tính toán theo độ dài đầu vào**. Bài học này thiết lập khung đó làm nền tảng cho toàn bộ Chương 20.
 
-![Đa thức vs mũ](/discrete-mathematics-for-computer-science-iuh/img/course/Algo_big_o_ladder.svg)
+![Đa thức vs mũ](/discrete-mathematics-self-learning/img/course/Algo_big_o_ladder.svg)
 
 <p class="textbook-figure-caption" data-figure="20.1">Thời gian đa thức còn khả thi khi $$n$$ lớn, còn thời gian mũ hay giai thừa thì không — ranh giới kinh điển của lớp $$P$$.</p>
 

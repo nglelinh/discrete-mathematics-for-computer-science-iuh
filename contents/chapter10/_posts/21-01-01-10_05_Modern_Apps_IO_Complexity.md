@@ -16,7 +16,7 @@ excerpt: "Bài đọc mở rộng song ngữ về FlashAttention (NeurIPS 2022) 
 
 </div>
 
-![Phân cấp Bộ nhớ và Độ phức tạp I/O (Cache-Oblivious)](/discrete-mathematics-for-computer-science-iuh/img/course/io_complexity_hierarchy.svg)
+![Phân cấp Bộ nhớ và Độ phức tạp I/O (Cache-Oblivious)](/discrete-mathematics-self-learning/img/course/io_complexity_hierarchy.svg)
 
 Xuyên suốt Chương 10, quan hệ truy hồi chia để trị dạng $$T(n) = a\,T(n/b) + f(n)$$ là công cụ chủ đạo để phân tích chi phí thuật toán. **FlashAttention** (Dao et al., NeurIPS 2022, [arXiv:2205.14135](https://arxiv.org/abs/2205.14135)) cho thấy một góc nhìn hiện đại của tư duy này: trên phần cứng GPU, điểm nghẽn quyết định thường không nằm ở số phép tính số học (FLOPs) mà ở chi phí **truy xuất bộ nhớ (IO)** — tức lượng dữ liệu phải đọc và ghi qua lại giữa bộ nhớ HBM của GPU và bộ nhớ đệm SRAM trên chip.
 

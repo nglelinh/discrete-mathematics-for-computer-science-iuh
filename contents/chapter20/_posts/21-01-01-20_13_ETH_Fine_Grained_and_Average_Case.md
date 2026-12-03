@@ -23,7 +23,7 @@ Giả thuyết $$P \neq NP$$ chỉ nói rằng `3SAT` không giải được tro
 
 ## Kiến thức cần nhớ: Ba trụ cột của Độ phức tạp Hiện đại
 
-![Giả thuyết Thời gian Mũ (ETH) & Độ phức tạp Tinh chỉnh](/discrete-mathematics-for-computer-science-iuh/img/course/eth_fine_grained.svg)
+![Giả thuyết Thời gian Mũ (ETH) & Độ phức tạp Tinh chỉnh](/discrete-mathematics-self-learning/img/course/eth_fine_grained.svg)
 
 1. **Giả thuyết Thời gian Mũ (ETH & SETH)**:
    - **ETH:** `3SAT` không giải được trong thời gian dưới hàm mũ $$2^{o(n)}$$.

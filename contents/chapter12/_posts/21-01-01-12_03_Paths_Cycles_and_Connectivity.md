@@ -30,7 +30,7 @@ Một hệ thống build phần mềm (như `make`, `webpack` hay trình quản 
 
 Các cách biểu diễn đồ thị ở mục trước cho biết trực tiếp đỉnh nào kề với đỉnh nào. Tuy nhiên, nhiều câu hỏi thực tế lại xoay quanh cấu trúc toàn cục của đồ thị: hai máy tính có liên lạc được với nhau không, các mô-đun có phụ thuộc vòng hay không, hay một tập trang web có tách thành các cụm rời rạc hay không. Các khái niệm **đường đi**, **chu trình** và **liên thông** mô tả chính xác các câu hỏi đó và là cơ sở cho BFS, DFS, Union–Find cũng như phát hiện phụ thuộc vòng (circular dependency) trong hệ thống build.
 
-![Walk, path và cycle](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_path_cycle_walk.svg)
+![Walk, path và cycle](/discrete-mathematics-self-learning/img/course/Graph_path_cycle_walk.svg)
 
 <p class="textbook-figure-caption" data-figure="12.6">Trên cùng một đồ thị: path không lặp đỉnh, cycle là path khép kín, còn walk cho phép lặp đỉnh và cạnh.</p>
 
@@ -94,7 +94,7 @@ Trên **đồ thị có hướng**, các định nghĩa được phát biểu t�
 
 </div>
 
-![Thành phần liên thông](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_connected_components.svg)
+![Thành phần liên thông](/discrete-mathematics-self-learning/img/course/Graph_connected_components.svg)
 
 <p class="textbook-figure-caption" data-figure="12.7">Đồ thị gồm ba thành phần liên thông: không tồn tại đường đi nối giữa các thành phần khác nhau.</p>
 

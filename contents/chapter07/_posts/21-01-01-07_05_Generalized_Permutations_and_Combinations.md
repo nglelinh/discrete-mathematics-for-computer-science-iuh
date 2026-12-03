@@ -43,7 +43,7 @@ $$
 $$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-![Tổ hợp có lặp — chọn r đồ vật từ n loại](/discrete-mathematics-for-computer-science-iuh/img/course/combination_with_repetition.svg)
+![Tổ hợp có lặp — chọn r đồ vật từ n loại](/discrete-mathematics-self-learning/img/course/combination_with_repetition.svg)
 
 <p class="textbook-figure-caption" data-figure="7.21">Tổ hợp có lặp — mỗi cách chọn được xác định bởi bộ số lượng từng loại $(x_1,\ldots,x_n)$, không xét thứ tự và cho phép lặp.</p>
 
@@ -103,7 +103,7 @@ $$
 **Nhận xét**: Công thức $$\binom{n+r-1}{r}$$ **khác** với $$\binom{n}{r}$$. Khi $$r>n$$, tổ hợp không lặp bằng $$0$$, nhưng tổ hợp có lặp vẫn dương vì ta được phép chọn nhiều đồ vật thuộc cùng một loại.
 </div>
 
-![Phương pháp stars and bars](/discrete-mathematics-for-computer-science-iuh/img/course/stars_and_bars.svg)
+![Phương pháp stars and bars](/discrete-mathematics-self-learning/img/course/stars_and_bars.svg)
 
 <p class="textbook-figure-caption" data-figure="7.22">Mỗi chuỗi sao–vạch tương ứng với một phân phối $(x_1,x_2,x_3)$; tổng số cách bằng $\binom{r+n-1}{n-1}$.</p>
 <div class="interactive-tool" data-demo="stars-bars-visualizer" markdown="1">
@@ -191,7 +191,7 @@ $$
 </div>
 ∎
 
-![Hoán vị của đa tập — MISSISSIPPI](/discrete-mathematics-for-computer-science-iuh/img/course/multiset_permutation.svg)
+![Hoán vị của đa tập — MISSISSIPPI](/discrete-mathematics-self-learning/img/course/multiset_permutation.svg)
 
 <p class="textbook-figure-caption" data-figure="7.23">Hoán vị đa tập — việc đổi chỗ các chữ cùng loại (I, S, …) không tạo từ mới, nên ta chia $n!$ cho $n_1!\cdots n_k!$.</p>
 <div class="textbook-example" markdown="1">
@@ -248,7 +248,7 @@ $$
 
 **Ý nghĩa đếm khác**: $$\binom{n}{k_1,\ldots,k_m}$$ cũng là số cách chia $$n$$ đối tượng **phân biệt** vào $$m$$ nhóm có nhãn, sao cho nhóm thứ $$i$$ nhận đúng $$k_i$$ phần tử.
 
-![Hệ số đa thức — chia nhóm có nhãn](/discrete-mathematics-for-computer-science-iuh/img/course/multinomial_partition.svg)
+![Hệ số đa thức — chia nhóm có nhãn](/discrete-mathematics-self-learning/img/course/multinomial_partition.svg)
 
 <p class="textbook-figure-caption" data-figure="7.24">Hệ số đa thức $\binom{n}{k_1,\ldots,k_m}$ đếm số cách chia $n$ đối tượng phân biệt vào $m$ nhóm có kích thước cho trước.</p>
 ## Ràng buộc trên và nguyên lý bù trừ
@@ -267,7 +267,7 @@ $$
 Với mỗi tập $$A_i$$, đổi biến $$x_i'=x_i-(b_i+1)\ge 0$$ đưa bài toán về đếm nghiệm không âm với tổng giảm đi $$b_i+1$$ (lại giải bằng sao và vạch). Các phần giao $$A_i\cap A_j$$ được xử lý tương tự bằng cách trừ đồng thời ở nhiều biến, sau đó áp dụng công thức bù trừ cho $$\vert A_1\cup\cdots\cup A_n\vert $$ (xem bài `07_03`).
 </div>
 
-![Bù trừ khi có ràng buộc trên](/discrete-mathematics-for-computer-science-iuh/img/course/Inclusion-exclusion-3sets.svg)
+![Bù trừ khi có ràng buộc trên](/discrete-mathematics-self-learning/img/course/Inclusion-exclusion-3sets.svg)
 
 <p class="textbook-figure-caption" data-figure="7.25">Loại bỏ các nghiệm vi phạm $x_i\ge b_i+1$ bằng nguyên lý bù trừ (bài `07_03`).</p>
 <div class="textbook-example" markdown="1">

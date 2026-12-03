@@ -71,7 +71,7 @@ $$(f\circ g)(x)=2x^2+1.$$
 </div>
 Hai biểu thức này khác nhau, cho thấy phép hợp hàm không có tính giao hoán.
 
-![Hàm hợp g∘f — ghép hai ánh xạ](/discrete-mathematics-for-computer-science-iuh/img/course/Example_for_a_composition_of_two_functions.svg)
+![Hàm hợp g∘f — ghép hai ánh xạ](/discrete-mathematics-self-learning/img/course/Example_for_a_composition_of_two_functions.svg)
 
 <p class="textbook-figure-caption" data-figure="6.13">Hàm hợp $(g \circ f)(x) = g(f(x))$ — thực hiện f trước rồi đến g, cho ra ánh xạ từ A sang C.</p>
 </div>
@@ -87,7 +87,7 @@ $$f(A)\subseteq \operatorname{dom}(g).$$
 <div class="textbook-example" markdown="1">
 **Ví dụ**: Nếu $$f:\mathbb{R}\to\mathbb{R}$$, $$f(x)=x^2$$ và $$g:[0,\infty)\to\mathbb{R}$$, $$g(x)=\sqrt{x}$$, thì $$g\circ f$$ xác định vì $$f(\mathbb{R})=[0,\infty) = \operatorname{dom}(g)$$.
 
-![Điều kiện hợp — ảnh của f nằm trong domain của g](/discrete-mathematics-for-computer-science-iuh/img/course/Function_machine2.svg)
+![Điều kiện hợp — ảnh của f nằm trong domain của g](/discrete-mathematics-self-learning/img/course/Function_machine2.svg)
 
 <p class="textbook-figure-caption" data-figure="6.14">Để $g \circ f$ xác định, mọi giá trị $f(x)$ phải thuộc domain của g — đầu ra của bước 1 là đầu vào của bước 2.</p>
 </div>
@@ -119,7 +119,7 @@ $$[(h\circ g)\circ f](x)=(h\circ g)(f(x))=h(g(f(x))).$$
 Vì hai vế cho cùng một giá trị với mọi $$x$$, hai hàm hợp bằng nhau.
 </div>
 
-![Tính kết hợp — (h∘g)∘f = h∘(g∘f)](/discrete-mathematics-for-computer-science-iuh/img/course/Example_for_a_composition_of_two_functions.svg)
+![Tính kết hợp — (h∘g)∘f = h∘(g∘f)](/discrete-mathematics-self-learning/img/course/Example_for_a_composition_of_two_functions.svg)
 
 <p class="textbook-figure-caption" data-figure="6.15">Phép hợp có tính kết hợp nhưng không giao hoán — thứ tự ghép hàm ảnh hưởng trực tiếp đến kết quả.</p>
 ## Hàm đồng nhất
@@ -141,7 +141,7 @@ $$id_B\circ f=f.$$
 
 Như vậy, hàm đồng nhất đóng vai trò phần tử trung hòa đối với phép hợp hàm.
 
-![Hàm đồng nhất id(x) = x](/discrete-mathematics-for-computer-science-iuh/img/course/Bijection.svg)
+![Hàm đồng nhất id(x) = x](/discrete-mathematics-self-learning/img/course/Bijection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.16">Hàm đồng nhất $id_A$ là phần tử trung hòa — $f \circ id = id \circ f = f$.</p>
 ## Hàm nghịch đảo
@@ -173,7 +173,7 @@ Khi hàm nghịch đảo tồn tại, ta ký hiệu $$g=f^{-1}$$.
 Ngược lại, nếu $$f$$ song ánh, mỗi $$y\in B$$ có đúng một tiền ảnh $$x\in A$$. Định nghĩa $$f^{-1}(y)=x$$; hàm này thỏa mãn cả hai điều kiện của hàm nghịch đảo.
 </div>
 
-![Hàm nghịch đảo — chỉ tồn tại khi song ánh](/discrete-mathematics-for-computer-science-iuh/img/course/Bijection.svg)
+![Hàm nghịch đảo — chỉ tồn tại khi song ánh](/discrete-mathematics-self-learning/img/course/Bijection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.17">Hàm nghịch đảo $f^{-1}$ tồn tại khi và chỉ khi f song ánh — cho phép đảo chiều mũi tên mà không làm mất thông tin.</p>
 ## Tìm hàm nghịch đảo
@@ -240,7 +240,7 @@ def tokenize(s):
 result = tokenize(clean("  Discrete Math  "))
 ```
 
-![Pipeline dữ liệu — chuỗi hàm hợp](/discrete-mathematics-for-computer-science-iuh/img/course/Function_machine2.svg)
+![Pipeline dữ liệu — chuỗi hàm hợp](/discrete-mathematics-self-learning/img/course/Function_machine2.svg)
 
 <p class="textbook-figure-caption" data-figure="6.18">Pipeline xử lý dữ liệu là hàm hợp — tokenize ∘ clean ánh xạ chuỗi thô sang danh sách token (thực hiện clean trước rồi mới tokenize).</p>
 - **Pipeline dữ liệu**: mỗi bước xử lý là một hàm, và toàn bộ pipeline là hàm hợp của các bước đó.

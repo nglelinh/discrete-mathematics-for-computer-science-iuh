@@ -22,19 +22,19 @@ Giả sử lớp có 30 sinh viên học Python và 25 sinh viên học SQL — 
 
 Ở Chương 4, chúng ta đã làm việc với tập hợp cùng các phép toán hợp, giao và hiệu. Mục này xây dựng **nguyên lý bao hàm–loại trừ** (inclusion–exclusion) — công thức đếm chính xác $$\vert A_1 \cup \cdots \cup A_n\vert $$ khi các tập hợp có phần giao nhau. Nếu chỉ cộng trực tiếp $$\vert A_i\vert $$, các phần tử nằm trong phần giao sẽ bị đếm trùng; nguyên lý bù trừ xen kẽ dấu theo kích thước phần giao để khử sai số đó. Công cụ này được dùng rộng rãi trong lý thuyết xác suất, truy vấn cơ sở dữ liệu (`UNION`/`INTERSECT` trong SQL) và nhiều bài toán tổ hợp có ràng buộc chồng lấn.
 
-![Bao hàm–loại trừ ba tập](/discrete-mathematics-for-computer-science-iuh/img/course/Inclusion-exclusion-3sets.svg)
+![Bao hàm–loại trừ ba tập](/discrete-mathematics-self-learning/img/course/Inclusion-exclusion-3sets.svg)
 
 <p class="textbook-figure-caption" data-figure="11.11">Công thức bao hàm–loại trừ cho ba tập: cộng từng tập, trừ các giao đôi, rồi cộng lại giao ba.</p>
-![Giao hai tập A ∩ B](/discrete-mathematics-for-computer-science-iuh/img/course/Venn_A_intersect_B.svg)
+![Giao hai tập A ∩ B](/discrete-mathematics-self-learning/img/course/Venn_A_intersect_B.svg)
 
 <p class="textbook-figure-caption" data-figure="11.12">Phần giao bị đếm hai lần khi cộng $\vert A\vert +\vert B\vert $, do đó cần trừ đi $\vert A\cap B\vert $.</p>
-![Hợp hai tập A ∪ B](/discrete-mathematics-for-computer-science-iuh/img/course/Union_of_sets_A_and_B.svg)
+![Hợp hai tập A ∪ B](/discrete-mathematics-self-learning/img/course/Union_of_sets_A_and_B.svg)
 
 <p class="textbook-figure-caption" data-figure="11.13">Nguyên lý bao hàm–loại trừ cho $\vert A\cup B\vert $ — nền tảng của phép đếm có điều kiện chồng lấn.</p>
-![De Morgan và bao hàm](/discrete-mathematics-for-computer-science-iuh/img/course/Intersections_of_two_sets_and_their_complements.svg)
+![De Morgan và bao hàm](/discrete-mathematics-self-learning/img/course/Intersections_of_two_sets_and_their_complements.svg)
 
 <p class="textbook-figure-caption" data-figure="11.14">Dạng bù: đếm các phần tử không vi phạm điều kiện bằng cách lấy kích thước không gian mẫu trừ đi hợp các tập vi phạm.</p>
-![Biểu đồ Venn ba tập](/discrete-mathematics-for-computer-science-iuh/img/course/Venn3.svg)
+![Biểu đồ Venn ba tập](/discrete-mathematics-self-learning/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="11.15">Mô hình hóa trực quan các tập $A_i$ và phần giao giữa chúng trước khi áp dụng công thức.</p>
 ## Mục tiêu học tập

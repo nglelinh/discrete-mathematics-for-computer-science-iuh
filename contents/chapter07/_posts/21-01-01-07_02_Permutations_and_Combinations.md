@@ -54,7 +54,7 @@ Trước khi đi vào hoán vị và tổ hợp, ta ôn lại khái niệm giai 
 
 **Quy ước**: $$0! = 1$$.
 
-![Giá trị giai thừa n! — tăng rất nhanh](/discrete-mathematics-for-computer-science-iuh/img/course/Factorial_growth.svg)
+![Giá trị giai thừa n! — tăng rất nhanh](/discrete-mathematics-self-learning/img/course/Factorial_growth.svg)
 
 <p class="textbook-figure-caption" data-figure="7.6">Giá trị n! tăng rất nhanh (thang log₁₀) — từ 0! = 1 đến 10! = 3.628.800; đây là nền tảng để tính hoán vị và tổ hợp.</p>
 <div class="textbook-example" markdown="1">
@@ -78,15 +78,15 @@ Video dài khoảng 3 phút 16 giây, minh họa cây lựa chọn cho $$3! = 6$
 
 ## Hoán vị (Permutations)
 
-![Giai thừa 0! đến 4!](/discrete-mathematics-for-computer-science-iuh/img/course/Factorial_from_0__to_4_.svg)
+![Giai thừa 0! đến 4!](/discrete-mathematics-self-learning/img/course/Factorial_from_0__to_4_.svg)
 
-![Giai thừa 1! đến 5!](/discrete-mathematics-for-computer-science-iuh/img/course/Factorial_1-5.svg)
+![Giai thừa 1! đến 5!](/discrete-mathematics-self-learning/img/course/Factorial_1-5.svg)
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa**: Hoán vị là một cách sắp xếp toàn bộ $$n$$ đối tượng phân biệt theo một thứ tự xác định.
 </div>
 
-![Hoán vị — sắp xếp có thứ tự](/discrete-mathematics-for-computer-science-iuh/img/course/Permutation.svg)
+![Hoán vị — sắp xếp có thứ tự](/discrete-mathematics-self-learning/img/course/Permutation.svg)
 
 <p class="textbook-figure-caption" data-figure="7.7">Hoán vị đếm số cách sắp xếp n đối tượng phân biệt — trong đó thứ tự là yếu tố quyết định.</p>
 ### Hoán vị không lặp
@@ -123,7 +123,7 @@ $$P_{\text{vòng}}(n) = (n-1)! = \frac{n!}{n}$$
 1. **Cố định một phần tử** làm mốc (ví dụ cố định vị trí của một người), rồi sắp xếp $$n-1$$ phần tử còn lại theo thứ tự: có $$(n-1)!$$ cách.
 2. Tương đương: có $$n!$$ cách xếp thành hàng thẳng; mỗi cấu hình vòng tròn tương ứng đúng $$n$$ cách xoay trên hàng thẳng, nên ta chia cho $$n$$.
 
-![Hoán vị vòng tròn — cố định một người](/discrete-mathematics-for-computer-science-iuh/img/course/circular_permutation.svg)
+![Hoán vị vòng tròn — cố định một người](/discrete-mathematics-self-learning/img/course/circular_permutation.svg)
 
 <p class="textbook-figure-caption" data-figure="7.7b">Cố định một người quanh bàn tròn để loại bỏ các phép xoay tương đương — số cách còn lại là $(n-1)!$.</p>
 
@@ -195,7 +195,7 @@ $$C(n,k) = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$
 </div>
 **Ký hiệu khác**: $$C_n^k$$ cũng thường được dùng trong nhiều tài liệu tiếng Việt.
 
-![Tổ hợp — chọn không xét thứ tự](/discrete-mathematics-for-computer-science-iuh/img/course/Combination.svg)
+![Tổ hợp — chọn không xét thứ tự](/discrete-mathematics-self-learning/img/course/Combination.svg)
 
 <p class="textbook-figure-caption" data-figure="7.8">Tổ hợp chập k đếm số cách chọn k phần tử từ n phần tử mà không quan tâm đến thứ tự.</p>
 **Ví dụ 1**: Từ 10 học sinh, chọn 3 em vào đội tuyển. Có bao nhiêu cách?

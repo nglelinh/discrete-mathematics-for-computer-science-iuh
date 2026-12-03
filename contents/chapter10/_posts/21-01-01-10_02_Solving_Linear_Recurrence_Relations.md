@@ -62,7 +62,7 @@ Các đặc điểm nhận diện của lớp truy hồi này gồm:
 <div class="textbook-example" markdown="1">
 **Ví dụ**: Dãy Fibonacci thỏa mãn $$F_n = F_{n-1} + F_{n-2}$$ với điều kiện đầu $$F_0 = 0, F_1 = 1$$. Đây là truy hồi tuyến tính thuần nhất hệ số hằng bậc 2.
 
-![Dãy truy hồi tuyến tính hệ số hằng](/discrete-mathematics-for-computer-science-iuh/img/course/Constant-recursive-sequences.svg)
+![Dãy truy hồi tuyến tính hệ số hằng](/discrete-mathematics-self-learning/img/course/Constant-recursive-sequences.svg)
 
 <p class="textbook-figure-caption" data-figure="10.6">Nghiệm tổng quát của quan hệ truy hồi tuyến tính thuần nhất bậc $$k$$ được xây dựng từ tổ hợp tuyến tính các hạng tử dạng $$r_i^n$$.</p>
 </div>
@@ -100,7 +100,7 @@ Phương trình đại số này được gọi là **phương trình đặc tr�
 
 Vì quan hệ truy hồi có tính tuyến tính và thuần nhất, mọi tổ hợp tuyến tính của các nghiệm riêng biệt cũng đều là nghiệm. Cụ thể, ở bậc hai: nếu phương trình đặc trưng có hai nghiệm phân biệt $$r_1, r_2$$ thì nghiệm tổng quát có dạng $$a_n = \alpha r_1^n + \beta r_2^n$$; nếu có nghiệm kép $$r$$ thì nghiệm tổng quát có dạng $$a_n = (\alpha + \beta n)r^n$$.
 
-![Giải bài toán đệ quy — phương trình đặc trưng](/discrete-mathematics-for-computer-science-iuh/img/course/Recursive_problem_solving.svg)
+![Giải bài toán đệ quy — phương trình đặc trưng](/discrete-mathematics-self-learning/img/course/Recursive_problem_solving.svg)
 
 <p class="textbook-figure-caption" data-figure="10.7">Phương trình đặc trưng $$r^k - c_1 r^{k-1} - \cdots - c_k = 0$$ quyết định hoàn toàn cấu trúc nghiệm của truy hồi tuyến tính thuần nhất.</p>
 
@@ -363,7 +363,7 @@ Mỗi số phức $$z = a + bi$$ tương ứng duy nhất với điểm $$(a, b)
 - Gốc tọa độ $$O$$ tương ứng với số $$0$$.
 - Vector $$\overrightarrow{Oz}$$ biểu diễn vị trí của số phức $$z$$.
 
-![Mặt phẳng phức — dạng đại số](/discrete-mathematics-for-computer-science-iuh/img/course/Complex_plane_algebraic.svg)
+![Mặt phẳng phức — dạng đại số](/discrete-mathematics-self-learning/img/course/Complex_plane_algebraic.svg)
 
 <p class="textbook-figure-caption" data-figure="10.8a">Số phức $$z = a + bi$$ tương ứng với điểm $$(a,b)$$ trên mặt phẳng Argand (minh họa với $$z = 3 + 2i$$).</p>
 
@@ -423,7 +423,7 @@ Bảng chuyển đổi giữa dạng đại số và dạng cực:
 
 Ở dạng cực và dạng mũ, số phức liên hợp giữ nguyên mô-đun và chỉ đổi dấu góc: $$\overline{z} = \rho(\cos\theta - i\sin\theta) = \rho e^{-i\theta}$$.
 
-![Dạng cực của số phức](/discrete-mathematics-for-computer-science-iuh/img/course/Complex_plane_polar.svg)
+![Dạng cực của số phức](/discrete-mathematics-self-learning/img/course/Complex_plane_polar.svg)
 
 <p class="textbook-figure-caption" data-figure="10.8b">Biểu diễn cực gồm bán kính $$\rho = \lvert z \rvert$$ và góc $$\theta = \operatorname{arg}(z)$$, liên hệ với tọa độ đại số qua $$(a,b) = (\rho\cos\theta,\ \rho\sin\theta)$$.</p>
 
@@ -468,7 +468,7 @@ Viết theo dạng mũ, đẳng thức này trở nên rất gọn: $$(\rho e^{i
 
 **Ý nghĩa hình học**: Khi nâng số phức $$z$$ lên lũy thừa bậc $$n$$, ta chỉ cần **nâng mô-đun lên lũy thừa $$n$$** và **nhân góc cực lên $$n$$ lần**.
 
-![De Moivre — lũy thừa trên mặt phẳng phức](/discrete-mathematics-for-computer-science-iuh/img/course/Complex_de_moivre.svg)
+![De Moivre — lũy thừa trên mặt phẳng phức](/discrete-mathematics-self-learning/img/course/Complex_de_moivre.svg)
 
 <p class="textbook-figure-caption" data-figure="10.8c">Theo định lý De Moivre, phép tính $$z^n$$ xoay vector tới góc tổng $$n\theta$$ và thay đổi độ dài thành $$\rho^n$$.</p>
 
@@ -858,7 +858,7 @@ $$
 | $$\rho = 1$$ | Biên độ ổn định (thường tuần hoàn theo chu kỳ) |
 | $$\rho > 1$$ | Dao động với biên độ tăng trưởng bùng nổ |
 
-![Tỷ lệ vàng — nghiệm của Fibonacci](/discrete-mathematics-for-computer-science-iuh/img/course/Golden_ratio_line.svg)
+![Tỷ lệ vàng — nghiệm của Fibonacci](/discrete-mathematics-self-learning/img/course/Golden_ratio_line.svg)
 
 <p class="textbook-figure-caption" data-figure="10.8">Dãy Fibonacci thuộc trường hợp nghiệm thực phân biệt với tỷ lệ vàng $$\varphi = (1+\sqrt{5})/2$$, nằm trong cùng khung phương pháp phương trình đặc trưng với các ví dụ nghiệm phức ở trên.</p>
 
@@ -884,11 +884,11 @@ $$
 
 Mỗi nghiệm đơn $$r_i$$ đóng góp một hạng tử $$\alpha_i r_i^n$$; mỗi nghiệm bội $$m$$ đóng góp các hạng tử nhân thêm đa thức bậc $$m-1$$ theo $$n$$; và mỗi cặp nghiệm phức liên hợp đóng góp một thành phần $$\rho^n(A\cos n\theta + B\sin n\theta)$$.
 
-![Merge Sort — truy hồi chia để trị](/discrete-mathematics-for-computer-science-iuh/img/course/Merge_sort_algorithm_diagram.svg)
+![Merge Sort — truy hồi chia để trị](/discrete-mathematics-self-learning/img/course/Merge_sort_algorithm_diagram.svg)
 
 <p class="textbook-figure-caption" data-figure="10.9">Việc phân tích các thuật toán đệ quy thường dẫn về quan hệ truy hồi — tiêu biểu như $$T(n) = 2T(n/2) + n$$ của Merge Sort.</p>
 
-![Master Theorem — giải truy hồi chia để trị](/discrete-mathematics-for-computer-science-iuh/img/course/Master_theorem.png)
+![Master Theorem — giải truy hồi chia để trị](/discrete-mathematics-self-learning/img/course/Master_theorem.png)
 
 <p class="textbook-figure-caption" data-figure="10.10">Định lý Thợ (Master Theorem) giúp giải nhanh dạng $$T(n) = aT(n/b) + f(n)$$ trong phân tích thuật toán thực tế.</p>
 

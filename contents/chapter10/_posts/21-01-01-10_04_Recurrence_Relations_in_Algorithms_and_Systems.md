@@ -42,7 +42,7 @@ Giá trị sâu xa của bài toán không chỉ nằm ở bản thân dãy số
 
 Rất nhiều hiện tượng trong tự nhiên, kinh tế và khoa học máy tính rất khó diễn tả nếu xét từng thời điểm tách rời nhau. Ngược lại, chúng trở nên rõ ràng và gọn gàng hơn nhiều khi được mô tả bằng một quy luật chuyển tiếp: *"Giá trị tiếp theo phụ thuộc vào một vài giá trị trước đó."* Chính vì vậy, hệ thức truy hồi trở thành cầu nối giữa việc nhận diện quy luật (pattern) và dự đoán hành vi hệ thống (prediction).
 
-![Xoắn ốc Fibonacci](/discrete-mathematics-for-computer-science-iuh/img/course/Fibonacci_spiral.svg)
+![Xoắn ốc Fibonacci](/discrete-mathematics-self-learning/img/course/Fibonacci_spiral.svg)
 
 <p class="textbook-figure-caption" data-figure="10.15">Bài toán đôi thỏ của Fibonacci mở ra một cách mô tả tăng trưởng và cấu trúc lặp đầy sức mạnh trong toán học và khoa học máy tính.</p>
 
@@ -92,11 +92,11 @@ Nhờ công cụ này, kỹ sư phần mềm có thể nhanh chóng xác định
 
 Tinh thần chia để trị hiện diện rộng rãi trong các hệ thống tìm kiếm, sắp xếp song song (parallel sort), xử lý cấu trúc cây, phân hoạch không gian hình học và các thuật toán biến đổi Fourier nhanh (FFT). Vì thế, kỹ năng phân tích hệ thức truy hồi không chỉ phục vụ việc học lý thuyết mà còn giúp đánh giá chi phí kiến trúc của các hệ thống thực tế.
 
-![Master Theorem — phân tích chia để trị](/discrete-mathematics-for-computer-science-iuh/img/course/Master_theorem.png)
+![Master Theorem — phân tích chia để trị](/discrete-mathematics-self-learning/img/course/Master_theorem.png)
 
 <p class="textbook-figure-caption" data-figure="10.16">Định lý Thợ (Master Theorem) giúp giải nhanh dạng $$T(n)=aT(n/b)+f(n)$$ — công cụ nền tảng khi phân tích Merge Sort, FFT và nhiều thuật toán chia để trị.</p>
 
-![Merge Sort — sơ đồ thuật toán](/discrete-mathematics-for-computer-science-iuh/img/course/Merge_sort_algorithm_diagram.svg)
+![Merge Sort — sơ đồ thuật toán](/discrete-mathematics-self-learning/img/course/Merge_sort_algorithm_diagram.svg)
 
 <p class="textbook-figure-caption" data-figure="10.17">Mô hình chia để trị dẫn tới quan hệ truy hồi một cách tự nhiên qua ba pha: chia bài toán, giải đệ quy bài toán con và hợp nhất kết quả.</p>
 
@@ -147,11 +147,11 @@ Kỹ thuật quy hoạch động xuất hiện ở rất nhiều bài toán ứn
 
 Nhìn bề ngoài, các bài toán này thuộc nhiều lĩnh vực khác nhau, nhưng khi đi vào bản chất, tất cả đều xoay quanh hai câu hỏi: *"Bài toán lớn được xây dựng từ những bài toán con nào?"* và *"Các bài toán con đó có bị tính lặp lại hay không?"*
 
-![Dynamic programming — memoization](/discrete-mathematics-for-computer-science-iuh/img/course/Dsa_dynamic_programming_salmon_fish_memoized_step_n.png)
+![Dynamic programming — memoization](/discrete-mathematics-self-learning/img/course/Dsa_dynamic_programming_salmon_fish_memoized_step_n.png)
 
 <p class="textbook-figure-caption" data-figure="10.18">Quy hoạch động khai thác công thức truy hồi kết hợp với cơ chế lưu trữ trạng thái, biến mô hình toán học thành thuật toán hiệu quả.</p>
 
-![Cây gọi đệ quy Fibonacci — trước memoization](/discrete-mathematics-for-computer-science-iuh/img/course/Algorithms-F6CallTreeMemoized.png)
+![Cây gọi đệ quy Fibonacci — trước memoization](/discrete-mathematics-self-learning/img/course/Algorithms-F6CallTreeMemoized.png)
 
 <p class="textbook-figure-caption" data-figure="10.19">Kỹ thuật memoization loại bỏ các lời gọi trùng lặp, đưa thời gian chạy từ bậc hàm mũ xuống bậc tuyến tính.</p>
 
@@ -189,7 +189,7 @@ Trong lĩnh vực sản phẩm số (digital products), cách tư duy tương t�
 
 Nhờ vậy, bài toán tăng trưởng dân số không chỉ có ý nghĩa trong sinh thái học mà còn mang lại trực giác hữu ích khi phân tích động học tăng trưởng của sản phẩm công nghệ.
 
-![Tháp Hà Nội — truy hồi exponential](/discrete-mathematics-for-computer-science-iuh/img/course/Tower_of_Hanoi.gif)
+![Tháp Hà Nội — truy hồi exponential](/discrete-mathematics-self-learning/img/course/Tower_of_Hanoi.gif)
 
 <p class="textbook-figure-caption" data-figure="10.20">Tháp Hà Nội với hệ thức $$H_n = 2H_{n-1}+1$$ minh họa rõ tốc độ tăng trưởng hàm mũ xuất phát từ một quy luật truy hồi rất đơn giản.</p>
 

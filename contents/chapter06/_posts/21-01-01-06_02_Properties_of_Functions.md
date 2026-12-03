@@ -84,7 +84,7 @@ Vậy $$f$$ là hàm đơn ánh.
 
 **Phản ví dụ**: Hàm $$g:\mathbb{R}\to\mathbb{R}$$, $$g(x)=x^2$$ không đơn ánh vì $$g(2)=g(-2)=4$$ nhưng $$2\ne-2$$.
 
-![Hàm đơn ánh (injective)](/discrete-mathematics-for-computer-science-iuh/img/course/Injection.svg)
+![Hàm đơn ánh (injective)](/discrete-mathematics-self-learning/img/course/Injection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.7">Hàm đơn ánh — hai đầu vào khác nhau luôn cho hai đầu ra khác nhau; không có hai mũi tên nào cùng trỏ về một đích.</p>
 </div>
@@ -107,7 +107,7 @@ $$\forall y\in B,\exists x\in A\text{ sao cho }f(x)=y.$$
 
 **Phản ví dụ**: Hàm $$g:\mathbb{R}\to\mathbb{R}$$, $$g(x)=x^2$$ không toàn ánh vì không tồn tại $$x\in\mathbb{R}$$ sao cho $$x^2=-1$$.
 
-![Hàm toàn ánh (surjective)](/discrete-mathematics-for-computer-science-iuh/img/course/Surjection.svg)
+![Hàm toàn ánh (surjective)](/discrete-mathematics-self-learning/img/course/Surjection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.8">Hàm toàn ánh — mọi phần tử trong codomain đều được chạm tới; không có phần tử đích nào bị bỏ trống.</p>
 </div>
@@ -130,7 +130,7 @@ Song ánh thiết lập phép ghép cặp một–một giữa $$A$$ và $$B$$, 
 
 Vậy $$f$$ là hàm song ánh.
 
-![Hàm song ánh (bijective)](/discrete-mathematics-for-computer-science-iuh/img/course/Bijection.svg)
+![Hàm song ánh (bijective)](/discrete-mathematics-self-learning/img/course/Bijection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.9">Hàm song ánh vừa đơn ánh vừa toàn ánh — thiết lập ghép cặp một-một giữa hai tập và có thể đảo ngược.</p>
 </div>
@@ -146,7 +146,7 @@ Cùng một công thức đại số có thể mang những tính chất khác n
 - $$f:\mathbb{R}\to[0,\infty)$$: không đơn ánh, nhưng toàn ánh.
 - $$f:[0,\infty)\to[0,\infty)$$: song ánh.
 
-![Cùng công thức, khác tính chất theo domain/codomain](/discrete-mathematics-for-computer-science-iuh/img/course/Function_machine2.svg)
+![Cùng công thức, khác tính chất theo domain/codomain](/discrete-mathematics-self-learning/img/course/Function_machine2.svg)
 
 <p class="textbook-figure-caption" data-figure="6.10">Domain và codomain quyết định tính chất của hàm — cùng công thức $f(x)=x^2$ nhưng thay đổi domain/codomain sẽ cho kết quả đơn ánh, toàn ánh hay song ánh khác nhau.</p>
 </div>
@@ -174,10 +174,10 @@ Cùng công thức $$f(x) = x^2$$, tính chất của hàm đổi khi đổi mi�
 - **Khóa chính cơ sở dữ liệu (Database primary key)**: tạo ánh xạ đơn ánh từ bản ghi sang khóa định danh.
 - **Cân bằng tải (Load balancing)**: ánh xạ tác vụ sang máy chủ là toàn ánh khi mọi máy chủ đều nhận được ít nhất một tác vụ.
 
-![Mã hóa khả nghịch cần song ánh](/discrete-mathematics-for-computer-science-iuh/img/course/Bijection.svg)
+![Mã hóa khả nghịch cần song ánh](/discrete-mathematics-self-learning/img/course/Bijection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.11">Mã hóa/giải mã và serialization cần tính song ánh — encode rồi decode phải thu lại đúng dữ liệu ban đầu.</p>
-![Hash table — gần đơn ánh để giảm va chạm](/discrete-mathematics-for-computer-science-iuh/img/course/Injection.svg)
+![Hash table — gần đơn ánh để giảm va chạm](/discrete-mathematics-self-learning/img/course/Injection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.12">Hàm băm tốt cần hạn chế trùng lặp đầu ra — hai đầu vào khác nhau cho cùng đầu ra sẽ gây va chạm (collision) trong bảng băm.</p>
 

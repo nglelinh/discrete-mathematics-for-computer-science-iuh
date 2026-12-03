@@ -17,10 +17,10 @@ cd ..
 bundle exec jekyll serve
 ```
 
-Mở **có baseurl**: <http://127.0.0.1:4000/discrete-mathematics-for-computer-science-iuh/> (baseurl lấy từ `_config.yml`).
+Mở **có baseurl**: <http://127.0.0.1:4000/discrete-mathematics-self-learning/> (baseurl lấy từ `_config.yml`).
 Ví dụ bài có explainer:
-`http://127.0.0.1:4000/discrete-mathematics-for-computer-science-iuh/contents/chapter18/18_05_Subset_Construction_Proof/`
-và hub công cụ: `http://127.0.0.1:4000/discrete-mathematics-for-computer-science-iuh/tools/`.
+`http://127.0.0.1:4000/discrete-mathematics-self-learning/contents/chapter18/18_05_Subset_Construction_Proof/`
+và hub công cụ: `http://127.0.0.1:4000/discrete-mathematics-self-learning/tools/`.
 
 > **Không** chạy `jekyll serve` từ bên trong `explainers/` — thư mục đó bị loại khỏi site và không có `_config.yml`,
 > kết quả là trang **404**. Luôn `cd ..` về gốc repo trước khi chạy Jekyll. Cũng đừng chạy `npm` ở gốc repo; luôn `cd explainers`.
@@ -29,9 +29,9 @@ và hub công cụ: `http://127.0.0.1:4000/discrete-mathematics-for-computer-sci
 Muốn thử mà không đụng `_site` đang dùng, build ra thư mục khác:
 
 ```bash
-bundle exec jekyll build -d /tmp/dx-site/discrete-mathematics-for-computer-science-iuh
+bundle exec jekyll build -d /tmp/dx-site/discrete-mathematics-self-learning
 cd /tmp/dx-site && python3 -m http.server 4011
-# → http://127.0.0.1:4011/discrete-mathematics-for-computer-science-iuh/
+# → http://127.0.0.1:4011/discrete-mathematics-self-learning/
 ```
 
 ## Lệnh
@@ -48,7 +48,7 @@ cd /tmp/dx-site && python3 -m http.server 4011
 Ví dụ kiểm tra (đặt `CHROME` nếu Chrome không ở đường dẫn macOS mặc định, `PORT` để đổi cổng CDP):
 
 ```bash
-node check-pages.mjs http://127.0.0.1:4011/discrete-mathematics-for-computer-science-iuh \
+node check-pages.mjs http://127.0.0.1:4011/discrete-mathematics-self-learning \
   /contents/chapter18/18_05_Subset_Construction_Proof/ /tools/
 ```
 

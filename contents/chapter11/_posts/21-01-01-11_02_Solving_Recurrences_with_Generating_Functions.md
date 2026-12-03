@@ -22,13 +22,13 @@ excerpt: "Áp dụng hàm sinh để giải quan hệ truy hồi theo quy trình
 
 Ở mục trước, chúng ta đã định nghĩa hàm sinh $$G(x)=\sum a_n x^n$$. Mục này áp dụng công cụ đó để **giải quan hệ truy hồi**: thay vì xử lý từng số hạng riêng lẻ, ta chuyển cả dãy sang miền hàm, biến hệ thức đệ quy thành phương trình đại số theo $$G(x)$$, rồi khai triển lại để đọc hệ số $$a_n$$. Đây là cách **chuyển đổi biểu diễn** quen thuộc trong khoa học máy tính — tương tự việc chọn cấu trúc dữ liệu phù hợp trước khi xử lý — giúp nhiều bài toán truy hồi phức tạp trở nên dễ giải quyết hơn.
 
-![Dãy Fibonacci](/discrete-mathematics-for-computer-science-iuh/img/course/Fibonacci_spiral.svg)
+![Dãy Fibonacci](/discrete-mathematics-self-learning/img/course/Fibonacci_spiral.svg)
 
 <p class="textbook-figure-caption" data-figure="11.6">Dãy Fibonacci $$F_n=F_{n-1}+F_{n-2}$$ — ví dụ kinh điển cho phương pháp giải truy hồi bằng hàm sinh.</p>
-![Hàm sinh của dãy Fibonacci](/discrete-mathematics-for-computer-science-iuh/img/course/Contour_graph_of_generating_function_for_Fibonacci_numbers.png)
+![Hàm sinh của dãy Fibonacci](/discrete-mathematics-self-learning/img/course/Contour_graph_of_generating_function_for_Fibonacci_numbers.png)
 
 <p class="textbook-figure-caption" data-figure="11.7">Đồ thị đường mức của hàm sinh Fibonacci: nhân truy hồi với $$x^n$$ rồi lấy tổng theo $$n$$ giúp chuyển hệ thức đệ quy thành phương trình theo $$G(x)$$.</p>
-![Khai triển chuỗi lũy thừa](/discrete-mathematics-for-computer-science-iuh/img/course/Za_by_Power_Series_Expansion.png)
+![Khai triển chuỗi lũy thừa](/discrete-mathematics-self-learning/img/course/Za_by_Power_Series_Expansion.png)
 
 ## Mục tiêu học tập
 

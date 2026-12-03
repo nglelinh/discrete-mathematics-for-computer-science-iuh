@@ -39,10 +39,10 @@ Năm 1654, Blaise Pascal và Pierre de Fermat trao đổi thư từ để giải
 
 Trực giác của con người thường đánh giá rất kém những tình huống mà số trường hợp tăng nhanh theo hàm mũ hoặc giai thừa. Pascal và Fermat cho thấy rằng để đánh giá rủi ro một cách nghiêm túc, ta phải đếm chính xác thay vì phỏng đoán — tinh thần mà khoa học máy tính sau này kế thừa trực tiếp.
 
-![Blaise Pascal — nhà toán học Pháp](/discrete-mathematics-for-computer-science-iuh/img/course/Blaise_Pascal_Versailles.JPG)
+![Blaise Pascal — nhà toán học Pháp](/discrete-mathematics-self-learning/img/course/Blaise_Pascal_Versailles.JPG)
 
 <p class="textbook-figure-caption" data-figure="7.25">Blaise Pascal — từ một bài toán chia tiền cược, ông đặt nền tảng cho lý thuyết đếm dùng trong khoa học dữ liệu và an ninh hiện đại.</p>
-![Pierre de Fermat — đồng sáng lập xác suất](/discrete-mathematics-for-computer-science-iuh/img/course/Pierre_de_Fermat.jpg)
+![Pierre de Fermat — đồng sáng lập xác suất](/discrete-mathematics-self-learning/img/course/Pierre_de_Fermat.jpg)
 
 <p class="textbook-figure-caption" data-figure="7.26">Pierre de Fermat — cùng Pascal trao đổi thư về bài toán chia tiền cược, mở ra xác suất và tổ hợp hiện đại.</p>
 ---
@@ -88,7 +88,7 @@ Mật khẩu được sinh ngẫu nhiên đều trên toàn bộ không gian m�
 **Lưu ý**: Chính sách yêu cầu “ít nhất 2 trong 4 loại ký tự” **không** có kích thước $$77^8$$ mà phải tính bằng nguyên lý bù trừ (bài `07_03`). Các ràng buộc phức tạp không thể quy giản thành phép nhân $$a^n$$ đơn thuần.
 </div>
 
-![Không gian mật khẩu: L vị trí, mỗi vị trí N ký tự, tổng cộng N^L chuỗi](/discrete-mathematics-for-computer-science-iuh/img/course/password_entropy.svg)
+![Không gian mật khẩu: L vị trí, mỗi vị trí N ký tự, tổng cộng N^L chuỗi](/discrete-mathematics-self-learning/img/course/password_entropy.svg)
 
 <p class="textbook-figure-caption" data-figure="7.27">Với bảng chữ cái cỡ $N$ và mật khẩu dài $L$ ký tự, có đúng $N^L$ chuỗi. Entropy $H = L \cdot \log_2 N$ bit đo độ lớn không gian mà kẻ tấn công phải duyệt khi vét cạn.</p>
 ### Ước lượng thời gian brute-force
@@ -235,10 +235,10 @@ Sự chênh lệch giữa độ phức tạp $$n \log n$$ và $$n^2$$ trong th�
 
 Vì vậy, phép đếm chính là điểm khởi đầu của kỹ thuật tối ưu hiệu năng (performance engineering).
 
-![So sánh các lớp độ phức tạp](/discrete-mathematics-for-computer-science-iuh/img/course/Comparison_computational_complexity.svg)
+![So sánh các lớp độ phức tạp](/discrete-mathematics-self-learning/img/course/Comparison_computational_complexity.svg)
 
 <p class="textbook-figure-caption" data-figure="7.28">Đếm số thao tác là bước đầu giúp thấy rõ vì sao tốc độ của hai thuật toán có thể chênh lệch hoàn toàn khi dữ liệu lớn lên.</p>
-![Các lớp độ phức tạp tính toán](/discrete-mathematics-for-computer-science-iuh/img/course/Complexity_classes.svg)
+![Các lớp độ phức tạp tính toán](/discrete-mathematics-self-learning/img/course/Complexity_classes.svg)
 
 <p class="textbook-figure-caption" data-figure="7.29">Big-O phản ánh hàm tăng trưởng chính — sự khác biệt giữa $n \log n$ và $n^2$ quyết định khả năng mở rộng của hệ thống.</p>
 ---
@@ -261,7 +261,7 @@ Khi ánh xạ dữ liệu vào một số hữu hạn ngăn chứa (bucket), va 
 
 Trong mật mã học, **tấn công sinh nhật (birthday attack)** khai thác chính quy luật này để tìm hai đầu vào có cùng giá trị băm với chi phí thấp hơn nhiều so với tìm kiếm vét cạn thông thường. Điều đó cho thấy phép đếm không chỉ phục vụ tối ưu hiệu năng mà còn giúp đánh giá bề mặt tấn công của hệ thống bảo mật.
 
-![Birthday paradox — va chạm sớm hơn trực giác](/discrete-mathematics-for-computer-science-iuh/img/course/Birthdaymatch.svg)
+![Birthday paradox — va chạm sớm hơn trực giác](/discrete-mathematics-self-learning/img/course/Birthdaymatch.svg)
 
 <p class="textbook-figure-caption" data-figure="7.30">Nghịch lý sinh nhật giải thích vì sao va chạm băm xảy ra sớm hơn trực giác — chỉ cần khoảng $\sqrt{N}$ phần tử trong không gian $N$ ngăn chứa.</p>
 ---

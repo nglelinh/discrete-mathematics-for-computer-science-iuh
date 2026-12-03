@@ -21,7 +21,7 @@ excerpt: "Đồ thị có hướng không chu trình (DAG) và sắp xếp topo;
 
 Trong một hệ thống biên dịch (build system), mô-đun $$B$$ chỉ được biên dịch sau khi mô-đun phụ thuộc $$A$$ đã hoàn tất — một thứ tự thực hiện hợp lệ như vậy gọi là **sắp xếp topo** (*topological sort*). Nếu $$A$$ phụ thuộc $$B$$ và $$B$$ lại phụ thuộc $$A$$, ta có một **chu trình** và không tồn tại thứ tự hợp lệ nào. Bài học này định nghĩa DAG, sắp xếp topo và trình bày hai thuật toán tuyến tính $$O(V+E)$$: DFS và Kahn.
 
-![DAG topo](/discrete-mathematics-for-computer-science-iuh/img/course/Graph_topo_dag.svg)
+![DAG topo](/discrete-mathematics-self-learning/img/course/Graph_topo_dag.svg)
 
 <p class="textbook-figure-caption" data-figure="17.2">DAG là đồ thị có hướng không chu trình; thứ tự topo tôn trọng chiều của mọi cạnh.</p>
 

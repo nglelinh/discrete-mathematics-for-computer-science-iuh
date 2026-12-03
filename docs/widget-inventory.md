@@ -1,6 +1,6 @@
 # Kiểm kê widget tương tác (Giai đoạn 0)
 
-Cập nhật: 2026-11-18. Repo `discrete-mathematics-for-computer-science-iuh`, nhánh đang checkout: `feature/interactive-explainer-plan`.
+Cập nhật: 2026-11-18. Repo `discrete-mathematics-self-learning`, nhánh đang checkout: `feature/interactive-explainer-plan`.
 
 Quy ước nhúng phổ biến trong bài học:
 

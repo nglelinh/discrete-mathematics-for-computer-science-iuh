@@ -1,8 +1,8 @@
 # Kế hoạch xây dựng explainer tương tác cho Toán Rời Rạc
 
-Tài liệu này đề xuất cách xây dựng một hệ thống trực quan hóa tương tác trên trình duyệt — theo tinh thần [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) (Polo Club, Georgia Tech) — cho khóa [Toán Rời Rạc cho Khoa học Máy tính](https://nglelinh.github.io/discrete-mathematics-for-computer-science-iuh/). Mục tiêu không phải là thêm vài máy tính cầm tay, mà là để sinh viên *nhìn từng bước* một khái niệm trừu tượng, tự chỉnh tham số, và nối ngay lại bài lý thuyết đang học.
+Tài liệu này đề xuất cách xây dựng một hệ thống trực quan hóa tương tác trên trình duyệt — theo tinh thần [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) (Polo Club, Georgia Tech) — cho khóa [Toán Rời Rạc cho Khoa học Máy tính](https://nglelinh.github.io/discrete-mathematics-self-learning/). Mục tiêu không phải là thêm vài máy tính cầm tay, mà là để sinh viên *nhìn từng bước* một khái niệm trừu tượng, tự chỉnh tham số, và nối ngay lại bài lý thuyết đang học.
 
-**Trạng thái:** chỉ là kế hoạch (chưa triển khai). Viết tháng 11/2026, dựa trên cấu trúc hiện tại của repo `discrete-mathematics-for-computer-science-iuh`.
+**Trạng thái:** chỉ là kế hoạch (chưa triển khai). Viết tháng 11/2026, dựa trên cấu trúc hiện tại của repo `discrete-mathematics-self-learning`.
 
 ## 1. Bối cảnh và mục tiêu
 

@@ -85,7 +85,7 @@ $$a\equiv b\pmod n \quad\text{khi và chỉ khi}\quad n\mid(a-b).$$
 Vậy đồng dư modulo $$n$$ là một quan hệ tương đương trên $$\mathbb{Z}$$.
 </div>
 
-![Quan hệ tương đương và phân hoạch](/discrete-mathematics-for-computer-science-iuh/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Quan hệ tương đương và phân hoạch](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.13">Quan hệ tương đương chia tập hợp thành các lớp rời nhau — mỗi ma trận khối tương ứng với một phân hoạch.</p>
 ## Lớp tương đương và phân hoạch
@@ -110,7 +110,7 @@ $$[a]=\{x\in A\mid x\sim a\}.$$
 - $$[1]=\{\ldots,-5,-2,1,4,7,\ldots\}$$.
 - $$[2]=\{\ldots,-4,-1,2,5,8,\ldots\}$$.
 
-![Lưới phân hoạch theo modulo](/discrete-mathematics-for-computer-science-iuh/img/course/Hasse_diagram_of_powerset_of_3.svg)
+![Lưới phân hoạch theo modulo](/discrete-mathematics-self-learning/img/course/Hasse_diagram_of_powerset_of_3.svg)
 
 <p class="textbook-figure-caption" data-figure="5.14">Phân hoạch chia tập nền thành các lớp tương đương rời nhau, gắn chặt với cấu trúc thứ tự của họ các tập con.</p>
 </div>
@@ -171,7 +171,7 @@ Nếu mọi cặp phần tử của $$S$$ đều so sánh được thì $$(S,\pr
 - $$(\mathbb{Z}^+,\mid)$$ **không** là thứ tự toàn phần vì $$5$$ và $$7$$ không so sánh được.
 - $$(\mathcal{P}(A),\subseteq)$$ không toàn phần khi $$\lvert A\rvert\ge 2$$: chẳng hạn với $$A=\{a,b\}$$, hai tập $$\{a\}$$ và $$\{b\}$$ không so sánh được.
 
-![Thứ tự bộ phận trên tập lũy thừa](/discrete-mathematics-for-computer-science-iuh/img/course/Hasse_diagram_of_powerset_of_3.svg)
+![Thứ tự bộ phận trên tập lũy thừa](/discrete-mathematics-self-learning/img/course/Hasse_diagram_of_powerset_of_3.svg)
 
 <p class="textbook-figure-caption" data-figure="5.15">Poset $(\mathcal{P}(S), \subseteq)$ — không phải mọi cặp phần tử đều so sánh được (chẳng hạn {a} và {b}).</p>
 </div>
@@ -213,7 +213,7 @@ Ngược lại, theo thứ tự tọa độ, $$010$$ và $$100$$ không so sánh
 <div class="textbook-example" markdown="1">
 **Ví dụ**: Xét poset các ước nguyên dương của 12 theo quan hệ chia hết: $$\{1,2,3,4,6,12\}$$. Các cạnh phủ là: $$1-2$$, $$1-3$$, $$2-4$$, $$2-6$$, $$3-6$$, $$4-12$$, $$6-12$$.
 
-![Biểu đồ Hasse đơn giản](/discrete-mathematics-for-computer-science-iuh/img/course/Simple_hasse_diagram.svg)
+![Biểu đồ Hasse đơn giản](/discrete-mathematics-self-learning/img/course/Simple_hasse_diagram.svg)
 
 <p class="textbook-figure-caption" data-figure="5.16">Biểu đồ Hasse loại bỏ khuyên phản xạ và các cạnh bắc cầu, chỉ giữ lại các quan hệ phủ trực tiếp.</p>
 </div>
@@ -322,7 +322,7 @@ Một tập hợp có thứ tự bộ phận $$(L, \preceq)$$ được gọi là
 - **Phân mảnh cơ sở dữ liệu (database sharding)**: mỗi shard là một lớp trong phân hoạch tập bản ghi.
 - **Tương đương kiểu (type equivalence)** trong trình biên dịch.
 
-![Định lý: quan hệ tương đương ⇔ phân hoạch](/discrete-mathematics-for-computer-science-iuh/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Định lý: quan hệ tương đương ⇔ phân hoạch](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.17">Mỗi quan hệ tương đương tương ứng duy nhất với một phân hoạch của tập nền, và ngược lại.</p>
 
@@ -355,7 +355,7 @@ Kiểm tra điều kiện phân hoạch: không lớp nào rỗng, giao của ha
 - **Đồ thị phụ thuộc (Dependency graph)**: thứ tự bộ phận mô hình hóa quan hệ phụ thuộc giữa các tác vụ.
 - **Quản lý phiên bản (Version control)**: lịch sử commit tạo thành đồ thị có hướng không chu trình (DAG), được xét qua quan hệ tổ tiên.
 
-![Đồ thị phụ thuộc — thứ tự bộ phận](/discrete-mathematics-for-computer-science-iuh/img/course/Directed_graph.svg)
+![Đồ thị phụ thuộc — thứ tự bộ phận](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.18">Đồ thị phụ thuộc là một poset — sắp xếp tô-pô (topological sort) mở rộng thứ tự bộ phận đó thành trình tự thực thi hợp lệ.</p>
 ## Tổ chức dữ liệu và AI
