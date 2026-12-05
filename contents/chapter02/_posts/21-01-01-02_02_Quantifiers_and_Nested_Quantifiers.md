@@ -197,7 +197,9 @@ Khi đó $$\forall x\exists y\,T(x,y)$$ đúng vì sinh viên nào cũng có ít
 <p class="textbook-figure-caption" data-figure="2.9">Sơ đồ tập hợp minh họa quan hệ giữa các mệnh đề lượng từ — hỗ trợ đọc đúng ý nghĩa khi nhiều lượng từ lồng nhau.</p>
 ## Phủ định lượng từ
 
+<div class="textbook-theorem" markdown="1">
 **Định lý De Morgan cho lượng từ**:
+</div>
 
 <div class="textbook-equation" markdown="1">
 $$\neg\forall x\,P(x) \equiv \exists x\,\neg P(x)$$

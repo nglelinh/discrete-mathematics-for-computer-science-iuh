@@ -169,11 +169,13 @@ Sau khi rút gọn (xem bài 13.3–13.4): $$f = xy + xz + yz$$ — đây là **
 
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc viết minterm từ một hàng của bảng chân trị:**
 
 1. Biến nhận giá trị **0** → viết ở dạng **bù** (ví dụ $$x'$$).
 2. Biến nhận giá trị **1** → viết ở dạng **nguyên** (ví dụ $$x$$).
 3. Lấy tích (AND) tất cả các litera thu được.
+</div>
 
 Với hai biến $$x$$ và $$y$$:
 
@@ -249,11 +251,13 @@ Video dài 2 phút 54 giây (chưa có lời dẫn): từ bảng chân trị vi�
 
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc viết maxterm** (ngược lại với minterm):
 
 1. Biến nhận giá trị **1** → viết ở dạng **bù**.
 2. Biến nhận giá trị **0** → viết ở dạng **nguyên**.
 3. Lấy tổng (OR) tất cả các litera thu được.
+</div>
 
 Nhờ quy tắc này, maxterm $$M_k$$ nhận giá trị **0** tại đúng hàng $$k$$ và bằng **1** ở mọi hàng còn lại. Với hai biến $$x, y$$:
 

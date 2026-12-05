@@ -220,7 +220,9 @@ Tam giác Pascal chỉ gồm các phép cộng số nguyên, vậy mà từ nó 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pascal-to-pi.mp4"></video>
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** Đường chéo thứ ba của tam giác Pascal gồm các số $$\binom{n}{3}$$: $$1, 4, 10, 20, 35, 56, 84, 120, 165, 220, \ldots$$. Nếu chỉ lấy cách một số, ta được $$\binom{4}{3}, \binom{6}{3}, \binom{8}{3}, \ldots = 4, 20, 56, 120, 220, \ldots$$ Lấy nghịch đảo của các số này rồi cộng trừ xen kẽ, kết quả tiến về $$\pi$$.
+</div>
 
 **Vì sao $$\binom{2k+2}{3}$$?** Đường chéo thứ nhất là $$\binom{n}{1}=n$$, đường chéo thứ hai là các số tam giác $$\binom{n}{2}$$, còn đường chéo thứ ba là $$\binom{n}{3}$$. Theo đồng nhất thức hình gậy khúc côn cầu, mỗi số trên đường chéo này bằng tổng các số liền trước của đường chéo bên cạnh, chẳng hạn $$20=\binom{6}{3}=1+3+6+10$$. Lấy hàng $$n=2k+2$$ (hàng $$4, 6, 8, \ldots$$) thì
 

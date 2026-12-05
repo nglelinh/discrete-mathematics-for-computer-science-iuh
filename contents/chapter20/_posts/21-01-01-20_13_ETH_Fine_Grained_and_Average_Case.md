@@ -53,7 +53,11 @@ Giả thuyết $$P \neq NP$$ chỉ nói rằng `3SAT` không giải được tro
 
 **Hệ quả điển hình:** dưới giả thuyết ETH, nhiều bài toán đồ thị không có thuật toán $$2^{o(n+m)}$$ và nhiều bài toán FPT không thể đạt $$2^{o(k)}n^{O(1)}$$. Trong bài báo nghiên cứu, ETH thường dùng để chứng minh cận trên là chặt (chẳng hạn khẳng định thời gian $$2^{\Theta(k)}$$ là tối ưu dưới ETH).
 
-**SETH** (*Strong ETH*) là phiên bản mạnh hơn xét bài toán $$k$$-SAT khi $$k\to\infty$$, làm nền tảng cho nhiều cận dưới đa thức (như khoảng cách biên tập *edit distance*).
+<div class="textbook-statement" markdown="1">
+**Giả thuyết SETH** (*Strong ETH*). Với mọi $$\varepsilon > 0$$, tồn tại $$k$$ sao cho $$k$$-SAT với $$n$$ biến không giải được trong thời gian $$O\big(2^{(1-\varepsilon)n}\big)$$.
+</div>
+
+SETH mạnh hơn ETH ở chỗ xét bài toán $$k$$-SAT khi $$k\to\infty$$, và làm nền tảng cho nhiều cận dưới đa thức (như khoảng cách biên tập *edit distance*).
 
 ## Độ phức tạp mịn (*Fine-grained complexity*)
 
@@ -71,7 +75,9 @@ Impagliazzo (1995) phác họa năm kịch bản có thể xảy ra cho thế gi
 | Minicrypt | Có hàm một chiều (mật mã đối xứng), nhưng chưa đủ cho mật mã khóa công khai |
 | Cryptomania | Tồn tại đầy đủ mật mã khóa công khai (PKE) |
 
+<div class="textbook-statement" markdown="1">
 **Bài học quan trọng:** tính NP-complete ở trường hợp xấu nhất **không** tự động suy ra sự tồn tại của hàm một chiều. Mật mã học hiện đại phải dựa vào các giả thuyết riêng biệt có độ khó trung bình (như LWE, phân tích thừa số, logarit rời rạc) cùng các phép rút gọn bảo toàn phân bố trung bình (xem Goldreich).
+</div>
 
 ## Tính ngẫu nhiên và bài toán đếm
 

@@ -236,9 +236,11 @@ Sai lầm thường gặp là viết $$(x + y)' = x' + y'$$. Luật De Morgan **
 
 ## Nguyên lý Đối ngẫu (Duality Principle)
 
+<div class="textbook-statement" markdown="1">
 **Nguyên lý**: Mọi hằng đẳng thức đúng trong đại số Boole vẫn giữ nguyên tính đúng đắn khi ta đồng thời hoán đổi:
 - phép $$+$$ với phép $$\cdot$$;
 - hằng $$0$$ với hằng $$1$$.
+</div>
 
 Chẳng hạn, từ luật hấp thụ $$x + xy = x$$, nguyên lý đối ngẫu cho ngay $$x(x + y) = x$$.
 

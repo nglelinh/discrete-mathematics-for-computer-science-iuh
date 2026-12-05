@@ -241,14 +241,18 @@ Một mệnh đề chỉ có thể nhận giá trị 1 hoặc 0, không thể đ
 
 ## Phân loại mệnh đề
 
+<div class="textbook-definition" markdown="1">
 **Mệnh đề sơ cấp** (elementary/atomic proposition) là mệnh đề không thể xây dựng từ các mệnh đề khác thông qua các liên từ logic hoặc trạng từ "không".
+</div>
 
 **Ví dụ về mệnh đề sơ cấp**:
 - "2 là số nguyên tố."
 - $$p$$: "Hà Nội là thủ đô của Việt Nam."
 - $$q$$: "5 > 10."
 
+<div class="textbook-definition" markdown="1">
 **Mệnh đề phức hợp** (compound proposition) là mệnh đề được xây dựng từ các mệnh đề sơ cấp bằng cách dùng các liên từ như "và", "hoặc", "nếu... thì...", "khi và chỉ khi" hoặc trạng từ "không".
+</div>
 
 **Ví dụ về mệnh đề phức hợp**:
 - "2 là số nguyên tố **và** 3 là số lẻ" (kết hợp hai mệnh đề bằng "và").

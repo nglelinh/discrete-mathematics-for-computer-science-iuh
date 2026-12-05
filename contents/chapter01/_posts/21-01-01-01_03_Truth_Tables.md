@@ -60,14 +60,18 @@ Làm sao chứng minh tuyệt đối rằng hai đoạn mã `if` phức tạp ch
 ### Bước 1: Xác định số biến
 Với $$n$$ biến, bảng chân trị có đúng **$$2^n$$ dòng**.
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc nhanh**:
 - 2 biến → 4 dòng.
 - 3 biến → 8 dòng.
 - 4 biến → 16 dòng.
+</div>
 
 ### Bước 2: Liệt kê tất cả tổ hợp (không bỏ sót)
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc liệt kê**: Các hàng có thể được sinh bằng cách đếm nhị phân từ $$0$$ đến $$2^n - 1$$.
+</div>
 
 Với 3 biến $$p, q, r$$:
 
@@ -82,10 +86,12 @@ Với 3 biến $$p, q, r$$:
 | F | F | T | 001 |
 | F | F | F | 000 |
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc luân phiên**:
 - Biến đầu tiên: đổi giá trị sau mỗi $$2^{n-1}$$ dòng.
 - Biến thứ hai: đổi giá trị sau mỗi $$2^{n-2}$$ dòng.
 - Biến cuối cùng: đổi giá trị ở mỗi dòng (T, F, T, F, ...).
+</div>
 
 ### Bước 3: Tính toán từng bước (từ trong ra ngoài)
 

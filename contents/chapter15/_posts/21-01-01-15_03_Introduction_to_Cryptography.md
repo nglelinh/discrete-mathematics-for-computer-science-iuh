@@ -196,7 +196,11 @@ Với thông điệp $$M=123$$: bản mã là $$C = 123^{17}\bmod 3233 = 855$$; 
 
 </div>
 
-**Giả thuyết bảo mật.** Từ khóa công khai $$(n,e)$$, việc suy ra khóa riêng $$d$$ về thực chất đòi hỏi phân tích $$n=pq$$ — bài toán được tin là rất khó với kích thước $$n$$ từ 2048 bit trở lên trên máy tính cổ điển. Tuy nhiên, thuật toán Shor trên máy tính lượng tử có thể đe dọa tính an toàn của RSA (xem Mục 15.4).
+<div class="textbook-statement" markdown="1">
+**Giả thuyết bảo mật.** Từ khóa công khai $$(n,e)$$, việc suy ra khóa riêng $$d$$ về thực chất đòi hỏi phân tích $$n=pq$$ — bài toán được tin là rất khó với kích thước $$n$$ từ 2048 bit trở lên trên máy tính cổ điển.
+</div>
+
+Tuy nhiên, thuật toán Shor trên máy tính lượng tử có thể đe dọa tính an toàn của RSA (xem Mục 15.4).
 
 ### Thử nghiệm: kiểm tra nguyên tố Miller–Rabin
 

@@ -353,7 +353,9 @@ Khi hệ số tải $$\alpha$$ tăng từ ~0,1 lên ~0,49, số lần chèn ch�
 
 **Tình huống SessionHub (32-bit):** Khi có khoảng 45.000 phiên hoạt động, $$P(\text{collision}) \approx 21\%$$ khiến `DuplicateKeyException` xuất hiện thường xuyên. Cách khắc phục là chuyển sang **UUID v4** kết hợp `expires_at` kiểu **BIGINT** (mili giây, tránh sự cố Y2038).
 
+<div class="textbook-statement" markdown="1">
 **Bài học:** Không gian 32-bit trông có vẻ rất lớn (~4,3 tỷ), nhưng chỉ cần $$n$$ đạt khoảng **0,001%** của $$D$$ (45.000 trên 4,3 tỷ), rủi ro va chạm đã ở mức đáng báo động.
+</div>
 
 ---
 

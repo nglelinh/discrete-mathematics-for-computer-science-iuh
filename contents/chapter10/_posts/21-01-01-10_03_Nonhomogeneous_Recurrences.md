@@ -92,7 +92,9 @@ Khi thành phần $$f(n)$$ có dạng quen thuộc (hằng số, đa thức, hà
 | $$b^n$$ | $$A b^n$$ |
 | $$n^m b^n$$ | (Đa thức tổng quát bậc $$m$$) $$\cdot b^n$$ |
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc xử lý trùng lặp (cộng hưởng):** Nếu dạng nghiệm thử bị trùng với một thành phần trong nghiệm thuần nhất $$a_n^{(h)}$$, ta nhân dạng thử với $$n^s$$ (với $$s$$ là bội của nghiệm đặc trưng tương ứng) để đảm bảo tính độc lập tuyến tính.
+</div>
 
 ### Ví dụ với hằng số
 

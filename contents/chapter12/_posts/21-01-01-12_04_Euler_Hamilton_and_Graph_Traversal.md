@@ -144,7 +144,9 @@ Video dài khoảng 3 phút 6 giây: chạy BFS (hàng đợi) và DFS (ngăn x�
 
 <p class="textbook-figure-caption" data-figure="12.11">BFS xuất phát từ $$s$$: tầng $$k$$ gồm các đỉnh có đường đi ngắn nhất (tính theo số cạnh) bằng $$k$$.</p>
 
+<div class="textbook-statement" markdown="1">
 **Tính chất quan trọng.** Trên đồ thị **không trọng số** (mỗi cạnh có độ dài 1), lần đầu tiên BFS chạm tới đỉnh $$v$$ cũng chính là lúc tìm ra đường đi từ $$s$$ đến $$v$$ với **số cạnh ít nhất**.
+</div>
 
 ```python
 from collections import deque

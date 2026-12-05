@@ -227,7 +227,9 @@ là một số chẵn.
 
 ### Nguyên lý chuồng bồ câu (Pigeonhole Principle)
 
+<div class="textbook-statement" markdown="1">
 **Nguyên lý:** Nếu xếp nhiều hơn $$n$$ chim bồ câu vào $$n$$ chuồng, thì có ít nhất một chuồng chứa ít nhất hai con chim.
+</div>
 
 Phát biểu hình thức: Với mọi tập hữu hạn $$S$$ và $$T$$ thỏa mãn $$\vert S\vert  > \vert T\vert $$ và mọi hàm $$f: S \to T$$, tồn tại hai phần tử phân biệt $$x \ne y \in S$$ sao cho $$f(x) = f(y)$$.
 

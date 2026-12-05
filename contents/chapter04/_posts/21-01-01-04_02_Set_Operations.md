@@ -206,7 +206,9 @@ not (x in A or x in B) == (x not in A) and (x not in B)
 not (x in A and x in B) == (x not in A) or (x not in B)
 ```
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc ghi nhớ**: Khi đưa `not` vào trong ngoặc, đổi `or` thành `and` và ngược lại.
+</div>
 
 ### Giải thích: Tính tay 4 phép toán tập hợp bằng cả Tập hợp và Bitvector 6-bit
 
