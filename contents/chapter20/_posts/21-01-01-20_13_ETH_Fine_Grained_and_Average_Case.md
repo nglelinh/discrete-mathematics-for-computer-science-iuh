@@ -45,7 +45,7 @@ Giả thuyết $$P \neq NP$$ chỉ nói rằng `3SAT` không giải được tro
 
 ## Giả thuyết thời gian mũ (ETH và SETH)
 
-<div class="textbook-definition" markdown="1">
+<div class="textbook-statement" markdown="1">
 
 **Giả thuyết ETH** (*Exponential Time Hypothesis*, Impagliazzo–Paturi–Zane): bài toán 3SAT với $$n$$ biến không có thuật toán giải trong thời gian dưới hàm mũ $$2^{o(n)}$$.
 
