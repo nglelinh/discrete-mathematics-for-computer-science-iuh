@@ -327,6 +327,6 @@ Tổng bậc ra bằng tổng bậc vào và bằng $\vert E\vert  = 4$.
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory | Definitions &amp; Ex: 7 Bridges of Konigsberg</a> — Dr. Trefor Bazett, tiếng Anh. Giới thiệu định nghĩa đồ thị qua bài toán bảy cây cầu Königsberg.
-- <a href="https://www.youtube.com/watch?v=-DocD-YLlPY">#1 [Lý thuyết đồ thị | Toán rời rạc]. Các Khái Niệm Cơ Bản Của Đồ Thị | Lý Thuyết Đồ Thị Bài 1</a> — 28tech, tiếng Việt. Trình bày các khái niệm cơ bản của đồ thị bằng tiếng Việt.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory &#124; Definitions &amp; Ex: 7 Bridges of Konigsberg</a> — Dr. Trefor Bazett, tiếng Anh. Giới thiệu định nghĩa đồ thị qua bài toán bảy cây cầu Königsberg.
+- <a href="https://www.youtube.com/watch?v=-DocD-YLlPY">#1 [Lý thuyết đồ thị &#124; Toán rời rạc]. Các Khái Niệm Cơ Bản Của Đồ Thị &#124; Lý Thuyết Đồ Thị Bài 1</a> — 28tech, tiếng Việt. Trình bày các khái niệm cơ bản của đồ thị bằng tiếng Việt.
 - <a href="https://www.youtube.com/watch?v=HkNdNpKUByM">INTRODUCTION to GRAPH THEORY - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Bài mở đầu về lý thuyết đồ thị: đỉnh, cạnh và bậc.

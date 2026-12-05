@@ -284,5 +284,5 @@ Trong bài tiếp theo, chúng ta sẽ tìm hiểu bốn tính chất cơ bản 
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=FI6j5QZNVx0">RELATIONS - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giới thiệu quan hệ như tập con của tích Descartes.
-- <a href="https://www.youtube.com/watch?v=0dzNlrNJYdc">Relations between two sets | Definition + First Examples</a> — Dr. Trefor Bazett, tiếng Anh. Ví dụ quan hệ giữa hai tập và cách liệt kê các cặp.
+- <a href="https://www.youtube.com/watch?v=0dzNlrNJYdc">Relations between two sets &#124; Definition + First Examples</a> — Dr. Trefor Bazett, tiếng Anh. Ví dụ quan hệ giữa hai tập và cách liệt kê các cặp.
 - <a href="https://www.youtube.com/watch?v=cQiyDUiIcOQ">Relations and their Inverses</a> — Dr. Trefor Bazett, tiếng Anh. Giới thiệu quan hệ ngược, nội dung sẽ dùng lại ở mục phép toán và bao đóng.

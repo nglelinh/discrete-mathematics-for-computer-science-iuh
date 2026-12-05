@@ -394,5 +394,5 @@ Trong bài tiếp theo, chúng ta sẽ tìm hiểu các phép toán trên tập 
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=tyDKR4FG3Yw">INTRODUCTION to SET THEORY - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giới thiệu ký hiệu tập hợp, phần tử và các ví dụ mở đầu.
-- <a href="https://www.youtube.com/watch?v=B1v2-nGXNzs">Intro to Sets | Examples, Notation &amp; Properties</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày cách liệt kê và các tính chất cơ bản của tập hợp.
+- <a href="https://www.youtube.com/watch?v=B1v2-nGXNzs">Intro to Sets &#124; Examples, Notation &amp; Properties</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày cách liệt kê và các tính chất cơ bản của tập hợp.
 - <a href="https://www.youtube.com/watch?v=H5D6EAezsXQ">SUBSETS AND POWER SETS - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giới thiệu tập con và tập lũy thừa, làm nền cho nội dung lực lượng ở mục sau.

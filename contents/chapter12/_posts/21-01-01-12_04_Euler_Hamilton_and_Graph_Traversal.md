@@ -362,6 +362,6 @@ Chương 12 dừng ở các khái niệm đồ thị cơ bản. **Chương 16** 
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=dSK5jTEe-AM">Euler Paths &amp; the 7 Bridges of Konigsberg | Graph Theory</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày đường đi Euler qua bài toán bảy cây cầu Königsberg.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=dSK5jTEe-AM">Euler Paths &amp; the 7 Bridges of Konigsberg &#124; Graph Theory</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày đường đi Euler qua bài toán bảy cây cầu Königsberg.
 - <a href="https://www.youtube.com/watch?v=t_6VByupc1U">[Discrete Mathematics] Hamilton Cycles</a> — TrevTutor, tiếng Anh. Giới thiệu chu trình Hamilton.
 - <a href="https://www.youtube.com/watch?v=pcKY4hjDrxk">5.1 Graph Traversals - BFS &amp; DFS -Breadth First Search and Depth First Search</a> — Abdul Bari, tiếng Anh. Trình bày chi tiết hai thuật toán duyệt đồ thị BFS và DFS.

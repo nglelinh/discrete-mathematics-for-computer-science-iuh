@@ -282,4 +282,4 @@ Không phải DAG, vì tồn tại chu trình có hướng, chẳng hạn $$\mat
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=hlHWguJVAdU">Guide to Walks, Trails, Paths, Circuits, and Cycles! [Graph Theory Tutorial]</a> — Vital Sine, tiếng Anh. Phân biệt walk, trail, path, circuit và cycle.
 - <a href="https://www.youtube.com/watch?v=gC0RNpD2P1Y">Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày tính liên thông, đồ thị con và đồ thị đầy đủ.
-- <a href="https://www.youtube.com/watch?v=q6pKCP1W0dk">What is a Component of a Graph? | Connected Components, Graph Theory</a> — Wrath of Math, tiếng Anh. Giải thích trực quan về thành phần liên thông.
+- <a href="https://www.youtube.com/watch?v=q6pKCP1W0dk">What is a Component of a Graph? &#124; Connected Components, Graph Theory</a> — Wrath of Math, tiếng Anh. Giải thích trực quan về thành phần liên thông.

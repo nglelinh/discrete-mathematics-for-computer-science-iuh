@@ -298,6 +298,6 @@ Trong bài tiếp theo, chúng ta sẽ tìm hiểu hiện tượng **bùng nổ 
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=fYjiS2ogcoE">Little&#x27;s Law Explained | L = λ × W | Queueing Theory &amp; System Design</a> — Industry Ready Coder, tiếng Anh. Trình bày trực quan định luật Little $$L = \lambda W$$, nền tảng cho công thức định cỡ pool trong bài.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=fYjiS2ogcoE">Little&#x27;s Law Explained &#124; L = λ × W &#124; Queueing Theory &amp; System Design</a> — Industry Ready Coder, tiếng Anh. Trình bày trực quan định luật Little $$L = \lambda W$$, nền tảng cho công thức định cỡ pool trong bài.
 - <a href="https://www.youtube.com/watch?v=2Lx7QtaPDKw">Little’s Law In Queuing Theory</a> — Explified Labs, tiếng Anh. Giải thích vai trò của định luật Little trong hàng đợi, liên kết số người dùng đồng thời với số kết nối thực tế.
 - <a href="https://www.youtube.com/watch?v=Cp-aFYHLiCw">Database Connection Pool Sizing - Demystified! by Jasmin Fluri</a> — Devoxx, tiếng Anh. Phân tích định cỡ connection pool trên tải thực tế, tương ứng trực tiếp với tình huống HikariCP.

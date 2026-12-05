@@ -57,6 +57,6 @@ Ví dụ làm từng bước này cho thấy lý thuyết CFG năm 1956 đang tr
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformers, the tech behind LLMs | Deep Learning Chapter 5</a> — 3Blue1Brown, tiếng Anh. Giới thiệu kiến trúc transformer — mô hình được đặt lên bản đồ ngôn ngữ hình thức trong bài.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformers, the tech behind LLMs &#124; Deep Learning Chapter 5</a> — 3Blue1Brown, tiếng Anh. Giới thiệu kiến trúc transformer — mô hình được đặt lên bản đồ ngôn ngữ hình thức trong bài.
 - <a href="https://www.youtube.com/watch?v=224plb3bCog">Chomsky Hierarchy - Computerphile</a> — Computerphile, tiếng Anh. Phân cấp Chomsky với hai cột mốc CFG và PDA của chương.
 - <a href="https://www.youtube.com/watch?v=5_tfVe7ED3g">Context Free Grammar &amp; Context Free Language</a> — Neso Academy, tiếng Anh. Ôn lại CFG — lớp ngôn ngữ được đối chiếu với khả năng của transformer trong bài khảo sát.

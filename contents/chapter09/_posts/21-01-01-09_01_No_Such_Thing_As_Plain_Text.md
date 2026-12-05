@@ -235,7 +235,7 @@ $$
 
 ## Xem thêm / Video gợi ý
 
-- <a href="https://www.youtube.com/watch?v=FMc7pZbvWKA">Logical Equivalences | Prepositional Logic | Discrete Mathematics</a> — NotesForMsc (Truth table proof + laws)
+- <a href="https://www.youtube.com/watch?v=FMc7pZbvWKA">Logical Equivalences &#124; Prepositional Logic &#124; Discrete Mathematics</a> — NotesForMsc (Truth table proof + laws)
 - [Discrete Math Full Course — Logic & Proofs](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS) — Trefor Bazett (Complete semester playlist)
 
 ## Tóm tắt

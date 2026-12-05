@@ -47,5 +47,5 @@ $$m \ge n\log_2(1/\varepsilon), \qquad \Pr\!\left(\bigcup_{i=1}^3 A_i\right) = \
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=-drdeNMoe8w">GENERATING FUNCTIONS - Discrete Mathematics</a> — TrevTutor, tiếng Anh. Giới thiệu hàm sinh — công cụ đếm có cùng bản chất với cận lưu trữ của bộ lọc.
-- <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters | Algorithms You Should Know #2 | Real-world Examples</a> — ByteByteGo, tiếng Anh. Minh họa Bloom filter và ngân sách bit khi biểu diễn tập xấp xỉ.
+- <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters &#124; Algorithms You Should Know #2 &#124; Real-world Examples</a> — ByteByteGo, tiếng Anh. Minh họa Bloom filter và ngân sách bit khi biểu diễn tập xấp xỉ.
 - <a href="https://www.youtube.com/watch?v=eV1haPUt0NU">Hyperloglog: Facebook&#x27;s algorithm to count distinct elements</a> — Gaurav Sen, tiếng Anh. Bài toán ước lượng lực lượng tập hợp, cùng hướng tiếp cận lý thuyết thông tin với fuse filter.

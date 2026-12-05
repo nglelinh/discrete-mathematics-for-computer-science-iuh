@@ -148,5 +148,5 @@ Bổ đề bơm xuất phát từ sự tồn tại của chu trình trạng thá
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=dikEDuepOtI">Pumping Lemma (For Regular Languages)</a> — Neso Academy, tiếng Anh. Giới thiệu bổ đề bơm cho ngôn ngữ chính quy.
-- <a href="https://www.youtube.com/watch?v=Ty9tpikilAo">Pumping Lemma (For Regular Languages) | Example 1</a> — Neso Academy, tiếng Anh. Ví dụ chứng minh một ngôn ngữ không chính quy bằng bổ đề bơm.
-- <a href="https://www.youtube.com/watch?v=kZzH8E-s-9o">Pumping Lemma (For Regular Languages) | Example 2</a> — Neso Academy, tiếng Anh. Ví dụ thứ hai giúp luyện cách chọn chuỗi và xét mọi phân tích $$xyz$$.
+- <a href="https://www.youtube.com/watch?v=Ty9tpikilAo">Pumping Lemma (For Regular Languages) &#124; Example 1</a> — Neso Academy, tiếng Anh. Ví dụ chứng minh một ngôn ngữ không chính quy bằng bổ đề bơm.
+- <a href="https://www.youtube.com/watch?v=kZzH8E-s-9o">Pumping Lemma (For Regular Languages) &#124; Example 2</a> — Neso Academy, tiếng Anh. Ví dụ thứ hai giúp luyện cách chọn chuỗi và xét mọi phân tích $$xyz$$.

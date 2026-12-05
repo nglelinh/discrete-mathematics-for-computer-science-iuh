@@ -388,4 +388,4 @@ Từ nền tảng tập hợp và đếm của Chương 9, **Chương 10: Quan h
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=tyDKR4FG3Yw">INTRODUCTION to SET THEORY - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giới thiệu nền tảng lý thuyết tập hợp đứng sau `SELECT`, `set` trong Python và hệ thống kiểu.
 - <a href="https://www.youtube.com/watch?v=4TlCToZZ5gA">SET OPERATIONS - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Trình bày các phép hợp, giao, hiệu tương ứng trực tiếp với các thao tác ETL và SQL trong bài.
-- <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters | Algorithms You Should Know #2 | Real-world Examples</a> — ByteByteGo, tiếng Anh. Giải thích Bloom filter như cấu trúc tập xấp xỉ tiết kiệm bộ nhớ khi kiểm tra thuộc tập.
+- <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters &#124; Algorithms You Should Know #2 &#124; Real-world Examples</a> — ByteByteGo, tiếng Anh. Giải thích Bloom filter như cấu trúc tập xấp xỉ tiết kiệm bộ nhớ khi kiểm tra thuộc tập.

@@ -531,4 +531,4 @@ Bảng chân trị 4 biến có $$2^4=16$$ dòng, nên mỗi LUT 4 ngõ vào lư
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=7ckEQ91E6F8">How George Boole and Claude Shannon Created Computer Circuits</a> — Hypatia Arduino Lab, tiếng Anh. Giới thiệu cách Boole và Shannon đưa đại số vào thiết kế mạch chuyển mạch.
 - <a href="https://www.youtube.com/watch?v=aLUY-s7LSns">Half Adder</a> — Neso Academy, tiếng Anh. Minh họa mạch tổ hợp half adder.
-- <a href="https://www.youtube.com/watch?v=fxpa4le_bXQ">FPGA Introduction Part 1 | LUT Basics and FPGA Building Blocks</a> — My Embedded School , tiếng Anh. Giải thích nguyên lý LUT trên FPGA khi hiện thực hàm Boole bằng bảng.
+- <a href="https://www.youtube.com/watch?v=fxpa4le_bXQ">FPGA Introduction Part 1 &#124; LUT Basics and FPGA Building Blocks</a> — My Embedded School , tiếng Anh. Giải thích nguyên lý LUT trên FPGA khi hiện thực hàm Boole bằng bảng.

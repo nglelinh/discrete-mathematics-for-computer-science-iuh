@@ -50,4 +50,4 @@ $$\text{IO chuẩn: } \Theta(Nd + N^2) \;\xrightarrow{\text{Chia khối SRAM } M
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=LKwyHWYEIMQ">FlashAttention: Accelerate LLM training</a> — Machine Learning Studio (tiếng Anh). Giới thiệu trực quan cách FlashAttention giữ nguyên kết quả phép tính attention nhưng tối ưu hoàn toàn mô hình truy cập bộ nhớ.
 - <a href="https://www.youtube.com/watch?v=OynWkEj0S-s">2.4.1 Masters Theorem in Algorithms for Dividing Function #1</a> — Abdul Bari (tiếng Anh). Nền tảng về truy hồi chia để trị, cùng tư duy phân tích với kỹ thuật chia khối trong bài.
-- <a href="https://www.youtube.com/watch?v=FThvfkXWqtE">MedAI #54: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness | Tri Dao</a> — Stanford MedAI (tiếng Anh). Chính tác giả Tri Dao giải thích cơ chế nhận thức IO (IO-awareness) trong FlashAttention.
+- <a href="https://www.youtube.com/watch?v=FThvfkXWqtE">MedAI #54: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness &#124; Tri Dao</a> — Stanford MedAI (tiếng Anh). Chính tác giả Tri Dao giải thích cơ chế nhận thức IO (IO-awareness) trong FlashAttention.

@@ -63,6 +63,6 @@ Chỉ bằng cách đổi cấu trúc mã hóa tập hợp từ Bloom filter san
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters | Algorithms You Should Know #2 | Real-world Examples</a> — ByteByteGo, tiếng Anh. Giới thiệu tập xấp xỉ qua Bloom filter — trả lời câu hỏi thuộc tập với sai số một phía.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters &#124; Algorithms You Should Know #2 &#124; Real-world Examples</a> — ByteByteGo, tiếng Anh. Giới thiệu tập xấp xỉ qua Bloom filter — trả lời câu hỏi thuộc tập với sai số một phía.
 - <a href="https://www.youtube.com/watch?v=kfFacplFY4Y">What Are Bloom Filters?</a> — Spanning Tree, tiếng Anh. Giải thích cách mảng bit và hàm băm mã hóa một tập lớn trong bộ nhớ nhỏ.
 - <a href="https://www.youtube.com/watch?v=mPxslXpg8wA">Advanced Data Structures: Count-Min Sketches</a> — Niema Moshiri, tiếng Anh. Giới thiệu Count-Min Sketch, thuộc cùng nhóm cấu trúc dữ liệu nén tập hợp và đa tập.

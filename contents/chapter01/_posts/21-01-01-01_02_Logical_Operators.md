@@ -1023,7 +1023,7 @@ Nhập một câu để kiểm tra xem nó có phải mệnh đề không, rồi
 
 ## Xem thêm / Video gợi ý
 
-- <a href="https://www.youtube.com/watch?v=FMc7pZbvWKA">Logical Equivalences | Prepositional Logic | Discrete Mathematics</a> — NotesForMsc (Truth table proof + laws)
+- <a href="https://www.youtube.com/watch?v=FMc7pZbvWKA">Logical Equivalences &#124; Prepositional Logic &#124; Discrete Mathematics</a> — NotesForMsc (Truth table proof + laws)
 - [Discrete Math Full Course — Logic & Proofs](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS) — Trefor Bazett (Complete semester playlist)
 
 
@@ -1040,5 +1040,5 @@ Trong bài tiếp theo, chúng ta sẽ dùng **bảng chân trị** để liệt
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=p78HgbsYw2M">001B TOÁN RỜI RẠC Logic mệnh đề Thế nào là mệnh đề Phép toán mệnh đề</a> — Đỗ Văn Đức - ĐH GTVT, tiếng Việt. Minh họa các phép toán mệnh đề qua ví dụ tiếng Việt.
-- <a href="https://www.youtube.com/watch?v=7mulE-zramc">Intro to Truth Tables |  Negation, Conjunction, and Disjunction</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày phủ định, hội và tuyển trên bảng chân trị, khớp với các phép toán cơ bản của bài.
+- <a href="https://www.youtube.com/watch?v=7mulE-zramc">Intro to Truth Tables &#124;  Negation, Conjunction, and Disjunction</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày phủ định, hội và tuyển trên bảng chân trị, khớp với các phép toán cơ bản của bài.
 - <a href="https://www.youtube.com/watch?v=xag9TEAORK4">CONDITIONALS - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giải thích phép kéo theo — phép toán thường bị hiểu nhầm khi chuyển từ câu điều kiện tự nhiên.

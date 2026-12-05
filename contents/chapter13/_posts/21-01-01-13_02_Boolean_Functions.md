@@ -419,6 +419,6 @@ Kết quả gồm các hàng có $$x=0$$ cùng với tổ hợp $$(1,0,1)$$, t�
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=xnLBbOYYnHM">Sum of Products (Part 1) | SOP Form</a> — Neso Academy, tiếng Anh. Giới thiệu dạng tổng các tích (SOP).
-- <a href="https://www.youtube.com/watch?v=nXsiLPJfDZ4">Product of Sums (Part 1) | POS Form</a> — Neso Academy, tiếng Anh. Trình bày dạng tích các tổng (POS) và maxterm.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=xnLBbOYYnHM">Sum of Products (Part 1) &#124; SOP Form</a> — Neso Academy, tiếng Anh. Giới thiệu dạng tổng các tích (SOP).
+- <a href="https://www.youtube.com/watch?v=nXsiLPJfDZ4">Product of Sums (Part 1) &#124; POS Form</a> — Neso Academy, tiếng Anh. Trình bày dạng tích các tổng (POS) và maxterm.
 - <a href="https://www.youtube.com/watch?v=d-amzrRVhfE">Minterms, Maxterms, and Canonical Boolean Expressions</a> — EngMicroLectures, tiếng Anh. Cách lập minterm, maxterm và biểu thức chính tắc từ bảng chân trị.

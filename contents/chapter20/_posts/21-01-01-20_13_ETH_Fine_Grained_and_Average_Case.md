@@ -112,5 +112,5 @@ ETH, độ phức tạp mịn và lý thuyết độ khó trung bình mở rộn
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=hNesYirH8gM">Algorithms for NP-Hard Problems (Section 23.5: The Exponential Time Hypothesis)</a> — Tim Roughgarden Lectures, tiếng Anh. Giới thiệu giả thuyết thời gian mũ (ETH) đúng trọng tâm bài học.
-- <a href="https://www.youtube.com/watch?v=dVQrj52JhyA">Exponential Time Hypotheses: ETH and SETH || @ CMU || Lecture 26d of CS Theory Toolkit</a> — Ryan O&#x27;Donnell, tiếng Anh. Trình bày chi tiết về ETH và SETH cho phần độ phức tạp mịn.
+- <a href="https://www.youtube.com/watch?v=dVQrj52JhyA">Exponential Time Hypotheses: ETH and SETH &#124;&#124; @ CMU &#124;&#124; Lecture 26d of CS Theory Toolkit</a> — Ryan O&#x27;Donnell, tiếng Anh. Trình bày chi tiết về ETH và SETH cho phần độ phức tạp mịn.
 - <a href="https://www.youtube.com/watch?v=XV6f7XYUMg8">What Makes P vs. NP So Hard? (P ≠ EXPTIME, Time Hierarchy, Baker-Gill-Solovay)</a> — Undefined Behavior, tiếng Anh. Bối cảnh về các giả thuyết mạnh hơn $$P \neq NP$$.

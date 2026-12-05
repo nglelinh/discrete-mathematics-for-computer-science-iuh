@@ -309,6 +309,6 @@ Trong bài tiếp theo, ta sẽ định nghĩa **đường đi**, **chu trình**
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=5hPfm_uqXmw">6.1 Graph Representation in Data Structure(Graph Theory)|Adjacency Matrix and Adjacency List</a> — Jenny&#x27;s Lectures CS IT, tiếng Anh. Giới thiệu ma trận kề và danh sách kề.
-- <a href="https://www.youtube.com/watch?v=7AhHGp7EzZ8">Graph Representation with an Adjacency Matrix | Graph Theory, Adjaceny Matrices</a> — Wrath of Math, tiếng Anh. Minh họa cách lập ma trận kề từ một đồ thị cho trước.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=5hPfm_uqXmw">6.1 Graph Representation in Data Structure(Graph Theory)&#124;Adjacency Matrix and Adjacency List</a> — Jenny&#x27;s Lectures CS IT, tiếng Anh. Giới thiệu ma trận kề và danh sách kề.
+- <a href="https://www.youtube.com/watch?v=7AhHGp7EzZ8">Graph Representation with an Adjacency Matrix &#124; Graph Theory, Adjaceny Matrices</a> — Wrath of Math, tiếng Anh. Minh họa cách lập ma trận kề từ một đồ thị cho trước.
 - <a href="https://www.youtube.com/watch?v=ze-poffnS1E">Adjacency Matrix versus Adjacency List</a> — Professor Kevin Wortman, tiếng Anh. So sánh khi nào nên dùng ma trận kề và khi nào nên dùng danh sách kề.

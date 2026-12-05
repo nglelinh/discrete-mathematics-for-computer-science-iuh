@@ -240,5 +240,5 @@ Trong bài tiếp theo, ta sẽ tìm hiểu các thuật toán **duyệt cây**:
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=zEQZpTizgLo">[Discrete Mathematics] Trees</a> — TrevTutor, tiếng Anh. Giới thiệu khái niệm cây trong toán rời rạc: liên thông và không chu trình.
-- <a href="https://www.youtube.com/watch?v=tVuEZakQxhQ">Intro to Tree Graphs | Trees in Graph Theory, Equivalent Definitions</a> — Wrath of Math, tiếng Anh. Các định nghĩa tương đương của cây.
-- <a href="https://www.youtube.com/watch?v=1XC3p2zBK34">Introduction to tree algorithms | Graph Theory</a> — WilliamFiset, tiếng Anh. Nhìn cây như một lớp đồ thị đặc biệt và chuyển tiếp sang thuật toán trên cây.
+- <a href="https://www.youtube.com/watch?v=tVuEZakQxhQ">Intro to Tree Graphs &#124; Trees in Graph Theory, Equivalent Definitions</a> — Wrath of Math, tiếng Anh. Các định nghĩa tương đương của cây.
+- <a href="https://www.youtube.com/watch?v=1XC3p2zBK34">Introduction to tree algorithms &#124; Graph Theory</a> — WilliamFiset, tiếng Anh. Nhìn cây như một lớp đồ thị đặc biệt và chuyển tiếp sang thuật toán trên cây.

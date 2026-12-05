@@ -229,4 +229,4 @@ Có thể chia thành 3 lớp tương đương hợp lệ đôi một rời nhau
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=76v3gRns28U">Basics of Relational Algebra</a> — Neso Academy, tiếng Anh. Giới thiệu mô hình quan hệ trong cơ sở dữ liệu.
 - <a href="https://www.youtube.com/watch?v=z9IceBT2_ws">Relational Algebra Explained: The Foundation of Databases! 🗄️</a> — CodeLucky, tiếng Anh. Các phép toán trên bảng, tương ứng phần ứng dụng cơ sở dữ liệu của bài học.
-- <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory | Definitions &amp; Ex: 7 Bridges of Konigsberg</a> — Dr. Trefor Bazett, tiếng Anh. Đồ thị như biểu diễn quan hệ cặp, liên hệ trực tiếp với mô hình mạng xã hội.
+- <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory &#124; Definitions &amp; Ex: 7 Bridges of Konigsberg</a> — Dr. Trefor Bazett, tiếng Anh. Đồ thị như biểu diễn quan hệ cặp, liên hệ trực tiếp với mô hình mạng xã hội.

@@ -53,5 +53,5 @@ AlphaDev tối ưu **hằng số** cho kích thước cố định ($$n=3,4,5$$)
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=Gnx6EgpW6kY">AlphaDev | Daniel Mankowitz and Andrea Michi</a> — ICARL, tiếng Anh. Phần trình bày của hai tác giả Daniel Mankowitz và Andrea Michi về AlphaDev.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=Gnx6EgpW6kY">AlphaDev &#124; Daniel Mankowitz and Andrea Michi</a> — ICARL, tiếng Anh. Phần trình bày của hai tác giả Daniel Mankowitz và Andrea Michi về AlphaDev.
 - <a href="https://www.youtube.com/watch?v=__vX2sjlpXU">Big-O notation in 5 minutes</a> — Michael Sambol, tiếng Anh. Ôn lại khái niệm Big-O để thấy việc tối ưu hằng số không làm thay đổi bậc tăng trưởng.

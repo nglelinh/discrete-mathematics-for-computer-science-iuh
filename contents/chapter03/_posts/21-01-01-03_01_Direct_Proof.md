@@ -354,7 +354,7 @@ Trong bài tiếp theo, chúng ta sẽ học **chứng minh phản chứng** —
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=YFZzLQN5qOU">DIRECT PROOFS - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giới thiệu cấu trúc chứng minh trực tiếp: xuất phát từ giả thiết rồi suy ra kết luận.
-- <a href="https://www.youtube.com/watch?v=L74bnJWdHDo">How to Prove Math Theorems | 1st Ex: Even + Odd = Odd</a> — Dr. Trefor Bazett, tiếng Anh. Ví dụ chứng minh tổng một số chẵn và một số lẻ là số lẻ, cùng dạng bài số nguyên của mục này.
-- <a href="https://www.youtube.com/watch?v=oqTg3D_jZWo">Step-By-Step Guide to Proofs | Ex: product of two evens is even</a> — Dr. Trefor Bazett, tiếng Anh. Hướng dẫn từng bước chứng minh tích hai số chẵn là số chẵn.
+- <a href="https://www.youtube.com/watch?v=L74bnJWdHDo">How to Prove Math Theorems &#124; 1st Ex: Even + Odd = Odd</a> — Dr. Trefor Bazett, tiếng Anh. Ví dụ chứng minh tổng một số chẵn và một số lẻ là số lẻ, cùng dạng bài số nguyên của mục này.
+- <a href="https://www.youtube.com/watch?v=oqTg3D_jZWo">Step-By-Step Guide to Proofs &#124; Ex: product of two evens is even</a> — Dr. Trefor Bazett, tiếng Anh. Hướng dẫn từng bước chứng minh tích hai số chẵn là số chẵn.
 
 </div>

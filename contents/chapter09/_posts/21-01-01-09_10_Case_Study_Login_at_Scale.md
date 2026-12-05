@@ -436,6 +436,6 @@ Sau Chương 9, **Chương 10: Quan hệ truy hồi** sẽ cung cấp công cụ
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=fYjiS2ogcoE">Little&#x27;s Law Explained | L = λ × W | Queueing Theory &amp; System Design</a> — Industry Ready Coder, tiếng Anh. Ôn lại định luật Little cho sự cố connection pool trong tình huống đăng nhập.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=fYjiS2ogcoE">Little&#x27;s Law Explained &#124; L = λ × W &#124; Queueing Theory &amp; System Design</a> — Industry Ready Coder, tiếng Anh. Ôn lại định luật Little cho sự cố connection pool trong tình huống đăng nhập.
 - <a href="https://www.youtube.com/watch?v=MijmeoH9LT4">Characters, Symbols and the Unicode Miracle - Computerphile</a> — Computerphile, tiếng Anh. Nhắc lại Unicode và encoding, gắn với sự cố hiển thị email tiếng Nhật.
 - <a href="https://www.youtube.com/watch?v=lKTsv6iVxV4">Binary: Plusses &amp; Minuses (Why We Use Two&#x27;s Complement) - Computerphile</a> — Computerphile, tiếng Anh. Cơ chế bù hai và tràn số nguyên 32-bit liên quan đến trường `expires_at`.

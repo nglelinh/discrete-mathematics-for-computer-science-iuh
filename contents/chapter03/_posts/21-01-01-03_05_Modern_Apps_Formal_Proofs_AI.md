@@ -56,6 +56,6 @@ Nếu bạn quên kiểm tra $$n = 0$$ hay lỡ dùng biến chưa chứng minh,
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=4NlrfOl0l8U">The AI that solved IMO Geometry Problems | Guest video by @Aleph0</a> — 3Blue1Brown, tiếng Anh. Giới thiệu AlphaGeometry với suy diễn hình học có kiểm chứng, tương ứng hệ thống được nhắc trong bài.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=4NlrfOl0l8U">The AI that solved IMO Geometry Problems &#124; Guest video by @Aleph0</a> — 3Blue1Brown, tiếng Anh. Giới thiệu AlphaGeometry với suy diễn hình học có kiểm chứng, tương ứng hệ thống được nhắc trong bài.
 - <a href="https://www.youtube.com/watch?v=prYaTrZUces">Automated Mathematical Proofs - Computerphile</a> — Computerphile, tiếng Anh. Trình bày việc kiểm tra chứng minh bằng máy tính, gắn với quan điểm chứng minh là dãy bước hợp lệ.
 - <a href="https://www.youtube.com/watch?v=POHVMMG7pqE">10 minute Lean tutorial : proving logical propositions</a> — Xena Project, tiếng Anh. Minh họa cách Lean kiểm tra từng bước logic trong công cụ hỗ trợ chứng minh (proof assistant).

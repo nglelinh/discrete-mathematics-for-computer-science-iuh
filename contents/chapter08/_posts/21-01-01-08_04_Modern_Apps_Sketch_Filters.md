@@ -62,6 +62,6 @@ $$
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters | Algorithms You Should Know #2 | Real-world Examples</a> — ByteByteGo, tiếng Anh. Giới thiệu trực quan bộ lọc Bloom và lý do bộ nhớ bị chặn dưới bởi số phần tử cần phân biệt.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters &#124; Algorithms You Should Know #2 &#124; Real-world Examples</a> — ByteByteGo, tiếng Anh. Giới thiệu trực quan bộ lọc Bloom và lý do bộ nhớ bị chặn dưới bởi số phần tử cần phân biệt.
 - <a href="https://www.youtube.com/watch?v=eV1haPUt0NU">Hyperloglog: Facebook&#x27;s algorithm to count distinct elements</a> — Gaurav Sen, tiếng Anh. Giới thiệu HyperLogLog để đếm lực lượng gần đúng, thuộc cùng họ cấu trúc tóm tắt (sketch) với fuse filter.
 - <a href="https://www.youtube.com/watch?v=B_PexYrEcEw">HyperLogLog Hit Counter - Computerphile</a> — Computerphile, tiếng Anh. Minh họa ngắn gọn về HyperLogLog, làm rõ vì sao không cần lưu riêng từng khóa.

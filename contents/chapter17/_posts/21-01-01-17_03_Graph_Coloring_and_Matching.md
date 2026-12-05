@@ -242,6 +242,6 @@ Từ Chương 18 trở đi, ta sẽ chuyển sang **mô hình tính toán**: ô-
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=3VeQhNF5-rE">Vertex Colorings and the Chromatic Number of Graphs | Graph Theory</a> — Wrath of Math, tiếng Anh. Giới thiệu về tô màu đỉnh và sắc số của đồ thị.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=3VeQhNF5-rE">Vertex Colorings and the Chromatic Number of Graphs &#124; Graph Theory</a> — Wrath of Math, tiếng Anh. Giới thiệu về tô màu đỉnh và sắc số của đồ thị.
 - <a href="https://www.youtube.com/watch?v=J7g5HMZgKMU">[Discrete Mathematics] Graph Coloring and Chromatic Polynomials</a> — TrevTutor, tiếng Anh. Tô màu đồ thị và đa thức sắc, bám sát nửa đầu bài học.
 - <a href="https://www.youtube.com/watch?v=HZLKDC9OSaQ">2.11.7 Bipartite Matching</a> — MIT OpenCourseWare, tiếng Anh. Ghép cặp trên đồ thị hai phía, tương ứng với phần matching của bài.

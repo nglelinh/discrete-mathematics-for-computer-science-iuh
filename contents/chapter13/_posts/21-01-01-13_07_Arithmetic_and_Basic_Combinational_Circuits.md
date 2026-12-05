@@ -634,4 +634,4 @@ Các khối tổ hợp này tạo nên phần lõi số học cơ bản dựa tr
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=wvJc9CZcvBc">Learn how computers add numbers and build a 4 bit adder circuit</a> — Ben Eater, tiếng Anh. Minh họa phép cộng nhị phân và lắp dựng mạch cộng 4 bit thực tế.
 - <a href="https://www.youtube.com/watch?v=aLUY-s7LSns">Half Adder</a> — Neso Academy, tiếng Anh. Xây dựng half adder từ bảng chân trị.
-- <a href="https://www.youtube.com/watch?v=FKvnmxte98A">Introduction to Multiplexers | MUX Basic</a> — Neso Academy, tiếng Anh. Giới thiệu nguyên lý bộ chọn kênh (MUX).
+- <a href="https://www.youtube.com/watch?v=FKvnmxte98A">Introduction to Multiplexers &#124; MUX Basic</a> — Neso Academy, tiếng Anh. Giới thiệu nguyên lý bộ chọn kênh (MUX).

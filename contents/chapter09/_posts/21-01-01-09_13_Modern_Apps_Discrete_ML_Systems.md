@@ -50,5 +50,5 @@ $$\text{Bloom: } 1{,}44\log_2(1/\varepsilon) \;\xrightarrow{\text{Binary Fuse (2
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=0Ud4u7c0_EE">AI Weather Forecasting: What GraphCast Actually Proved (and Didn&#x27;t)</a> — Synaptorix, tiếng Anh. Phân tích những gì GraphCast chứng minh được khi dự báo thời tiết trên đồ thị lưới.
-- <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters | Algorithms You Should Know #2 | Real-world Examples</a> — ByteByteGo, tiếng Anh. Trình bày bộ lọc tập xấp xỉ, cùng họ cấu trúc dữ liệu với binary fuse filter.
+- <a href="https://www.youtube.com/watch?v=V3pzxngeLqw">Bloom Filters &#124; Algorithms You Should Know #2 &#124; Real-world Examples</a> — ByteByteGo, tiếng Anh. Trình bày bộ lọc tập xấp xỉ, cùng họ cấu trúc dữ liệu với binary fuse filter.
 - <a href="https://www.youtube.com/watch?v=YUqR-8rZ_gQ">Lecture 10-3 CDCL (Lecture 5 in CS433)</a> — Automated Reasoning, tiếng Anh. Giới thiệu thuật toán CDCL trên dạng chuẩn hội (CNF), cùng họ bộ giải với Kissat tại SAT Competition.

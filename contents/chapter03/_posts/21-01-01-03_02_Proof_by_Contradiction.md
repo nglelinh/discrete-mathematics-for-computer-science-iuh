@@ -552,5 +552,5 @@ Trong bài tiếp theo, chúng ta sẽ học **quy nạp toán học** — phư�
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=sRDwsfNDXak">PROOF by CONTRADICTION - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Giới thiệu cách giả sử phủ định rồi dẫn tới mâu thuẫn.
-- <a href="https://www.youtube.com/watch?v=huGWXh4l1M0">Proof by Contradiction | Method &amp; First Example</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày khuôn mẫu chứng minh phản chứng và ví dụ mở đầu.
+- <a href="https://www.youtube.com/watch?v=huGWXh4l1M0">Proof by Contradiction &#124; Method &amp; First Example</a> — Dr. Trefor Bazett, tiếng Anh. Trình bày khuôn mẫu chứng minh phản chứng và ví dụ mở đầu.
 - <a href="https://www.youtube.com/watch?v=inUkhh8-h-I">Proof: There are infinitely many primes numbers</a> — Dr. Trefor Bazett, tiếng Anh. Chứng minh có vô hạn số nguyên tố, mẫu phản chứng kinh điển.

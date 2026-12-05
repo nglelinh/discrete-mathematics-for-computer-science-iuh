@@ -459,4 +459,4 @@ Trong các chương tiếp theo, chúng ta sẽ tiếp tục áp dụng cách ti
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=76v3gRns28U">Basics of Relational Algebra</a> — Neso Academy, tiếng Anh. Giới thiệu đại số quan hệ — cơ sở lý thuyết của `SELECT` và các điều kiện lọc.
 - <a href="https://www.youtube.com/watch?v=gyoqX0W-NH4">PREDICATE LOGIC and QUANTIFIER NEGATION - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Củng cố kiến thức vị từ và lượng từ đứng sau `assert` và `WHERE EXISTS`.
-- <a href="https://www.youtube.com/watch?v=lCcBxgFWEG4">Relational Algebra Operations Explained | SQL for Beginners</a> — CodeLucky, tiếng Anh. Giải thích các phép chọn, chiếu, kết nối tương ứng với điều kiện trên bảng dữ liệu.
+- <a href="https://www.youtube.com/watch?v=lCcBxgFWEG4">Relational Algebra Operations Explained &#124; SQL for Beginners</a> — CodeLucky, tiếng Anh. Giải thích các phép chọn, chiếu, kết nối tương ứng với điều kiện trên bảng dữ liệu.

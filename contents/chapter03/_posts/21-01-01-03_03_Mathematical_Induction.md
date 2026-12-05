@@ -901,7 +901,7 @@ Trong chương tiếp theo, chúng ta sẽ chuyển sang **lý thuyết tập h�
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=Y58qpGu_N1U">M03 - Bài 3- Quy nạp toán học | Nguyễn Hữu Hoàng Tùng Official</a> — Nguyễn Hữu Hoàng Tùng Official, tiếng Việt. Giới thiệu quy nạp toán học bằng tiếng Việt với bước cơ sở và bước quy nạp.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=Y58qpGu_N1U">M03 - Bài 3- Quy nạp toán học &#124; Nguyễn Hữu Hoàng Tùng Official</a> — Nguyễn Hữu Hoàng Tùng Official, tiếng Việt. Giới thiệu quy nạp toán học bằng tiếng Việt với bước cơ sở và bước quy nạp.
 - <a href="https://www.youtube.com/watch?v=Tm2PJPvAULs">MATHEMATICAL INDUCTION - DISCRETE MATHEMATICS</a> — TrevTutor, tiếng Anh. Khuôn mẫu chứng minh quy nạp trên dãy và tổng.
 - <a href="https://www.youtube.com/watch?v=GdM_iA1Zek4">Intro to Mathematical Induction</a> — Dr. Trefor Bazett, tiếng Anh. Một bài chứng minh quy nạp đầy đủ từ giả thiết $$P(k)$$ sang $$P(k+1)$$.
 

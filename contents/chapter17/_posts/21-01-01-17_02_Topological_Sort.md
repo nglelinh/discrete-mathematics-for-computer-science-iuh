@@ -243,5 +243,5 @@ Bài tùy chọn tiếp theo sẽ giới thiệu bài toán **tô màu đồ th�
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=GYmq98CVm2c">Topological sort in 5 minutes - Inside code</a> — Inside code, tiếng Anh. Giới thiệu nhanh khái niệm và cách thực hiện sắp xếp topo trên DAG.
-- <a href="https://www.youtube.com/watch?v=eL-KzMXSXXI">Topological Sort Algorithm | Graph Theory</a> — WilliamFiset, tiếng Anh. Trình bày sắp xếp topo bằng DFS và thứ tự kết thúc.
-- <a href="https://www.youtube.com/watch?v=cIBFEhD77b4">Topological Sort | Kahn&#x27;s Algorithm | Graph Theory</a> — WilliamFiset, tiếng Anh. Trình bày thuật toán Kahn theo bậc vào, cách tiếp cận thứ hai của bài.
+- <a href="https://www.youtube.com/watch?v=eL-KzMXSXXI">Topological Sort Algorithm &#124; Graph Theory</a> — WilliamFiset, tiếng Anh. Trình bày sắp xếp topo bằng DFS và thứ tự kết thúc.
+- <a href="https://www.youtube.com/watch?v=cIBFEhD77b4">Topological Sort &#124; Kahn&#x27;s Algorithm &#124; Graph Theory</a> — WilliamFiset, tiếng Anh. Trình bày thuật toán Kahn theo bậc vào, cách tiếp cận thứ hai của bài.

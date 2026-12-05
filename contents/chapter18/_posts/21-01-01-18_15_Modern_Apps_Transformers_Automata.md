@@ -50,6 +50,6 @@ Xét ngôn ngữ `PARITY` gồm các chuỗi nhị phân có **số bit `1` là 
 
 ## Video tham khảo
 
-- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformers, the tech behind LLMs | Deep Learning Chapter 5</a> — 3Blue1Brown, tiếng Anh. Giới thiệu kiến trúc transformer — mô hình được đối chiếu với ô-tô-mát trong bài.
+- **Nên xem trước:** <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformers, the tech behind LLMs &#124; Deep Learning Chapter 5</a> — 3Blue1Brown, tiếng Anh. Giới thiệu kiến trúc transformer — mô hình được đối chiếu với ô-tô-mát trong bài.
 - <a href="https://www.youtube.com/watch?v=Qa6csfkK7_I">Finite State Machine (Finite Automata)</a> — Neso Academy, tiếng Anh. Ôn lại DFA, lớp máy hữu hạn nằm trong bản đồ của bài khảo sát.
 - <a href="https://www.youtube.com/watch?v=224plb3bCog">Chomsky Hierarchy - Computerphile</a> — Computerphile, tiếng Anh. Phân cấp Chomsky — hệ quy chiếu ngôn ngữ dùng để đánh giá sức mạnh của transformer.
