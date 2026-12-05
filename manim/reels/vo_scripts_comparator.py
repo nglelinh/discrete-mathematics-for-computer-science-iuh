@@ -12,23 +12,23 @@ BEATS = [
     (0.60, "title",
      "Xin chào. Hôm nay mình xem bộ so sánh một bit, tiếng Anh gọi là comparator. "
      "Hai công tắc A, B, ba đèn: EQ bằng nhau, GT là A lớn hơn, LT là A nhỏ hơn."),
-    (7.35, "sim",
+    (23.82, "sim",
      "A và B vào cổng XOR, rồi đảo, cho ra EQ. "
      "B đi qua cổng đảo thành B', AND với A cho ra GT. "
      "A đảo thành A', AND với B cho ra LT. Mình thử cả bốn cặp bit."),
-    (16.20, "ex_00",
+    (38.73, "ex_00",
      "A bằng 0, B bằng 0: hai bit bằng nhau. "
      "A XOR B bằng 0, đảo lại đèn EQ sáng. GT và LT tắt."),
-    (51.45, "ex_01",
+    (73.98, "ex_01",
      "A bằng 0, B bằng 1: A nhỏ hơn B. "
      "LT bằng A' nhân B, bằng 1. EQ và GT tắt."),
-    (86.70, "ex_10",
+    (109.23, "ex_10",
      "A bằng 1, B bằng 0: A lớn hơn B. "
      "GT bằng A nhân B', bằng 1. Một lớn hơn không."),
-    (121.95, "ex_11",
+    (144.48, "ex_11",
      "A bằng 1, B bằng 1: lại bằng nhau, đèn EQ sáng. "
      "Đúng một trong ba đèn sáng ở mọi trường hợp."),
-    (159.25, "recap",
+    (181.78, "recap",
      "Tóm lại: EQ bằng đảo của A XOR B, GT bằng A nhân B', LT bằng A' nhân B. "
      "Đúng một trong ba ngõ bằng 1. Mạch tổ hợp, không giữ trạng thái. "
      "Số n bit thì so từ bit cao nhất trở xuống: bit đầu tiên khác nhau quyết định lớn hơn hay nhỏ hơn."),
