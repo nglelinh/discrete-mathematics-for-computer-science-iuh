@@ -917,3 +917,5 @@
     grid-template-columns: 2.75rem 1fr;
   }
 }
+html[lang="en"] .textbook-lesson figcaption::before { content: "Figure " counter(tb-figure) ": "; }
+html[lang="en"] .textbook-figure-caption::before { content: "Figure "; }

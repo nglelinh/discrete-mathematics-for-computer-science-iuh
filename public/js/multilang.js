@@ -147,13 +147,13 @@
         const languageLinks = document.querySelectorAll('.language-switch');
         
         languageLinks.forEach(link => {
-            // Add ARIA labels
-            const currentLang = getCurrentLanguage();
-            const targetLang = currentLang === 'en' ? 'vi' : 'en';
-            const langName = targetLang === 'vi' ? 'Vietnamese' : 'English';
-            
-            link.setAttribute('aria-label', `Switch to ${langName}`);
-            link.setAttribute('title', `Switch to ${langName}`);
+            // The flag links carry their own title / aria-label ("Tiếng Việt", "English")
+            if (!link.getAttribute('aria-label')) {
+                const currentLang = getCurrentLanguage();
+                const langName = currentLang === 'en' ? 'Tiếng Việt' : 'English';
+                link.setAttribute('aria-label', langName);
+                link.setAttribute('title', langName);
+            }
             
             // Add keyboard support
             link.setAttribute('tabindex', '0');
@@ -170,6 +170,7 @@
     function init() {
         updateLanguageAttributes();
         initLanguageSwitch();
+        initKeyboardNavigation();
         enhanceAccessibility();
         storeLanguagePreference();
         loadLanguagePreference();
