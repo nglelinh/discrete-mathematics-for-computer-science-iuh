@@ -57,3 +57,5 @@ explainers/node_modules/
 # Manim build output
 __pycache__/
 manim/**/media/
+.dev.vars
+.wrangler/
