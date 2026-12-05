@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Quy trình Kiểm chứng Hình thức với Bộ giải SMT](/discrete-mathematics-self-learning/img/course/smt_verification_pipeline.svg)
+![Quy trình Kiểm chứng Hình thức với Bộ giải SMT]({{ site.baseurl }}/img/course/smt_verification_pipeline.svg)
 
 Logic vị từ bổ sung cấu trúc bên trong mỗi mệnh đề thông qua vị từ, miền xác định và các lượng từ $$\forall$$, $$\exists$$. **SMT** (Satisfiability Modulo Theories) là dạng ứng dụng công nghiệp của cùng ý tưởng đó: giải SAT trên phần khung Boolean kết hợp với các bộ giải chuyên biệt cho số nguyên, bit-vector, mảng và hàm không diễn giải.
 

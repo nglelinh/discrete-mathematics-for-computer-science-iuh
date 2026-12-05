@@ -99,7 +99,7 @@ Dãy Fibonacci là một ví dụ tiêu biểu của quan hệ truy hồi **tuy�
 
 **Các số hạng đầu của dãy**: $$1, 1, 2, 3, 5, 8, 13, 21, 34, 55, \dots$$
 
-![Xoắn ốc Fibonacci](/discrete-mathematics-self-learning/img/course/Fibonacci_spiral.svg)
+![Xoắn ốc Fibonacci]({{ site.baseurl }}/img/course/Fibonacci_spiral.svg)
 
 <p class="textbook-figure-caption" data-figure="10.1">Dãy Fibonacci xuất hiện trong tự nhiên — tỷ lệ vàng và đường xoắn ốc là hệ quả trực tiếp của quan hệ truy hồi $$F_n = F_{n-1} + F_{n-2}$$.</p>
 
@@ -123,7 +123,7 @@ Trò chơi Tháp Hà Nội (Tower of Hanoi) gồm ba cọc và $$n$$ đĩa có k
 - **Điều kiện đầu**: $$H_1 = 1$$
 - **Các số hạng đầu**: $$1, 3, 7, 15, 31, 63, \dots$$
 
-![Tháp Hà Nội — bài toán đệ quy kinh điển](/discrete-mathematics-self-learning/img/course/Tower_of_Hanoi.gif)
+![Tháp Hà Nội — bài toán đệ quy kinh điển]({{ site.baseurl }}/img/course/Tower_of_Hanoi.gif)
 
 <p class="textbook-figure-caption" data-figure="10.2">Tháp Hà Nội — mỗi bước giải bài toán kích thước $$n$$ đều quy về bài toán kích thước $$n-1$$, tạo nên một mô hình kinh điển cho quan hệ truy hồi.</p>
 
@@ -167,7 +167,7 @@ Một quan hệ truy hồi được gọi là **tuyến tính** nếu vế phả
 - $$H_n = 2H_{n-1} + 1$$ là quan hệ **tuyến tính không thuần nhất** bậc 1.
 - $$a_n = a_{n-1} \cdot a_{n-2}$$ là quan hệ **phi tuyến** bậc 2.
 
-![Dãy truy hồi tuyến tính hệ số hằng](/discrete-mathematics-self-learning/img/course/Constant-recursive-sequences.svg)
+![Dãy truy hồi tuyến tính hệ số hằng]({{ site.baseurl }}/img/course/Constant-recursive-sequences.svg)
 
 <p class="textbook-figure-caption" data-figure="10.3">Phân loại quan hệ truy hồi theo tính tuyến tính và tính thuần nhất giúp lựa chọn đúng phương pháp tìm nghiệm.</p>
 </div>
@@ -243,7 +243,7 @@ $$a_n = a_{n-1} + a_{n-2}$$
 Dãy số thu được là $$1, 2, 3, 5, 8, 13, \dots$$ — mang đúng quy luật truy hồi của dãy Fibonacci nhưng có điều kiện đầu dịch đi một chỉ số.
 </div>
 
-![Dãy hình học — tăng trưởng theo tỷ lệ](/discrete-mathematics-self-learning/img/course/Geometric_sequence.svg)
+![Dãy hình học — tăng trưởng theo tỷ lệ]({{ site.baseurl }}/img/course/Geometric_sequence.svg)
 
 <p class="textbook-figure-caption" data-figure="10.4">Các bài toán tăng trưởng theo tỷ lệ phần trăm như lãi kép hay tăng trưởng dân số thường dẫn về cấp số nhân $$a_n = r \cdot a_{n-1}$$.</p>
 
@@ -391,7 +391,7 @@ Thời gian chạy của hầu hết các thuật toán đệ quy đều đượ
 - **Tìm kiếm nhị phân (Binary Search)**: $$T(n) = T(n/2) + 1$$
 - **Tính Fibonacci bằng đệ quy trực tiếp**: $$T(n) = T(n-1) + T(n-2) + 1$$
 
-![Dãy số học — tổng tích lũy](/discrete-mathematics-self-learning/img/course/Arithmetic_progression.svg)
+![Dãy số học — tổng tích lũy]({{ site.baseurl }}/img/course/Arithmetic_progression.svg)
 
 <p class="textbook-figure-caption" data-figure="10.5">Quan hệ truy hồi không thuần nhất với $$f(n)$$ là đa thức thường sinh ra cấp số cộng hoặc các tổng tích lũy có công thức đóng gọn gàng.</p>
 

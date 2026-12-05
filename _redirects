@@ -1,0 +1,4 @@
+# Cloudflare Pages static redirects (served by the CDN, no Pages Function runs).
+# Old GitHub Pages address https://nglelinh.github.io/discrete-mathematics-self-learning/ -> same page at the domain root.
+/discrete-mathematics-self-learning/*  /:splat  301
+/discrete-mathematics-self-learning  /  301

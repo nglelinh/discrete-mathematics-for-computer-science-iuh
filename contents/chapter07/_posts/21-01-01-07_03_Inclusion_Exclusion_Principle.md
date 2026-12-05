@@ -71,7 +71,7 @@ $$
 </div>
 **Chứng minh**: Khi cộng $$\lvert A \rvert + \lvert B \rvert$$, mỗi phần tử chỉ thuộc $$A$$ hoặc chỉ thuộc $$B$$ được đếm đúng một lần. Ngược lại, mỗi phần tử thuộc $$A \cap B$$ bị đếm hai lần: một lần trong $$\lvert A \rvert$$ và một lần trong $$\lvert B \rvert$$. Để mỗi phần tử trong hợp chỉ được đếm đúng một lần, ta trừ đi $$\lvert A \cap B \rvert$$.
 
-![Phép hợp hai tập — nguyên lý bù trừ](/discrete-mathematics-self-learning/img/course/Venn_A_union_B.svg)
+![Phép hợp hai tập — nguyên lý bù trừ](/img/course/Venn_A_union_B.svg)
 
 <p class="textbook-figure-caption" data-figure="7.11">$\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ — trừ phần giao để tránh đếm trùng.</p>
 <div class="content-box example-box textbook-block" markdown="1">
@@ -105,7 +105,7 @@ $${% endraw %}
 </div>
 **Vì sao phải cộng lại phần giao ba?** Một phần tử thuộc cả ba tập được cộng $$3$$ lần ở các tập đơn rồi bị trừ $$3$$ lần ở các giao đôi, nên tổng số lần đếm tạm thời bằng $$0$$. Do đó, ta phải cộng lại phần giao ba một lần để phần tử đó được tính đúng một lần.
 
-![Nguyên lý bù trừ — ba tập hợp](/discrete-mathematics-self-learning/img/course/Inclusion-exclusion-3sets.svg)
+![Nguyên lý bù trừ — ba tập hợp](/img/course/Inclusion-exclusion-3sets.svg)
 
 <p class="textbook-figure-caption" data-figure="7.12">Công thức bù trừ cho ba tập — cộng các tập đơn, trừ các giao đôi, rồi cộng lại giao ba.</p>
 <div class="interactive-tool" data-demo="inclusion-exclusion-toggle" markdown="1">
@@ -158,7 +158,7 @@ $$
 </div>
 Suy ra tổng đan dấu bỏ đi hạng tử $$\binom{r}{0} = 1$$ có giá trị đúng bằng $$1$$. Như vậy, mọi phần tử thuộc hợp đều được đếm đúng một lần.
 
-![Phép giao hai tập](/discrete-mathematics-self-learning/img/course/Venn_A_intersect_B.svg)
+![Phép giao hai tập](/img/course/Venn_A_intersect_B.svg)
 
 <p class="textbook-figure-caption" data-figure="7.13">Mỗi phần giao $\lvert A_i \cap A_j \rvert$ trong công thức tổng quát đại diện cho phần bị đếm trùng.</p>
 ## Dạng bù: đếm phần tử không vi phạm điều kiện nào
@@ -198,10 +198,10 @@ $$
 </div>
 Số phần tử bị loại là $$50+33+20-16-10-6+3=74$$. Do đó số các số hợp lệ là $$100-74=26$$.
 
-![Biểu đồ Venn ba tập](/discrete-mathematics-self-learning/img/course/Venn3.svg)
+![Biểu đồ Venn ba tập](/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="7.14">Dạng bù đếm các số không chia hết cho 2, 3 hoặc 5 bằng cách loại bỏ phần vi phạm ít nhất một điều kiện.</p>
-![Birthday paradox — va chạm sớm hơn trực giác](/discrete-mathematics-self-learning/img/course/Birthdaymatch.svg)
+![Birthday paradox — va chạm sớm hơn trực giác](/img/course/Birthdaymatch.svg)
 
 <p class="textbook-figure-caption" data-figure="7.15">Nguyên lý bù trừ cũng xuất hiện khi tính xác suất hợp của nhiều biến cố, tương tự trong nghịch lý sinh nhật.</p>
 </div>

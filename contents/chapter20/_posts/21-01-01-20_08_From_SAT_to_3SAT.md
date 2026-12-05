@@ -27,7 +27,7 @@ Phần lớn các phép chứng minh NP-complete trên đồ thị đều xuất
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sat3.mp4"></video>
 </div>
 
-![Quy giản Đa thức từ SAT tổng quát về 3-SAT](/discrete-mathematics-self-learning/img/course/sat_to_3sat_reduction.svg)
+![Quy giản Đa thức từ SAT tổng quát về 3-SAT]({{ site.baseurl }}/img/course/sat_to_3sat_reduction.svg)
 
 1. **Tính bảo toàn khả thỏa (Equisatisfiability) vs. Tương đương logic**:
    Khi thêm biến phụ $$y_1, y_2, \dots$$ để bẻ gãy mệnh đề dài, công thức mới $$\varphi'$$ **không** tương đương logic với $$\varphi$$ (vì có thêm biến mới), nhưng luôn **đồng khả thỏa**: $$\varphi$$ có nghiệm $$\iff \varphi'$$ có nghiệm!

@@ -21,7 +21,7 @@ excerpt: "Đồng dư a ≡ b (mod n), phép toán modulo, phương trình đồ
 
 Ở bài trước, ta đã làm quen với định lý chia, ước chung lớn nhất và thuật toán Euclid. **Số học modulo** tập trung vào phần dư khi chia cho một số nguyên dương cố định gọi là *modulus* $$n$$. Đây là công cụ cốt lõi trong hệ mật RSA, hàm băm, bộ sinh số giả ngẫu nhiên và nhiều thuật toán bảo mật.
 
-![Đồng dư modulo](/discrete-mathematics-self-learning/img/course/Number_congruence_clock.svg)
+![Đồng dư modulo]({{ site.baseurl }}/img/course/Number_congruence_clock.svg)
 
 <p class="textbook-figure-caption" data-figure="15.4">Đồng dư modulo $$n$$: hai số có cùng số dư khi chia cho $$n$$ — hình ảnh “đồng hồ số học”.</p>
 
@@ -96,9 +96,9 @@ $$
 
 ## Đồng dư
 
-![Minh họa số học đồng dư modulo](/discrete-mathematics-self-learning/img/course/modular_arithmetic.svg)
+![Minh họa số học đồng dư modulo]({{ site.baseurl }}/img/course/modular_arithmetic.svg)
 
-![Chân dung Carl Friedrich Gauss](/discrete-mathematics-self-learning/img/course/Carl_Friedrich_Gauss.jpg)
+![Chân dung Carl Friedrich Gauss]({{ site.baseurl }}/img/course/Carl_Friedrich_Gauss.jpg)
 
 <div class="textbook-definition" markdown="1">
 

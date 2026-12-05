@@ -31,7 +31,7 @@ Phân tích sau sự cố cho thấy nguyên nhân không phải tấn công m�
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Birthdaymatch.svg"
+  <img src="{{ site.baseurl }}/img/course/Birthdaymatch.svg"
        alt="Đồ thị xác suất không trùng sinh nhật giảm nhanh khi số người trong phòng tăng"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.7a: Va chạm phụ thuộc vào số *cặp* so sánh (~$$n^2$$) chứ không phải số ô còn trống — không gian 32-bit đã rất rủi ro quanh ~77.000 phần tử, còn UUID v4 an toàn trong nhiều thập kỷ (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Birthdaymatch.svg">Guillaume Jacquenot / Wikimedia Commons</a>, CC BY-SA 3.0).</figcaption>
@@ -61,7 +61,7 @@ $$n_{0.5} \approx 1.177 \sqrt{d} \approx 77\,000$$
 
 Nếu một hệ thống tăng thêm 1.000 người dùng mỗi ngày và cấp cho mỗi người một session ID 32-bit ngẫu nhiên, chỉ sau vài tháng hệ thống đã tiến vào vùng rủi ro cao. Trong sự cố của Huy, hệ thống đang có khoảng **45.000** phiên hoạt động — chưa chạm mốc 77.000 nhưng xác suất va chạm đã lên tới khoảng **21%** (vượt xa ngưỡng 1 phần triệu, vốn chỉ nằm quanh **93** phần tử trên không gian 32-bit). Do đó, `DuplicateKeyException` lúc 2 giờ sáng không phải sự cố hiếm gặp mà là hệ quả có thể tính trước bằng toán học.
 
-![Birthday paradox — Tom Archer](/discrete-mathematics-self-learning/img/course/birthday-paradox.png)
+![Birthday paradox — Tom Archer]({{ site.baseurl }}/img/course/birthday-paradox.png)
 
 <p class="textbook-figure-caption" data-figure="9.14">Va chạm không phụ thuộc vào mức độ “lấp đầy” không gian mà phụ thuộc vào số **cặp** so sánh (nguồn: [tomarcher.io](https://tomarcher.io/posts/birthday-paradox/)).</p>
 

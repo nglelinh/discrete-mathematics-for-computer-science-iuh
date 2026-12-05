@@ -60,7 +60,7 @@ Mọi đối tượng trong toán học rời rạc—từ đồ thị, quan h�
 
 > Georg Cantor mô tả tập hợp một cách trực quan: "Một tập hợp là sự kết hợp thành một tổng thể của những đối tượng xác định, phân biệt thuộc trực giác hay tư duy của chúng ta."
 
-![Georg Cantor — cha đẻ lý thuyết tập hợp](/discrete-mathematics-self-learning/img/course/Georg_Cantor_1894.jpg)
+![Georg Cantor — cha đẻ lý thuyết tập hợp]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
 <p class="textbook-figure-caption" data-figure="4.1">Georg Cantor (1845–1918), nhà toán học người Đức, người đặt nền móng cho lý thuyết tập hợp hiện đại.</p>
 ### Ký hiệu cơ bản
@@ -82,7 +82,7 @@ Ta liệt kê tất cả các phần tử bên trong cặp dấu ngoặc nhọn.
 - $$B = \{a, e, i, o, u\}$$ (tập các nguyên âm tiếng Anh)
 - $$C = \{\text{đỏ}, \text{xanh}, \text{vàng}\}$$
 
-![Các phần tử riêng biệt trong một tập hợp](/discrete-mathematics-self-learning/img/course/Venn3.svg)
+![Các phần tử riêng biệt trong một tập hợp]({{ site.baseurl }}/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="4.2">Phương pháp liệt kê — mỗi phần tử trong tập hợp là riêng biệt và được ghi trong cặp dấu ngoặc nhọn.</p>
 </div>
@@ -93,7 +93,7 @@ Ta xác định tập hợp thông qua tính chất đặc trưng của các ph�
 
 **Cú pháp**: `{x | P(x)}` hoặc `{x : P(x)}`, đọc là "tập hợp các $$x$$ sao cho $$P(x)$$ đúng".
 
-![Biểu đồ Venn 3 tập](/discrete-mathematics-self-learning/img/course/Venn3.svg)
+![Biểu đồ Venn 3 tập]({{ site.baseurl }}/img/course/Venn3.svg)
 
 <p class="textbook-figure-caption" data-figure="4.3">Biểu đồ Venn minh họa quan hệ giữa 3 tập hợp cùng các vùng giao (intersection) và hợp (union).</p>
 <div class="textbook-example" markdown="1">
@@ -112,7 +112,7 @@ Ta xác định tập hợp thông qua tính chất đặc trưng của các ph�
 - $$(0, 1) = \{x \in \mathbb{R} \mid 0 < x < 1\}$$
 - $$[0, \infty) = \{x \in \mathbb{R} \mid x \ge 0\}$$
 
-![Ký hiệu khoảng trên trục số thực](/discrete-mathematics-self-learning/img/course/Interval.svg)
+![Ký hiệu khoảng trên trục số thực]({{ site.baseurl }}/img/course/Interval.svg)
 
 <p class="textbook-figure-caption" data-figure="4.4">Minh họa khoảng đóng [a, b], khoảng mở (a, b) và khoảng nửa mở trên trục số thực.</p>
 </div>
@@ -133,10 +133,10 @@ Ta xác định tập hợp thông qua tính chất đặc trưng của các ph�
 - $$A \subseteq A$$ với mọi tập hợp $$A$$.
 - Nếu $$A \subseteq B$$ và $$B \subseteq C$$ thì $$A \subseteq C$$ (tính bắc cầu).
 
-![Biểu đồ Venn: A là tập con của B](/discrete-mathematics-self-learning/img/course/Venn_A_subset_B.svg)
+![Biểu đồ Venn: A là tập con của B]({{ site.baseurl }}/img/course/Venn_A_subset_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.5">Khi A ⊆ B, mọi phần tử của A đều nằm bên trong vùng biểu diễn của B trên biểu đồ Venn.</p>
-![Ký hiệu tập rỗng ∅](/discrete-mathematics-self-learning/img/course/Empty_set.svg)
+![Ký hiệu tập rỗng ∅]({{ site.baseurl }}/img/course/Empty_set.svg)
 
 <p class="textbook-figure-caption" data-figure="4.6">Tập rỗng ∅ — tập hợp không chứa phần tử nào, đồng thời là tập con của mọi tập hợp.</p>
 <div class="content-box example-box textbook-block" markdown="1">
@@ -311,7 +311,7 @@ Với tập $$A = \{a, b, c\}$$ có $$n = 3$$ phần tử, mỗi phần tử có
 
 ## Định lý: Số tập con của một tập hợp hữu hạn
 
-![Sơ đồ tập lũy thừa (power set)](/discrete-mathematics-self-learning/img/course/Powerset.svg)
+![Sơ đồ tập lũy thừa (power set)]({{ site.baseurl }}/img/course/Powerset.svg)
 
 <p class="textbook-figure-caption" data-figure="4.7">Tập lũy thừa P(S) gồm tất cả các tập con của S — nếu |S| = n thì |P(S)| = 2ⁿ.</p>
 <div class="textbook-theorem" markdown="1">
@@ -372,7 +372,7 @@ Trong cách biểu diễn này, tập rỗng $$\emptyset$$ ứng với xâu toà
 
 Trong toán học và khoa học máy tính, các tập số cơ bản lồng nhau theo thứ tự sau:
 
-![Sơ đồ các tập hợp số ℕ, ℤ, ℚ, ℝ, ℂ](/discrete-mathematics-self-learning/img/course/Euler_diagram_of_number_sets.svg)
+![Sơ đồ các tập hợp số ℕ, ℤ, ℚ, ℝ, ℂ]({{ site.baseurl }}/img/course/Euler_diagram_of_number_sets.svg)
 
 <p class="textbook-figure-caption" data-figure="4.8">Quan hệ bao hàm giữa các tập số: số tự nhiên ℕ ⊂ số nguyên ℤ ⊂ số hữu tỷ ℚ ⊂ số thực ℝ ⊂ số phức ℂ.</p>
 ## Xem thêm / Video gợi ý

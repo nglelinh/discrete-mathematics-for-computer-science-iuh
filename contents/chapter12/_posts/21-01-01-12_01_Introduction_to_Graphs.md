@@ -32,7 +32,7 @@ Năm 1736, cư dân thành phố Königsberg đố nhau xem có thể đi dạo 
 
 Bài học này trình bày các khái niệm cơ bản: định nghĩa đồ thị, cách phân loại, bậc của đỉnh và định lý bắt tay (*handshaking lemma*).
 
-![Đồ thị vô hướng với bậc](/discrete-mathematics-self-learning/img/course/Graph_undirected_degrees.svg)
+![Đồ thị vô hướng với bậc]({{ site.baseurl }}/img/course/Graph_undirected_degrees.svg)
 
 <p class="textbook-figure-caption" data-figure="12.1">Đồ thị vô hướng: bậc của mỗi đỉnh bằng số cạnh kề với nó, và tổng bậc các đỉnh gấp đôi số cạnh.</p>
 
@@ -71,7 +71,7 @@ Theo hướng của liên kết, ta có hai loại đồ thị cơ bản:
 
 Khi mỗi cạnh được gán thêm một số thực (chẳng hạn chi phí, độ trễ hoặc băng thông), đồ thị được gọi là **đồ thị có trọng số** (*weighted graph*). Trọng số không làm thay đổi tập đỉnh $$V$$ hay quan hệ kề, mà cung cấp thêm dữ liệu cho các bài toán tối ưu như đường đi ngắn nhất hoặc cây khung nhỏ nhất ở các chương sau.
 
-![Đồ thị có hướng](/discrete-mathematics-self-learning/img/course/Graph_directed_example.svg)
+![Đồ thị có hướng]({{ site.baseurl }}/img/course/Graph_directed_example.svg)
 
 <p class="textbook-figure-caption" data-figure="12.2">Đồ thị có hướng: cạnh $(u,v)$ biểu diễn quan hệ một chiều (phụ thuộc, gọi hàm, luồng dữ liệu).</p>
 
@@ -89,7 +89,7 @@ Khi mỗi cạnh được gán thêm một số thực (chẳng hạn chi phí, 
 
 </div>
 
-![Control-flow graph](/discrete-mathematics-self-learning/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
+![Control-flow graph]({{ site.baseurl }}/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
 
 <p class="textbook-figure-caption" data-figure="12.3">Đồ thị luồng điều khiển (control-flow graph): đỉnh là khối lệnh cơ bản, cạnh là nhánh điều khiển — cơ sở của phân tích chương trình tĩnh.</p>
 
@@ -104,7 +104,7 @@ Ngoài hướng và trọng số, đồ thị còn được phân loại theo c�
 | **Đồ thị đầy đủ** $$K_n$$ | Gồm $$n$$ đỉnh; mọi cặp đỉnh phân biệt đều được nối bởi đúng một cạnh (vô hướng), nên $$\vert E\vert  = \binom{n}{2}$$ |
 | **Đồ thị hai phía** (*bipartite*) | $$V = A \cup B$$ với $$A \cap B = \emptyset$$; mọi cạnh đều nối một đỉnh thuộc $$A$$ với một đỉnh thuộc $$B$$ |
 
-![Đồ thị đầy đủ và hai phía](/discrete-mathematics-self-learning/img/course/Graph_complete_bipartite.svg)
+![Đồ thị đầy đủ và hai phía]({{ site.baseurl }}/img/course/Graph_complete_bipartite.svg)
 
 <p class="textbook-figure-caption" data-figure="12.4">Trái: đồ thị đầy đủ $K_4$ gồm 6 cạnh. Phải: đồ thị hai phía với các cạnh chỉ nối giữa hai tập đỉnh, không nối trong cùng một tập.</p>
 

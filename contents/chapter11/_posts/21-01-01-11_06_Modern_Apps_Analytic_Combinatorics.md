@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú tùy chọn song ngữ: cận lưu trữ của binary fu
 
 </div>
 
-![Tổ hợp Giải tích: Từ Hàm sinh tới Điểm cực Phức](/discrete-mathematics-self-learning/img/course/analytic_combinatorics_poles.svg)
+![Tổ hợp Giải tích: Từ Hàm sinh tới Điểm cực Phức]({{ site.baseurl }}/img/course/analytic_combinatorics_poles.svg)
 
 Hàm sinh thông thường đóng gói một dãy đếm $$(a_n)$$ thành $$A(x) = \sum a_n x^n$$. Cận dưới về dung lượng lưu trữ cho cấu trúc biểu diễn tập xấp xỉ cũng thuộc cùng dạng bài toán đếm này: có bao nhiêu bộ lọc $$m$$ bit phân biệt nhau, và chúng cần phân tách bao nhiêu tập $$n$$ phần tử với tỷ lệ dương tính giả không vượt quá $$\varepsilon$$?
 

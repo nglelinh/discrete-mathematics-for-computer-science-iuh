@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Thuật toán Tăng cường Học máy (Algorithms with Predictions)](/discrete-mathematics-self-learning/img/course/learned_algorithms_aug.svg)
+![Thuật toán Tăng cường Học máy (Algorithms with Predictions)]({{ site.baseurl }}/img/course/learned_algorithms_aug.svg)
 
 Chương 14 đặt ra hai câu hỏi cốt lõi: thuật toán có đúng đắn không và thời gian chạy $$T(n)$$ tăng trưởng như thế nào? Hệ thống AlphaDev (*Nature*, 07/06/2023) giữ nguyên yêu cầu về tính đúng đắn và tối ưu hóa **độ trễ ở mức hệ số hằng** ngay tại tầng hợp ngữ (assembly).
 

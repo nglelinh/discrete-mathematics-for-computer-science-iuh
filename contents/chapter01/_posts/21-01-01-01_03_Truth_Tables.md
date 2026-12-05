@@ -52,7 +52,7 @@ Làm sao chứng minh tuyệt đối rằng hai đoạn mã `if` phức tạp ch
 </div>
 
 
-![Không gian quyết định 2ⁿ tổ hợp](/discrete-mathematics-self-learning/img/course/truth_table_grid.svg)
+![Không gian quyết định 2ⁿ tổ hợp]({{ site.baseurl }}/img/course/truth_table_grid.svg)
 
 <p class="textbook-figure-caption" data-figure="1.13">Với n biến, bảng chân trị có 2ⁿ dòng — liệt kê mọi tổ hợp giá trị chân lý một cách có hệ thống.</p>
 ## Cách xây dựng bảng chân trị

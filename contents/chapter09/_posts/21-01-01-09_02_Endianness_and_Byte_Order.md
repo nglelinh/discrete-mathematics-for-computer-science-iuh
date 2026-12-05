@@ -34,7 +34,7 @@ Vì UTF-8 đọc từng byte một nên **không có vấn đề endianness**. N
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/32bit-Endianess.svg"
+  <img src="{{ site.baseurl }}/img/course/32bit-Endianess.svg"
        alt="Số nguyên 32-bit 0x0A0B0C0D lưu trong RAM theo big-endian và little-endian"
        width="65%" height="65%">
   <figcaption style="text-align: center;">Hình 9.2a: Cùng một giá trị số nhưng có hai cách sắp xếp byte trong RAM; đọc sai quy ước đủ để timestamp nhảy sang năm 2286 như trường hợp của Lan (nguồn: <a href="https://commons.wikimedia.org/wiki/File:32bit-Endianess.svg">Aeroid / Wikimedia Commons</a>, CC BY-SA 4.0).</figcaption>
@@ -61,7 +61,7 @@ Bit ngoài cùng bên trái có trọng số lớn nhất trong byte, còn bit n
 
 Ô kế tiếp tại địa chỉ `1001` chứa byte **`0x34`** (bằng 52 ở hệ thập phân), với mẫu 8 bit là `0011 0100`. Hai ô `1000` và `1001` nằm cạnh nhau trong RAM. Khi CPU cần đọc một số nguyên 16-bit bắt đầu từ địa chỉ `1000`, nó lấy giá trị tại `1000`, lấy tiếp giá trị tại `1001`, rồi **ghép** chúng lại theo quy ước endian để thu được `0x1234`.
 
-![Một ô nhớ chứa byte 0x12](/discrete-mathematics-self-learning/img/course/memory_byte_12.svg)
+![Một ô nhớ chứa byte 0x12]({{ site.baseurl }}/img/course/memory_byte_12.svg)
 
 <p class="textbook-figure-caption" data-figure="9.4">Một địa chỉ tương ứng một byte gồm 8 bit; `0x12` là cách viết hex của giá trị lưu trong ô.</p>
 
@@ -79,7 +79,7 @@ Quay lại ví dụ số `0x1234` lưu từ địa chỉ `1000`: theo big-endian
 
 Một số kiến trúc phần cứng và phần lớn **giao thức mạng** sử dụng big-endian. Khi hai máy tính trao đổi dữ liệu qua Internet, việc thống nhất “byte cao trước” giúp hai bên hiểu cùng một giá trị mà không phải đoán.
 
-![Sơ đồ 16-bit big vs little](/discrete-mathematics-self-learning/img/course/endian_16bit_1234.svg)
+![Sơ đồ 16-bit big vs little]({{ site.baseurl }}/img/course/endian_16bit_1234.svg)
 
 *Hình 9.5a: Cùng giá trị `0x1234` nhưng được sắp xếp theo hai thứ tự byte khác nhau trong RAM.*
 
@@ -142,7 +142,7 @@ Nếu tệp được ghi theo chuẩn mạng (big-endian), bốn byte sẽ là `
 
 Sự cố của Lan xảy ra khi dùng `>` cho một tệp thực chất được ghi theo `<`. Bốn byte vật lý trong tệp hoàn toàn chính xác, nhưng việc ghép nhầm thứ tự tạo ra một giá trị số khác hẳn — đủ khiến timestamp nhảy sang năm 2286. Không có phép tính nào sai, chỉ có **quy ước đọc bị lệch**.
 
-![Endianness 32-bit](/discrete-mathematics-self-learning/img/course/32bit-Endianess.svg)
+![Endianness 32-bit]({{ site.baseurl }}/img/course/32bit-Endianess.svg)
 
 *Hình 9.5b: Với số nhiều byte hơn, nguyên lý vẫn là hai chiều sắp xếp byte trong bộ nhớ.*
 
@@ -166,7 +166,7 @@ Khi hai máy có endianness khác nhau trao đổi số cổng (như 8080) hoặ
 
 Trên máy PC little-endian, chương trình chuyển đổi dữ liệu sang dạng mạng trước khi gửi và chuyển ngược về dạng máy cục bộ sau khi nhận. Ngôn ngữ C cung cấp sẵn các hàm `htonl` (host to network, long) và `ntohl` (network to host). Nguyên tắc rất rõ ràng: **không để các máy tự suy đoán; mọi dữ liệu trên đường truyền mạng đều tuân theo một quy ước chung.**
 
-![Mô hình OSI](/discrete-mathematics-self-learning/img/course/OSI_Model_v1.svg)
+![Mô hình OSI]({{ site.baseurl }}/img/course/OSI_Model_v1.svg)
 
 <p class="textbook-figure-caption" data-figure="9.6">Trong tiêu đề gói tin mạng, mọi trường số nhiều byte đều phải được diễn giải theo cùng một thứ tự byte.</p>
 

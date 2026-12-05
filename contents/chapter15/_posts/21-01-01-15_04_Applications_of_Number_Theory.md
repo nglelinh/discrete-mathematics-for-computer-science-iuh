@@ -21,7 +21,7 @@ excerpt: "Hàm băm mật mã, PRNG/LCG, CRT tăng tốc RSA, ECC và mật mã 
 
 Các bài trước đã giới thiệu những công cụ số học cơ bản cùng mô hình RSA và Diffie–Hellman. Bài học này liên kết các kiến thức đó với những **ứng dụng hệ thống** quen thuộc: hàm băm mật mã, bộ sinh số giả ngẫu nhiên, tăng tốc RSA bằng CRT, mật mã đường cong elliptic (ECC) và định hướng **mật mã hậu lượng tử** ở mức khái niệm dành cho sinh viên đại học.
 
-![Hashing modulo](/discrete-mathematics-self-learning/img/course/Hash_table_simple_999.svg)
+![Hashing modulo]({{ site.baseurl }}/img/course/Hash_table_simple_999.svg)
 
 <p class="textbook-figure-caption" data-figure="15.7">Phân bố bucket bằng phép chia modulo — trực giác số học cho bảng băm (khác với hàm băm mật mã).</p>
 

@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Tổng hợp Mạch Logic Hiện đại bằng Bộ giải SAT](/discrete-mathematics-self-learning/img/course/sat_logic_synthesis.svg)
+![Tổng hợp Mạch Logic Hiện đại bằng Bộ giải SAT]({{ site.baseurl }}/img/course/sat_logic_synthesis.svg)
 
 Bản đồ Karnaugh chỉ thuận tiện với vài biến. Trong tổng hợp logic công nghiệp và **kiểm tra tương đương mạch tổ hợp** (*combinational equivalence checking*), câu hỏi “hai hàm Boole có bằng nhau trên mọi đầu vào không?” được mã hóa thành bài toán SAT/UNSAT trên mạch miter — vẫn dựa trên đại số Boole của chương này nhưng sử dụng bộ giải tìm kiếm chuyên dụng.
 

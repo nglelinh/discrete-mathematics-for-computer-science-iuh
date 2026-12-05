@@ -37,7 +37,7 @@ Nhiều người học Chương 4 thường cảm thấy lý thuyết tập hợ
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Venn3.svg"
+  <img src="{{ site.baseurl }}/img/course/Venn3.svg"
        alt="Biểu đồ Venn ba tập — hợp, giao, hiệu trên tập hợp"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.11a: Lý thuyết tập hợp hiện diện trực tiếp trong bảng SQL, kiểu `set` của Python và Bloom filter — tất cả đều xoay quanh câu hỏi phần tử có thuộc tập hay không (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Venn3.svg">Wikimedia Commons</a>, public domain).</figcaption>
@@ -50,13 +50,13 @@ Nhiều người học Chương 4 thường cảm thấy lý thuyết tập hợ
 
 Georg Cantor đã xây dựng lý thuyết tập hợp thành ngôn ngữ chung cho số học, hàm số và quan hệ — nền tảng mà khoa học máy tính trực tiếp kế thừa. Khi viết `SELECT DISTINCT`, ta yêu cầu hệ quản trị loại bỏ phần tử trùng trong một tập bộ (tuple); khi khai báo `type ID = string | number`, ta định nghĩa hợp của hai tập giá trị hợp lệ.
 
-![Georg Cantor](/discrete-mathematics-self-learning/img/course/Georg_Cantor_1894.jpg)
+![Georg Cantor]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
 <p class="textbook-figure-caption" data-figure="9.18">Georg Cantor (1845–1918) — người đặt nền móng cho lý thuyết tập hợp hiện đại.</p>
 
 Không lâu sau đó, Bertrand Russell chỉ ra một nghịch lý nổi tiếng: xét tập hợp chứa tất cả các tập hợp **không** chứa chính nó. Tập này có chứa chính nó không? Nếu có thì trái định nghĩa; nếu không thì theo định nghĩa nó lại phải chứa chính nó. Mâu thuẫn này buộc toán học phải xây dựng lý thuyết tập hợp chặt chẽ hơn.
 
-![Bertrand Russell](/discrete-mathematics-self-learning/img/course/Bertrand_Russell_photo.jpg)
+![Bertrand Russell]({{ site.baseurl }}/img/course/Bertrand_Russell_photo.jpg)
 
 <p class="textbook-figure-caption" data-figure="9.19">Bertrand Russell — người chỉ ra nguy cơ mâu thuẫn từ tự tham chiếu không kiểm soát trong định nghĩa tập hợp.</p>
 
@@ -66,7 +66,7 @@ Bài học từ nghịch lý Russell cũng có ý nghĩa trực tiếp trong k�
 
 ## SQL hằng ngày — `SELECT` là phép chọn tập con
 
-![Cơ sở dữ liệu quan hệ](/discrete-mathematics-self-learning/img/course/Database.svg)
+![Cơ sở dữ liệu quan hệ]({{ site.baseurl }}/img/course/Database.svg)
 
 <p class="textbook-figure-caption" data-figure="9.20">Mỗi bảng là tập hợp các bộ (tuple); truy vấn là phép chọn lọc và biến đổi tập hợp.</p>
 
@@ -106,7 +106,7 @@ Trong sự cố gửi trùng email, lỗi phát sinh do `UNION ALL` giữ lại 
 
 Mỗi bảng là một tập bộ, và phép `JOIN` kết hợp các bộ từ hai bảng dựa trên điều kiện khớp khóa.
 
-![Phép JOIN trong SQL](/discrete-mathematics-self-learning/img/course/Square_join.png)
+![Phép JOIN trong SQL]({{ site.baseurl }}/img/course/Square_join.png)
 
 <p class="textbook-figure-caption" data-figure="9.21">JOIN — ghép các bộ từ hai bảng theo điều kiện khóa tương ứng.</p>
 
@@ -153,7 +153,7 @@ Tầng Redis đặt trước PostgreSQL trong hệ thống của Linh dùng **Bl
 
 Bloom filter không lưu trực tiếp từng phần tử mà lưu dấu vết bit thông qua $$k$$ hàm băm độc lập vào một mảng $$m$$ bit. Nhờ vậy, thao tác kiểm tra thuộc tập rất nhanh và tốn rất ít RAM. Sự đánh đổi có chủ đích ở đây là: có thể xảy ra **dương tính giả** (**false positive** — bộ lọc báo “có thể đã mua”, dẫn đến một lần truy vấn DB kiểm tra lại), nhưng **không bao giờ xảy ra âm tính giả** (**false negative** — nếu bộ lọc báo “chưa có”, phần tử chắc chắn chưa từng được thêm vào).
 
-![Bloom filter](/discrete-mathematics-self-learning/img/course/Bloom_filter.svg)
+![Bloom filter]({{ site.baseurl }}/img/course/Bloom_filter.svg)
 
 <p class="textbook-figure-caption" data-figure="9.22">Bloom filter — cấu trúc kiểm tra thuộc tập xác suất, chấp nhận dương tính giả để tiết kiệm đáng kể bộ nhớ.</p>
 
@@ -165,7 +165,7 @@ Liên hệ với bài `09_07`–`09_09`: Bloom filter dựa trên cùng nền t�
 
 Bảng băm (hash table) quản lý một tập khóa bằng cách ánh xạ khóa vào các bucket và xử lý va chạm khi nhiều khóa rơi vào cùng một bucket; đây là nền tảng của `dict`, `set` và bộ nhớ đệm trong RAM.
 
-![Hash table](/discrete-mathematics-self-learning/img/course/Hash_table_simple_999.svg)
+![Hash table]({{ site.baseurl }}/img/course/Hash_table_simple_999.svg)
 
 <p class="textbook-figure-caption" data-figure="9.23">Bảng băm — hỗ trợ kiểm tra thuộc tập với thời gian trung bình $$O(1)$$.</p>
 
@@ -189,7 +189,7 @@ type ID = string | number;
 
 Biểu thức `string | number` chính là **hợp** của hai tập giá trị hợp lệ. Tương tự, `boolean` là tập $$\{\text{true}, \text{false}\}$$, còn `Option<T>` trong Rust hay `Maybe` trong Haskell tương ứng với $$\{\text{None}\} \cup T$$ (bổ sung trạng thái không có giá trị vào miền kiểu).
 
-![Union of sets](/discrete-mathematics-self-learning/img/course/Union_of_sets_A_and_B.svg)
+![Union of sets]({{ site.baseurl }}/img/course/Union_of_sets_A_and_B.svg)
 
 <p class="textbook-figure-caption" data-figure="9.24">Union type — phép hợp các tập giá trị trong hệ thống kiểu.</p>
 

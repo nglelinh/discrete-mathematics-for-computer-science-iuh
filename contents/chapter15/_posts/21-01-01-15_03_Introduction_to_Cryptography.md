@@ -21,7 +21,7 @@ excerpt: "Mã hóa đối xứng và bất đối xứng; Caesar, Affine; RSA (t
 
 Số học modulo cung cấp công cụ tính toán trên các lớp số dư, còn **mật mã học** ứng dụng những cấu trúc đó để bảo vệ tính bí mật, tính toàn vẹn và xác thực thông tin. Bài học này giới thiệu mô hình hệ mật mã, các phương pháp mã hóa cổ điển (Caesar, Affine), hệ mật RSA, giao thức trao đổi khóa Diffie–Hellman và chữ ký số, sử dụng các ví dụ số nhỏ có thể tính toán trực tiếp bằng tay.
 
-![Luồng RSA](/discrete-mathematics-self-learning/img/course/Number_rsa_flow.svg)
+![Luồng RSA]({{ site.baseurl }}/img/course/Number_rsa_flow.svg)
 
 <p class="textbook-figure-caption" data-figure="15.5">RSA: khóa công khai $$(n,e)$$, khóa riêng $$d$$; mã hóa $$C \equiv M^e \pmod n$$ và giải mã $$M \equiv C^d \pmod n$$.</p>
 
@@ -157,9 +157,9 @@ Video dài khoảng 3 phút 22 giây: minh họa Diffie–Hellman qua hình ản
 
 ## Hệ mật RSA
 
-![Mô hình mã hóa khóa công khai](/discrete-mathematics-self-learning/img/course/Public_key_encryption_keys.svg)
+![Mô hình mã hóa khóa công khai]({{ site.baseurl }}/img/course/Public_key_encryption_keys.svg)
 
-![Quy trình sinh khóa RSA](/discrete-mathematics-self-learning/img/course/rsa_key_generation.svg)
+![Quy trình sinh khóa RSA]({{ site.baseurl }}/img/course/rsa_key_generation.svg)
 
 **Bài toán trao đổi khóa.** Mã hóa đối xứng đòi hỏi hai bên phải chia sẻ trước cùng một khóa bí mật $$K$$, điều rất khó thực hiện qua kênh truyền có thể bị nghe lén. Mã hóa khóa công khai giải quyết vấn đề này bằng cách cho phép công bố rộng rãi $$K_{\mathrm{pub}}$$ và chỉ giữ bí mật $$K_{\mathrm{priv}}$$.
 
@@ -208,7 +208,7 @@ Tìm nhân chứng cho hợp số, quan sát số Carmichael và các cơ sở �
 
 ## Trao đổi khóa Diffie–Hellman
 
-![Diffie–Hellman](/discrete-mathematics-self-learning/img/course/Number_diffie_hellman.svg)
+![Diffie–Hellman]({{ site.baseurl }}/img/course/Number_diffie_hellman.svg)
 
 <p class="textbook-figure-caption" data-figure="15.6">Hai bên tính ra cùng một khóa chung $$K = g^{ab}\bmod p$$ mà không cần gửi trực tiếp $$a$$ hay $$b$$.</p>
 

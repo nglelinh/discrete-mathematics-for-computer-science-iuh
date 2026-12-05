@@ -21,7 +21,7 @@ excerpt: "Định nghĩa thuật toán và các tính chất bắt buộc, cách
 
 **Thuật toán** là một dãy bước xác định nhằm giải quyết một lớp bài toán cụ thể như tìm kiếm, sắp xếp hay tìm đường đi. Bài học này trình bày định nghĩa, các tính chất bắt buộc của thuật toán, cách biểu diễn bằng **mã giả** và hai ví dụ tìm kiếm kinh điển làm cơ sở cho việc phân tích độ phức tạp bằng Big-O ở Mục 14.2–14.3.
 
-![Luồng thuật toán](/discrete-mathematics-self-learning/img/course/Algo_io_pipeline.svg)
+![Luồng thuật toán]({{ site.baseurl }}/img/course/Algo_io_pipeline.svg)
 
 <p class="textbook-figure-caption" data-figure="14.1">Quy trình của một thuật toán: nhận đầu vào hợp lệ, thực hiện hữu hạn bước xác định và trả về đầu ra đúng.</p>
 
@@ -108,7 +108,7 @@ $$
 
 ## Mã giả
 
-![Lưu đồ thuật toán](/discrete-mathematics-self-learning/img/course/algorithm_flow.svg)
+![Lưu đồ thuật toán]({{ site.baseurl }}/img/course/algorithm_flow.svg)
 
 Mã giả (*pseudocode*) mô tả thuật toán độc lập với ngôn ngữ lập trình cụ thể, sử dụng các cấu trúc cơ bản như phép gán, rẽ nhánh điều kiện, vòng lặp và lệnh trả về.
 
@@ -130,7 +130,7 @@ BINARY-SEARCH(A[1..n], x)   // A tăng dần
 7  return 0
 ```
 
-![Tìm kiếm nhị phân](/discrete-mathematics-self-learning/img/course/Binary_search_into_array.svg)
+![Tìm kiếm nhị phân]({{ site.baseurl }}/img/course/Binary_search_into_array.svg)
 
 <p class="textbook-figure-caption" data-figure="14.2">Tìm kiếm nhị phân loại bỏ một nửa khoảng tìm kiếm sau mỗi bước so sánh, với điều kiện mảng đã được sắp xếp.</p>
 

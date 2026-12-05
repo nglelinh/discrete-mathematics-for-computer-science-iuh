@@ -12,7 +12,7 @@ excerpt: "Giới thiệu nguyên lý quy nạp toán học, quy trình hai bư�
 
 Ở mục trước, chúng ta đã học chứng minh phản chứng — giả sử phủ định của kết luận rồi dẫn đến mâu thuẫn. Mục này giới thiệu **quy nạp toán học** (mathematical induction), phương pháp chứng minh dành cho các mệnh đề phụ thuộc vào số tự nhiên. Nhiều đối tượng trong khoa học máy tính — như dãy Fibonacci, lời gọi đệ quy, số mức của cây hay chi phí thuật toán — được xây dựng theo từng bước; việc kiểm tra vài giá trị đầu không đủ để khẳng định tính chất đúng với mọi $$n$$. Quy nạp giải quyết vấn đề này bằng hai bước: chứng minh mệnh đề đúng ở điểm khởi đầu (**bước cơ sở**), sau đó chứng minh rằng nếu mệnh đề đúng ở bước $$k$$ thì cũng đúng ở bước $$k+1$$ (**bước quy nạp**). Cách tư duy này tương ứng trực tiếp với lập trình đệ quy: bước cơ sở ứng với trường hợp dừng (base case), còn bước quy nạp ứng với bước đệ quy bảo toàn tính đúng đắn.
 
-![Hiệu ứng domino](/discrete-mathematics-self-learning/img/course/Domino_effect.gif)
+![Hiệu ứng domino]({{ site.baseurl }}/img/course/Domino_effect.gif)
 
 <p class="textbook-figure-caption" data-figure="3.11">Hiệu ứng domino — nếu quân đầu tiên ngã và mỗi quân ngã đều làm quân kế tiếp ngã, thì toàn bộ hàng domino sẽ ngã.</p>
 
@@ -60,7 +60,7 @@ Trong quy nạp toán học:
 
 Hình ảnh domino giúp ta nắm trực giác, còn lời giải chính thức vẫn phải được trình bày bằng ngôn ngữ toán học chính xác.
 
-![Hiệu ứng domino quy nạp](/discrete-mathematics-self-learning/img/course/Induction_domino_effect.jpg)
+![Hiệu ứng domino quy nạp]({{ site.baseurl }}/img/course/Induction_domino_effect.jpg)
 
 <p class="textbook-figure-caption" data-figure="3.12">Domino và quy nạp — bước cơ sở tương ứng việc đẩy quân đầu tiên; bước quy nạp đảm bảo mỗi quân kéo theo quân kế tiếp.</p>
 ### Trực giác thứ hai: Xây dựng từng tầng
@@ -131,7 +131,7 @@ Sau đó, ta nêu rõ mục tiêu:
 
 Lưu ý rằng ta **không được** chọn một giá trị cụ thể như $$k=5$$, vì bước quy nạp phải đúng với mọi $$k \ge n_0$$.
 
-![Trực quan hóa quy nạp](/discrete-mathematics-self-learning/img/course/Visualization_of_induction.svg)
+![Trực quan hóa quy nạp]({{ site.baseurl }}/img/course/Visualization_of_induction.svg)
 
 <p class="textbook-figure-caption" data-figure="3.13">Trực quan hóa quy nạp toán học — hai bước cơ sở và quy nạp kết hợp để khẳng định mệnh đề đúng với mọi $n$.</p>
 ## Mẫu trình bày một chứng minh quy nạp
@@ -220,7 +220,7 @@ Vậy theo nguyên lý quy nạp toán học, công thức đúng với mọi $$
 
 Đây là ví dụ mẫu mực vì biểu thức tại $$k+1$$ tách trực tiếp thành phần ứng với $$k$$ cộng thêm số hạng mới.
 
-![Chứng minh Pythagore](/discrete-mathematics-self-learning/img/course/Pythagorean_proof.svg)
+![Chứng minh Pythagore]({{ site.baseurl }}/img/course/Pythagorean_proof.svg)
 
 <p class="textbook-figure-caption" data-figure="3.14">Chứng minh hình học — quy nạp thường gắn với trực giác hình học, chẳng hạn tổng $n$ số lẻ đầu tiên bằng $n^2$ tương ứng với diện tích hình vuông cạnh $n$.</p>
 ## Ví dụ 2: Tổng cấp số nhân
@@ -456,7 +456,7 @@ Như vậy bất biến đúng tại bước $$k+1$$. Do đó, sau lần lặp t
 
 Quy nạp vì vậy là nền tảng của nhiều chứng minh về tính đúng đắn của chương trình.
 
-![Đồ thị luồng điều khiển](/discrete-mathematics-self-learning/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
+![Đồ thị luồng điều khiển]({{ site.baseurl }}/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
 
 <p class="textbook-figure-caption" data-figure="3.15">Đồ thị luồng điều khiển — bất biến vòng lặp được chứng minh bằng quy nạp theo số lần lặp, tương ứng với bước quy nạp $P(k) \Rightarrow P(k+1)$.</p>
 ## Ví dụ 7: Ứng dụng trong Khoa học Máy tính — Số nút của cây nhị phân đầy đủ

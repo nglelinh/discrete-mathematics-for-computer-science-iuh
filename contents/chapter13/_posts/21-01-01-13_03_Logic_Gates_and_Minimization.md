@@ -118,9 +118,9 @@ Phần hiện thực vật lý (công tắc, mạch tích hợp, sơ đồ mạc
 Video dài 2 phút 47 giây (chưa có lời dẫn): lần lượt gắn AND, OR, NOT, NAND, NOR, XOR rồi XNOR vào hai công tắc và một đèn, bật mọi tổ hợp, và nhớ rằng chỉ riêng NAND đã đủ dựng mọi cổng còn lại.
 
 
-![Cổng AND chuẩn ANSI](/discrete-mathematics-self-learning/img/course/AND_ANSI_Labelled.svg)
+![Cổng AND chuẩn ANSI]({{ site.baseurl }}/img/course/AND_ANSI_Labelled.svg)
 
-![Cổng NOT chuẩn ANSI](/discrete-mathematics-self-learning/img/course/NOT_ANSI_Labelled.svg)
+![Cổng NOT chuẩn ANSI]({{ site.baseurl }}/img/course/NOT_ANSI_Labelled.svg)
 
 ### NOT (cổng đảo)
 
@@ -131,7 +131,7 @@ Ngõ ra đảo ngược giá trị của ngõ vào: $$Y = A'$$ (còn viết $$\b
 | 0 | 1 |
 | 1 | 0 |
 
-![Cổng NOT](/discrete-mathematics-self-learning/img/course/Gate_NOT.svg)
+![Cổng NOT]({{ site.baseurl }}/img/course/Gate_NOT.svg)
 
 <p class="textbook-figure-caption" data-figure="13.11">Cổng NOT (inverter).</p>
 
@@ -146,7 +146,7 @@ Ngõ ra bằng **1** khi và chỉ khi **mọi** ngõ vào đều bằng **1**.
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-![Cổng AND](/discrete-mathematics-self-learning/img/course/Gate_AND.svg)
+![Cổng AND]({{ site.baseurl }}/img/course/Gate_AND.svg)
 
 <p class="textbook-figure-caption" data-figure="13.12">Cổng AND.</p>
 
@@ -161,7 +161,7 @@ Ngõ ra bằng **1** khi có **ít nhất một** ngõ vào bằng **1**.
 | 1 | 0 | 1 |
 | 1 | 1 | 1 |
 
-![Cổng OR](/discrete-mathematics-self-learning/img/course/Gate_OR.svg)
+![Cổng OR]({{ site.baseurl }}/img/course/Gate_OR.svg)
 
 <p class="textbook-figure-caption" data-figure="13.13">Cổng OR.</p>
 
@@ -179,11 +179,11 @@ Ngõ ra bằng **1** khi có **ít nhất một** ngõ vào bằng **1**.
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 0 |
 
-![Cổng NAND](/discrete-mathematics-self-learning/img/course/Gate_NAND.svg)
+![Cổng NAND]({{ site.baseurl }}/img/course/Gate_NAND.svg)
 
 <p class="textbook-figure-caption" data-figure="13.14">Cổng NAND.</p>
 
-![Cổng NOR](/discrete-mathematics-self-learning/img/course/Gate_NOR.svg)
+![Cổng NOR]({{ site.baseurl }}/img/course/Gate_NOR.svg)
 
 <p class="textbook-figure-caption" data-figure="13.15">Cổng NOR.</p>
 
@@ -201,11 +201,11 @@ Ngõ ra bằng **1** khi có **ít nhất một** ngõ vào bằng **1**.
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
 
-![Cổng XOR](/discrete-mathematics-self-learning/img/course/Gate_XOR.svg)
+![Cổng XOR]({{ site.baseurl }}/img/course/Gate_XOR.svg)
 
 <p class="textbook-figure-caption" data-figure="13.16">Cổng XOR.</p>
 
-![Cổng XNOR](/discrete-mathematics-self-learning/img/course/Gate_XNOR.svg)
+![Cổng XNOR]({{ site.baseurl }}/img/course/Gate_XNOR.svg)
 
 <p class="textbook-figure-caption" data-figure="13.17">Cổng XNOR.</p>
 
@@ -343,17 +343,17 @@ Kết quả thu được đúng 4 tiền đề nguyên tố: $$\{xy,\; \bar{x}z,
 
 ## Tính đầy đủ chức năng của NAND và NOR
 
-![Cổng NOT từ NAND](/discrete-mathematics-self-learning/img/course/NAND_to_NOT.svg)
+![Cổng NOT từ NAND]({{ site.baseurl }}/img/course/NAND_to_NOT.svg)
 
-![Cổng AND từ NAND](/discrete-mathematics-self-learning/img/course/NAND_to_AND.svg)
+![Cổng AND từ NAND]({{ site.baseurl }}/img/course/NAND_to_AND.svg)
 
-![Cổng OR từ NAND](/discrete-mathematics-self-learning/img/course/NAND_to_OR.svg)
+![Cổng OR từ NAND]({{ site.baseurl }}/img/course/NAND_to_OR.svg)
 
-![Cổng NOT từ NOR](/discrete-mathematics-self-learning/img/course/NOR_to_NOT.svg)
+![Cổng NOT từ NOR]({{ site.baseurl }}/img/course/NOR_to_NOT.svg)
 
-![Cổng AND từ NOR](/discrete-mathematics-self-learning/img/course/NOR_to_AND.svg)
+![Cổng AND từ NOR]({{ site.baseurl }}/img/course/NOR_to_AND.svg)
 
-![Cổng OR từ NOR](/discrete-mathematics-self-learning/img/course/NOR_to_OR.svg)
+![Cổng OR từ NOR]({{ site.baseurl }}/img/course/NOR_to_OR.svg)
 
 Chỉ riêng cổng **NAND** (hoặc chỉ riêng cổng **NOR**) đủ để biểu diễn mọi hàm Boole, vì từ chúng có thể xây dựng lại cả ba phép cơ bản NOT, AND và OR:
 

@@ -21,7 +21,7 @@ excerpt: "Các ký hiệu tiệm cận Big-O, Omega và Theta; thứ tự các b
 
 Khi so sánh hai thuật toán, ta không chỉ đo thời gian chạy bằng mili-giây trên một máy tính cụ thể, mà đánh giá **tốc độ tăng chi phí theo kích thước đầu vào $$n$$**. Các ký hiệu tiệm cận **Big-O** ($$O$$), **Omega** ($$\Omega$$) và **Theta** ($$\Theta$$) là ngôn ngữ chuẩn để diễn đạt tốc độ tăng trưởng này. Bài học này trình bày định nghĩa, các bậc tăng trưởng thường gặp và các quy tắc biến đổi cơ bản.
 
-![Bậc tăng trưởng](/discrete-mathematics-self-learning/img/course/Algo_big_o_ladder.svg)
+![Bậc tăng trưởng]({{ site.baseurl }}/img/course/Algo_big_o_ladder.svg)
 
 <p class="textbook-figure-caption" data-figure="14.3">So sánh tương đối các bậc tăng trưởng: hàm mũ và hàm giai thừa tăng vượt xa đa thức khi $$n$$ lớn.</p>
 
@@ -118,9 +118,9 @@ $$
 
 ## Các bậc tăng trưởng thường gặp
 
-![Biểu đồ các bậc tăng trưởng Big-O](/discrete-mathematics-self-learning/img/course/Big-O-notation.png)
+![Biểu đồ các bậc tăng trưởng Big-O]({{ site.baseurl }}/img/course/Big-O-notation.png)
 
-![So sánh các lớp hàm Big-O phổ biến](/discrete-mathematics-self-learning/img/course/BigOnotation_popular.svg)
+![So sánh các lớp hàm Big-O phổ biến]({{ site.baseurl }}/img/course/BigOnotation_popular.svg)
 
 | Bậc | Tên gọi | Ví dụ thuật toán |
 |:---|:---|:---|

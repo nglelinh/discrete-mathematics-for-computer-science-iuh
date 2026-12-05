@@ -33,19 +33,19 @@ Trên lý thuyết độ phức tạp tính toán, bài toán **Thỏa mãn Bool
 </div>
 
 
-![Bài toán SAT — tìm phép gán thỏa mãn CNF](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Bài toán SAT — tìm phép gán thỏa mãn CNF]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="1.26">Bài toán SAT — tìm phép gán giá trị cho n biến sao cho công thức CNF đúng (không gian tìm kiếm 2ⁿ).</p>
-![Cây backtracking — duyệt không gian nghiệm](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Cây backtracking — duyệt không gian nghiệm]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="1.27">Backtracking — thử gán từng biến và quay lui khi gặp mâu thuẫn (conflict).</p>
-![Thuật toán DPLL — gán biến và suy diễn đơn vị](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Thuật toán DPLL — gán biến và suy diễn đơn vị]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="1.28">DPLL kết hợp gán biến, lan truyền đơn vị (unit propagation) và quay lui — nền tảng của các SAT solver hiện đại.</p>
-![CDCL — học từ mâu thuẫn (Conflict-Driven Clause Learning)](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![CDCL — học từ mâu thuẫn (Conflict-Driven Clause Learning)]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="1.29">CDCL ghi nhớ các mệnh đề mâu thuẫn đã gặp để cắt nhánh tìm kiếm, giúp giải được các bài toán quy mô lớn.</p>
-![Giải Sudoku bằng SAT solver](/discrete-mathematics-self-learning/img/course/sudoku.svg)
+![Giải Sudoku bằng SAT solver]({{ site.baseurl }}/img/course/sudoku.svg)
 
 <p class="textbook-figure-caption" data-figure="1.30">Sudoku có thể được mã hóa thành CNF — một ví dụ quen thuộc về ứng dụng SAT solver trong bài toán ràng buộc.</p>
 **Ví dụ đơn giản**:

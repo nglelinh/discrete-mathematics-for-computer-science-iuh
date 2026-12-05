@@ -67,13 +67,13 @@ Mọi dòng lệnh `if (x > 0 && !is_locked)` trong chương trình, mọi cổn
 </div>
 
 
-![Aristotle - cha đẻ của logic](/discrete-mathematics-self-learning/img/course/Aristotle_Altemps_Inv8575.jpg)
+![Aristotle - cha đẻ của logic]({{ site.baseurl }}/img/course/Aristotle_Altemps_Inv8575.jpg)
 
 <p class="textbook-figure-caption" data-figure="1.1">Tượng bán thân Aristotle tại Palazzo Altemps, Roma — người đầu tiên hệ thống hóa các quy luật suy luận.</p>
-![George Boole — cha đẻ logic Boolean](/discrete-mathematics-self-learning/img/course/George_Boole.jpg)
+![George Boole — cha đẻ logic Boolean]({{ site.baseurl }}/img/course/George_Boole.jpg)
 
 <p class="textbook-figure-caption" data-figure="1.2">George Boole (1815–1864), nhà toán học người Anh, người đặt nền móng cho logic Boolean dùng trong máy tính hiện đại.</p>
-![Bảng tứ đối — nền tảng suy luận cổ điển](/discrete-mathematics-self-learning/img/course/Square_of_opposition__set_diagrams.svg)
+![Bảng tứ đối — nền tảng suy luận cổ điển]({{ site.baseurl }}/img/course/Square_of_opposition__set_diagrams.svg)
 
 <p class="textbook-figure-caption" data-figure="1.3">Bảng tứ đối (square of opposition) — mô hình quan hệ giữa các mệnh đề trong logic cổ điển, tiền thân của logic hình thức.</p>
 <div class="textbook-example" markdown="1">

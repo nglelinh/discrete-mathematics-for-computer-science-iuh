@@ -39,7 +39,7 @@ Trong chương này, chúng ta khảo sát cách máy tính **lưu trữ và di�
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Bits_and_Bytes.svg"
+  <img src="{{ site.baseurl }}/img/course/Bits_and_Bytes.svg"
        alt="Quan hệ bit và byte — 8 bit ghép thành 1 byte, các đơn vị lưu trữ lớn hơn gom từ byte"
        width="65%" height="65%">
   <figcaption style="text-align: center;">Hình 9.0a: 8 bit = 1 byte; các đơn vị KB, MB, GB… được gom từ byte. Bit không tự biết mình là chữ hay số — chương trình mới quyết định cách đọc (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Bits_and_Bytes.svg">Fcarmody / Wikimedia Commons</a>, CC BY-SA 4.0).</figcaption>
@@ -83,7 +83,7 @@ Máy tính **không** trực tiếp lưu chữ “42” hay ký tự “A”, m�
 
 **Tính chất**: Với 8 bit, tổng số tổ hợp khác nhau là $$2^8 = 256$$. Nhờ vậy, một byte đủ chứa toàn bộ ký tự Latin cơ bản trong bảng ASCII (128 ký tự đầu từ 0 đến 127), đồng thời trở thành đơn vị cơ sở cho UTF-8, ảnh bitmap và gói tin mạng.
 
-![Một ô nhớ chứa byte 0x12](/discrete-mathematics-self-learning/img/course/memory_byte_12.svg)
+![Một ô nhớ chứa byte 0x12]({{ site.baseurl }}/img/course/memory_byte_12.svg)
 
 <p class="textbook-figure-caption" data-figure="9.0">Một địa chỉ bộ nhớ tương ứng với một byte gồm 8 bit. Ký hiệu hex `0x12` chỉ là cách viết gọn cho mẫu bit bên trong.</p>
 
@@ -163,7 +163,7 @@ Các công cụ hex dump trong trình gỡ lỗi (debugger) hoặc Wireshark hi�
 
 CPU không đọc “số 42” từ một ô trừu tượng duy nhất. Nó đọc byte tại địa chỉ đã cho; nếu biến có kiểu `int` 32-bit, CPU đọc thêm 3 byte liền kề rồi **ghép** chúng lại theo quy ước của kiến trúc máy (endianness, sẽ trình bày ở bài sau).
 
-![RAM — dãy byte và cách diễn giải](/discrete-mathematics-self-learning/img/course/binary_ram_layout.svg)
+![RAM — dãy byte và cách diễn giải]({{ site.baseurl }}/img/course/binary_ram_layout.svg)
 
 *Hình 9.0.1: Cùng một vùng RAM có thể được đọc thành chuỗi ký tự, số nguyên hoặc một phần tệp nhị phân, tùy vào chương trình diễn giải.*
 

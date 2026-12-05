@@ -17,7 +17,7 @@ excerpt: "Định nghĩa bảng chữ cái Σ, chuỗi w, chuỗi rỗng ε, bao
 
 </div>
 
-![Σ*](/discrete-mathematics-self-learning/img/course/Lang_sigma_star.svg)
+![Σ*]({{ site.baseurl }}/img/course/Lang_sigma_star.svg)
 
 <p class="textbook-figure-caption" data-figure="19.1">Ngôn ngữ hình thức là một tập con $$L\subseteq\Sigma^*$$.</p>
 

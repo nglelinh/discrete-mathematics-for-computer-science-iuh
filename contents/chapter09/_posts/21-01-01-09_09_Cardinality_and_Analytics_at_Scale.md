@@ -29,7 +29,7 @@ Cột **response code** chỉ có khoảng 12 giá trị nên tổng hợp theo 
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/hyperloglog.svg"
+  <img src="{{ site.baseurl }}/img/course/hyperloglog.svg"
        alt="HyperLogLog — ước lượng số phần tử distinct với bộ nhớ cố định"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.9a: Cardinality (số giá trị phân biệt trên một cột) quyết định khả năng nén của phép tổng hợp — `response_code` nén rất gọn, còn `qname` thì không (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Hyperloglog.svg">Wikimedia Commons</a>, CC BY-SA 4.0).</figcaption>
@@ -42,7 +42,7 @@ Cột **response code** chỉ có khoảng 12 giá trị nên tổng hợp theo 
 
 Số liệu Cloudflare công bố năm 2017 là **hơn 1 triệu truy vấn/giây** trên toàn cầu (và thực tế hiện nay còn cao hơn nhiều). Dù mỗi bản ghi telemetry chỉ khoảng **150 byte** — không lưu toàn bộ thông điệp DNS — khi nhân với lưu lượng đó, tổng dung lượng vẫn lên tới **hàng terabyte mỗi tháng** nếu chuyển toàn bộ về kho dữ liệu mà không qua bước lọc và tổng hợp.
 
-![Cloudflare DNS analytics — blog header](/discrete-mathematics-self-learning/img/course/how-cloudflare-analyzes-1m-dns-queries-per-second.png)
+![Cloudflare DNS analytics — blog header]({{ site.baseurl }}/img/course/how-cloudflare-analyzes-1m-dns-queries-per-second.png)
 
 <p class="textbook-figure-caption" data-figure="9.15">Phân tích DNS ở quy mô triệu truy vấn mỗi giây — bài toán đếm và tổng hợp gắn trực tiếp với chi phí hạ tầng (nguồn: [Cloudflare Blog](https://blog.cloudflare.com/how-cloudflare-analyzes-1m-dns-queries-per-second/)).</p>
 
@@ -91,7 +91,7 @@ Một câu hỏi phân tích rất phổ biến là: “Có bao nhiêu **tên mi
 
 Một ưu điểm quan trọng khác là có thể **gộp** (merge) các trạng thái HLL từ mức phút → giờ → ngày thông qua materialized view trong ClickHouse — tương tự phép hợp tập hợp ở Chương 4 nhưng ở dạng xấp xỉ, đánh đổi một sai số rất nhỏ để giữ bộ nhớ cố định.
 
-![HyperLogLog concept — Wikimedia](/discrete-mathematics-self-learning/img/course/hyperloglog.svg)
+![HyperLogLog concept — Wikimedia]({{ site.baseurl }}/img/course/hyperloglog.svg)
 
 <p class="textbook-figure-caption" data-figure="9.16">HyperLogLog — ước lượng số phần tử phân biệt với dung lượng bộ nhớ cố định (nguồn: Wikimedia Commons).</p>
 

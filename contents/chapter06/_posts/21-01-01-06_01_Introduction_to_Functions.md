@@ -69,7 +69,7 @@ Trong toán rời rạc, hàm là một quan hệ đặc biệt thỏa mãn tín
 <div class="textbook-example" markdown="1">
 **Ví dụ**: Hàm $$f:\mathbb{R}\to\mathbb{R}$$, $$f(x)=x^2$$ có cả domain lẫn codomain là $$\mathbb{R}$$, nhưng ảnh (range) của nó chỉ là $$[0,\infty)$$.
 
-![Hàm số như máy ánh xạ đầu vào → đầu ra](/discrete-mathematics-self-learning/img/course/Function_machine2.svg)
+![Hàm số như máy ánh xạ đầu vào → đầu ra]({{ site.baseurl }}/img/course/Function_machine2.svg)
 
 <p class="textbook-figure-caption" data-figure="6.1">Hàm số ánh xạ mỗi phần tử miền xác định đến đúng một phần tử miền đích — mô hình "hộp hàm".</p>
 </div>
@@ -84,7 +84,7 @@ Một quan hệ $$R\subseteq A\times B$$ là một hàm từ $$A$$ đến $$B$$ 
 <div class="textbook-example" markdown="1">
 **Ví dụ**: $$R=\{(1,a),(2,b),(3,b)\}$$ là một hàm từ $$\{1,2,3\}$$ đến $$\{a,b\}$$. Ngược lại, $$S=\{(1,a),(1,b),(2,b)\}$$ không phải là hàm vì đầu vào $$1$$ có tới hai đầu ra khác nhau.
 
-![Hàm song ánh — mỗi đầu vào một đầu ra](/discrete-mathematics-self-learning/img/course/Bijection.svg)
+![Hàm song ánh — mỗi đầu vào một đầu ra]({{ site.baseurl }}/img/course/Bijection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.2">Hàm là quan hệ đặc biệt — mỗi phần tử domain có đúng một mũi tên đi ra (tồn tại và duy nhất).</p>
 </div>
@@ -135,7 +135,7 @@ $$f=\{(1,4),(2,7),(3,10)\}.$$
 
 Mỗi phần tử thuộc miền xác định có đúng một mũi tên đi ra.
 
-![Sơ đồ mũi tên — biểu diễn hàm số](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
+![Sơ đồ mũi tên — biểu diễn hàm số]({{ site.baseurl }}/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="6.3">Sơ đồ mũi tên thể hiện ánh xạ từ tập A sang tập B — mỗi phần tử của A có đúng một cung đi ra.</p>
 ## Hàm toàn phần và hàm bộ phận
@@ -147,7 +147,7 @@ Mỗi phần tử thuộc miền xác định có đúng một mũi tên đi ra.
 <div class="textbook-example" markdown="1">
 **Ví dụ**: $$g(x)=1/x$$ là hàm toàn phần từ $$\mathbb{R}\setminus\{0\}$$ đến $$\mathbb{R}$$, nhưng không phải là hàm toàn phần từ $$\mathbb{R}$$ đến $$\mathbb{R}$$ vì không xác định tại $$x=0$$.
 
-![Hàm đơn ánh — không gộp hai đầu vào](/discrete-mathematics-self-learning/img/course/Injection.svg)
+![Hàm đơn ánh — không gộp hai đầu vào]({{ site.baseurl }}/img/course/Injection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.4">Hàm bộ phận chỉ xác định trên một phần domain — khác với hàm toàn phần vốn gán đầu ra cho mọi phần tử trong domain.</p>
 </div>
@@ -191,7 +191,7 @@ Trong trí tuệ nhân tạo, một mô hình thường được xem như một 
 
 Mạng nơ-ron (neural network) là hợp của nhiều hàm đơn giản: phép nhân ma trận, cộng bias và áp dụng hàm kích hoạt (activation function) như ReLU hay sigmoid. Vì đầu ra của tầng trước là đầu vào của tầng sau, toàn bộ mạng chính là một hàm hợp (composition of functions).
 
-![Mạng neural — hợp của nhiều hàm](/discrete-mathematics-self-learning/img/course/Neural_network.svg)
+![Mạng neural — hợp của nhiều hàm]({{ site.baseurl }}/img/course/Neural_network.svg)
 
 <p class="textbook-figure-caption" data-figure="6.5">Mạng nơ-ron là hàm hợp (composition of functions) — mỗi tầng là một hàm ánh xạ vector đầu vào sang vector đầu ra.</p>
 Trong các hệ thống gợi ý (recommendation systems), ta thường xây dựng hàm $$f(user, item)\to rating$$ để dự đoán mức độ phù hợp giữa người dùng và sản phẩm.
@@ -239,7 +239,7 @@ Chú ý thứ tự cơ số và số mũ: luôn là $$\lvert \text{Đích} \rver
 - **Lập trình hàm (Functional programming)**: ưu tiên dùng hàm thuần túy để dễ kiểm thử và lập luận.
 - **Học máy (Machine learning)**: mô hình học máy là hàm xấp xỉ ánh xạ từ đặc trưng đầu vào đến kết quả dự đoán.
 
-![Hàm băm — ánh xạ khóa vào ngăn bảng, có va chạm](/discrete-mathematics-self-learning/img/course/hash_function_mapping.svg)
+![Hàm băm — ánh xạ khóa vào ngăn bảng, có va chạm]({{ site.baseurl }}/img/course/hash_function_mapping.svg)
 
 <p class="textbook-figure-caption" data-figure="6.6">Hàm băm h(k) = k mod 5 gán mỗi khóa vào đúng một ngăn trong bảng. Hai khóa MSSV 2101 và MSSV 2106 cùng rơi vào ngăn 1 (va chạm) — vẫn là hàm, nhưng không đơn ánh.</p>
 

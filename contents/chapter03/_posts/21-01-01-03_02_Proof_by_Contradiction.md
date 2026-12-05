@@ -63,7 +63,7 @@ Kết luận: P đúng
 3. Vì mâu thuẫn không thể xảy ra, giả sử `¬P` phải sai.
 4. Do đó, `P` phải đúng.
 
-![Tam giác mâu thuẫn](/discrete-mathematics-self-learning/img/course/Absurd_triangle.svg)
+![Tam giác mâu thuẫn]({{ site.baseurl }}/img/course/Absurd_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="3.6">Tam giác mâu thuẫn (reductio ad absurdum) — minh họa trực quan chứng minh phản chứng: giả sử phủ định dẫn đến điều vô lý.</p>
 Nói ngắn gọn:
@@ -95,7 +95,7 @@ Về mặt logic hình thức:
 
 Trong đó, `(Q ∧ ¬Q)` là một mâu thuẫn rõ ràng: một mệnh đề `Q` đồng thời vừa đúng vừa sai.
 
-![Chứng minh Pythagore](/discrete-mathematics-self-learning/img/course/Pythagorean_proof.svg)
+![Chứng minh Pythagore]({{ site.baseurl }}/img/course/Pythagorean_proof.svg)
 
 <p class="textbook-figure-caption" data-figure="3.7">Chứng minh hình học cổ điển — nền tảng của lập luận chặt chẽ mà phản chứng kế thừa khi cần loại bỏ khả năng ngược lại.</p>
 ## Khi nào nên nghĩ đến phản chứng?
@@ -207,7 +207,7 @@ Như vậy, cả `a` và `b` đều chẵn. Điều này mâu thuẫn với đi�
 Vậy giả sử `√2` là số hữu tỷ là sai. Do đó `√2` là số vô tỷ.
 </div>
 
-![Số nguyên tố](/discrete-mathematics-self-learning/img/course/Prime_numbers.svg)
+![Số nguyên tố]({{ site.baseurl }}/img/course/Prime_numbers.svg)
 
 <p class="textbook-figure-caption" data-figure="3.8">Sàng Eratosthenes — số nguyên tố là bối cảnh của nhiều chứng minh phản chứng kinh điển như tính vô tỷ của căn bậc hai và sự vô hạn của tập số nguyên tố.</p>
 ### Điều đáng học từ ví dụ này
@@ -308,7 +308,7 @@ Trong cả hai trường hợp, `H` đều dự đoán sai hành vi của `D(D)`
 
 Vậy không tồn tại thuật toán tổng quát như vậy. ∎
 
-![Đồ thị luồng điều khiển](/discrete-mathematics-self-learning/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
+![Đồ thị luồng điều khiển]({{ site.baseurl }}/img/course/Control_flow_graph_of_function_with_two_if_else_statements.svg)
 
 <p class="textbook-figure-caption" data-figure="3.9">Đồ thị luồng điều khiển — mô hình hóa nhánh lặp vô hạn trong chứng minh Bài toán dừng bằng phản chứng.</p>
 ### Điều cần hiểu đúng
@@ -392,7 +392,7 @@ Trong thiết kế hệ thống, có những bộ yêu cầu tưởng chừng h�
 
 Ở mức nhập môn, điểm cần nắm là phản chứng là công cụ quan trọng để lập luận về **tính bất khả thi (impossibility)**, **bất biến (invariant)** và **cận dưới (lower bound)**.
 
-![Cây quyết định](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Cây quyết định]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="3.10">Cây quyết định — các nhánh không khả thi trong thiết kế hệ thống thường được loại trừ bằng chứng minh phản chứng.</p>
 ## Cách nhận diện mâu thuẫn

@@ -109,11 +109,11 @@ $$
 
 Hai đầu mút $$00$$ và $$10$$ cũng chỉ khác nhau đúng một bit, nên hai mép đối diện của lưới vẫn kề nhau (*wrap-around*). Trục hàng và cột của K-map 2–4 biến đều tuân theo thứ tự này.
 
-![Nhị phân vs Gray](/discrete-mathematics-self-learning/img/course/Gray_vs_binary.svg)
+![Nhị phân vs Gray]({{ site.baseurl }}/img/course/Gray_vs_binary.svg)
 
 <p class="textbook-figure-caption" data-figure="13.40">So sánh thứ tự nhị phân thông thường (đổi hai bit giữa 01 và 10) với mã Gray (luôn đổi đúng một bit).</p>
 
-![Thứ tự Gray 3-bit](/discrete-mathematics-self-learning/img/course/gray_code.svg)
+![Thứ tự Gray 3-bit]({{ site.baseurl }}/img/course/gray_code.svg)
 
 <p class="textbook-figure-caption" data-figure="13.41">Thứ tự mã Gray ba bit.</p>
 
@@ -143,7 +143,7 @@ Video dài khoảng 3 phút 16 giây, trình bày cách tạo mã Gray bằng ph
 4. Các nhóm được phép chồng lên nhau: một ô **1** có thể thuộc nhiều nhóm khác nhau.  
 5. Mọi ô **1** đều phải được phủ bởi ít nhất một nhóm; các ô **X** không bắt buộc phải nằm trong nhóm nào.
 
-![Năm quy tắc khoanh nhóm](/discrete-mathematics-self-learning/img/course/Kmap_grouping_rules.svg)
+![Năm quy tắc khoanh nhóm]({{ site.baseurl }}/img/course/Kmap_grouping_rules.svg)
 
 <p class="textbook-figure-caption" data-figure="13.42">Năm quy tắc khoanh nhóm trên K-map.</p>
 
@@ -159,7 +159,7 @@ Một nhóm hợp lệ gồm $$2^{k}$$ ô sẽ triệt tiêu đúng $$k$$ biến
 
 K-map 2 biến là lưới $$2\times 2$$ với hàng theo $$x\in\{0,1\}$$ và cột theo $$y\in\{0,1\}$$, gồm 4 ô tương ứng với 4 minterm $$m_0,\ldots,m_3$$.
 
-![K-map 2 biến — cấu trúc](/discrete-mathematics-self-learning/img/course/Kmap_2var_blank.svg)
+![K-map 2 biến — cấu trúc]({{ site.baseurl }}/img/course/Kmap_2var_blank.svg)
 
 <p class="textbook-figure-caption" data-figure="13.43">Cấu trúc K-map hai biến.</p>
 
@@ -189,7 +189,7 @@ Kiểm tra tại $$(1,0)$$: $$A = 0$$, khớp với biểu thức SOP ban đầu
 
 </div>
 
-![K-map 2 biến — ví dụ](/discrete-mathematics-self-learning/img/course/Kmap_2var_example.svg)
+![K-map 2 biến — ví dụ]({{ site.baseurl }}/img/course/Kmap_2var_example.svg)
 
 <p class="textbook-figure-caption" data-figure="13.44">Các minterm 0, 1, 3 cho kết quả $$A=\bar x+y$$.</p>
 
@@ -202,7 +202,7 @@ Kiểm tra tại $$(1,0)$$: $$A = 0$$, khớp với biểu thức SOP ban đầu
 
 Hàng $$10$$ kề với hàng $$00$$ qua mép bảng. Toàn lưới biểu diễn đủ 8 minterm.
 
-![K-map 3 biến — cấu trúc](/discrete-mathematics-self-learning/img/course/Kmap_3var_blank.svg)
+![K-map 3 biến — cấu trúc]({{ site.baseurl }}/img/course/Kmap_3var_blank.svg)
 
 <p class="textbook-figure-caption" data-figure="13.45">K-map ba biến với hàng Gray $$(x,y)$$ và cột $$z$$.</p>
 
@@ -258,7 +258,7 @@ Biểu thức này khớp hoàn toàn với bảng chân trị của tập minte
 
 </div>
 
-![K-map 3 biến — ví dụ](/discrete-mathematics-self-learning/img/course/Kmap_3var_example.svg)
+![K-map 3 biến — ví dụ]({{ site.baseurl }}/img/course/Kmap_3var_example.svg)
 
 <p class="textbook-figure-caption" data-figure="13.46">Minh họa rút gọn $$F=\bar x\bar y+\bar x\bar z+xz$$.</p>
 
@@ -273,7 +273,7 @@ Lưới gồm 16 ô:
 
 Chỉ số ghi trong mỗi ô (nếu có) biểu thị chỉ số minterm $$m_k$$.
 
-![K-map 4 biến — cấu trúc](/discrete-mathematics-self-learning/img/course/Kmap_4var_blank.svg)
+![K-map 4 biến — cấu trúc]({{ site.baseurl }}/img/course/Kmap_4var_blank.svg)
 
 <p class="textbook-figure-caption" data-figure="13.47">Cấu trúc K-map bốn biến.</p>
 
@@ -285,7 +285,7 @@ Do tính tuần hoàn của mã Gray:
 - hàng trên cùng kề với hàng dưới cùng;
 - bốn ô ở bốn góc của bảng tạo thành một nhóm 4 ô hợp lệ.
 
-![K-map 4 biến — wrap-around](/discrete-mathematics-self-learning/img/course/Kmap_4var_wrap.svg)
+![K-map 4 biến — wrap-around]({{ site.baseurl }}/img/course/Kmap_4var_wrap.svg)
 
 <p class="textbook-figure-caption" data-figure="13.48">Nhóm bốn góc nhờ tính vòng mép (wrap-around).</p>
 
@@ -320,15 +320,15 @@ Lưu ý rằng mọi nhóm hợp lệ chỉ được chứa các ô **1** (khôn
 
 ## Phủ tối tiểu
 
-![K-map bước 1: điền bảng chân trị](/discrete-mathematics-self-learning/img/course/Kmap_step_1.svg)
+![K-map bước 1: điền bảng chân trị]({{ site.baseurl }}/img/course/Kmap_step_1.svg)
 
-![K-map bước 2: tìm tế bào đơn độc](/discrete-mathematics-self-learning/img/course/Kmap_step_2.svg)
+![K-map bước 2: tìm tế bào đơn độc]({{ site.baseurl }}/img/course/Kmap_step_2.svg)
 
-![K-map bước 3: khoanh tế bào lớn](/discrete-mathematics-self-learning/img/course/Kmap_step_3.svg)
+![K-map bước 3: khoanh tế bào lớn]({{ site.baseurl }}/img/course/Kmap_step_3.svg)
 
-![K-map bước 4: chọn phủ tối tiểu](/discrete-mathematics-self-learning/img/course/Kmap_step_4.svg)
+![K-map bước 4: chọn phủ tối tiểu]({{ site.baseurl }}/img/course/Kmap_step_4.svg)
 
-![K-map bước 5: đọc công thức tối tiểu](/discrete-mathematics-self-learning/img/course/Kmap_step_5.svg)
+![K-map bước 5: đọc công thức tối tiểu]({{ site.baseurl }}/img/course/Kmap_step_5.svg)
 
 Mục tiêu cuối cùng là chọn một họ tế bào lớn phủ hết mọi ô **1**, không dư thừa và cho biểu thức SOP ngắn gọn nhất.
 
@@ -354,7 +354,7 @@ Trên K-map, $$X$$ là tập tất cả các ô **1** và mỗi $$X_i$$ là mộ
 
 </div>
 
-![Phủ tối tiểu](/discrete-mathematics-self-learning/img/course/Kmap_set_cover.svg)
+![Phủ tối tiểu]({{ site.baseurl }}/img/course/Kmap_set_cover.svg)
 
 <p class="textbook-figure-caption" data-figure="13.49">Phủ không thừa trên một họ tập con.</p>
 
@@ -362,7 +362,7 @@ Trên K-map, $$X$$ là tập tất cả các ô **1** và mỗi $$X_i$$ là mộ
 
 Nếu tồn tại một ô **1** chỉ thuộc duy nhất một tế bào lớn $$T$$ thì $$T$$ bắt buộc phải có mặt trong mọi phủ không thừa. Khi đó $$T$$ được gọi là **tế bào lớn cốt yếu** (*essential prime implicant*).
 
-![Tế bào lớn cốt yếu](/discrete-mathematics-self-learning/img/course/Kmap_essential_cell.svg)
+![Tế bào lớn cốt yếu]({{ site.baseurl }}/img/course/Kmap_essential_cell.svg)
 
 <p class="textbook-figure-caption" data-figure="13.50">Một ô 1 chỉ thuộc duy nhất một tế bào lớn sẽ xác định ngay một tế bào cốt yếu.</p>
 
@@ -420,7 +420,7 @@ Mọi ô **1** đều đã được phủ đầy đủ.
 
 </div>
 
-![Don't-care trên K-map](/discrete-mathematics-self-learning/img/course/Kmap_dont_care.svg)
+![Don't-care trên K-map]({{ site.baseurl }}/img/course/Kmap_dont_care.svg)
 
 <p class="textbook-figure-caption" data-figure="13.56">Dùng ô don't-care để mở rộng nhóm, thu được $$F=\bar x\bar y+z$$.</p>
 

@@ -19,7 +19,7 @@ excerpt: "Định nghĩa phép rút gọn thời gian đa thức A≤ₚB, chứ
 
 Phép rút gọn là **công cụ so sánh độ khó giữa các bài toán**: biến đổi nhanh một thể hiện của bài toán $$A$$ thành một thể hiện của bài toán $$B$$ sao cho câu trả lời Có/Không được bảo toàn nguyên vẹn.
 
-![Reduction](/discrete-mathematics-self-learning/img/course/Complexity_reduction.svg)
+![Reduction]({{ site.baseurl }}/img/course/Complexity_reduction.svg)
 
 <p class="textbook-figure-caption" data-figure="20.3">Phép biến đổi đa thức $$f$$ bảo toàn tính thuộc ngôn ngữ: $$x\in A\Leftrightarrow f(x)\in B$$.</p>
 

@@ -21,7 +21,7 @@ excerpt: "Các thứ tự duyệt preorder, inorder, postorder trên cây nhị 
 
 **Duyệt cây** là thao tác thăm mọi đỉnh của cây **đúng một lần** theo một quy tắc xác định. Thứ tự duyệt quyết định trực tiếp ngữ nghĩa của thuật toán: tuần tự hóa (serialize) cấu trúc cây, in khóa của cây BST theo thứ tự tăng dần, giải phóng bộ nhớ từ dưới lên (bottom-up) hoặc duyệt DOM theo từng tầng. Bài học này so sánh bốn cách duyệt cơ bản: preorder, inorder, postorder và level-order.
 
-![Duyệt cây nhị phân](/discrete-mathematics-self-learning/img/course/Tree_binary_traversal.svg)
+![Duyệt cây nhị phân]({{ site.baseurl }}/img/course/Tree_binary_traversal.svg)
 
 <p class="textbook-figure-caption" data-figure="16.3">Cùng một cây nhị phân nhưng ba thứ tự DFS khác nhau ở thời điểm thăm nút gốc so với hai cây con.</p>
 

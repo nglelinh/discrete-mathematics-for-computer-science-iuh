@@ -81,7 +81,7 @@ Trong lập trình, kiểu từ điển (`dict`) lưu trữ các cặp khóa–g
 $$A \times B = \{(a,b) \mid a \in A \land b \in B\}.$$
 </div>
 
-![Tích Descartes A × B](/discrete-mathematics-self-learning/img/course/Cartesian_Product_qtl1.svg)
+![Tích Descartes A × B]({{ site.baseurl }}/img/course/Cartesian_Product_qtl1.svg)
 
 <p class="textbook-figure-caption" data-figure="4.19">Tích Descartes $A \times B$ — mỗi điểm trên lưới tương ứng với một cặp có thứ tự $(a,b)$.</p>
 
@@ -177,7 +177,7 @@ $$R \subseteq A \times B.$$
 
 Ví dụ, với $$A$$ là tập sinh viên và $$B$$ là tập môn học, quan hệ $$R$$ có thể là tập các cặp `(sinh_viên, môn)` mà sinh viên đó đã đăng ký. Không phải mọi cặp trong $$A \times B$$ đều thuộc $$R$$ — quan hệ chọn ra một tập con có ý nghĩa từ tích Descartes.
 
-![Phép JOIN trong SQL](/discrete-mathematics-self-learning/img/course/Square_join.png)
+![Phép JOIN trong SQL]({{ site.baseurl }}/img/course/Square_join.png)
 
 <p class="textbook-figure-caption" data-figure="4.20">Phép `JOIN` trong SQL lọc tích Descartes theo điều kiện khớp khóa.</p>
 

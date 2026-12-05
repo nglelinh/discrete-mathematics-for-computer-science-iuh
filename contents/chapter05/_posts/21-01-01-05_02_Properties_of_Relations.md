@@ -69,7 +69,7 @@ Xét quan hệ $$R$$ trên tập hợp $$A$$ ($$R \subseteq A \times A$$):
 
 **Trên đồ thị có hướng**: Mọi đỉnh đều có khuyên (loop) quay về chính nó.
 
-![Đồ thị có hướng — tính phản xạ](/discrete-mathematics-self-learning/img/course/Example_of_simple_directed_graph.svg)
+![Đồ thị có hướng — tính phản xạ]({{ site.baseurl }}/img/course/Example_of_simple_directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.7">Trong đồ thị có hướng, tính phản xạ tương ứng với việc mỗi đỉnh đều có khuyên (loop) quay về chính nó.</p>
 </div>
@@ -100,7 +100,7 @@ Xét quan hệ $$R$$ trên tập hợp $$A$$ ($$R \subseteq A \times A$$):
 [b c ?]
 ```
 
-![Đồ thị vô hướng — tính đối xứng](/discrete-mathematics-self-learning/img/course/Undirected_graph.svg)
+![Đồ thị vô hướng — tính đối xứng]({{ site.baseurl }}/img/course/Undirected_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.8">Quan hệ đối xứng thường được biểu diễn bằng đồ thị vô hướng — mỗi cạnh thể hiện liên kết hai chiều.</p>
 </div>
@@ -123,7 +123,7 @@ Xét quan hệ $$R$$ trên tập hợp $$A$$ ($$R \subseteq A \times A$$):
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-![Đồ thị có hướng — tính phản đối xứng](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
+![Đồ thị có hướng — tính phản đối xứng]({{ site.baseurl }}/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.9">Tính phản đối xứng không cho phép hai phần tử phân biệt liên hệ hai chiều với nhau.</p>
 **Lưu ý quan trọng**: Đối xứng và phản đối xứng **không phải** là hai khái niệm phủ định của nhau. Một quan hệ có thể vừa đối xứng vừa phản đối xứng (ví dụ quan hệ "`=`"), và cũng có thể không đối xứng lẫn không phản đối xứng (ví dụ $$R = \{(1,2), (2,1), (1,3)\}$$ có cả $$(1,2)$$ và $$(2,1)$$ nên không phản đối xứng, nhưng có $$(1,3)$$ mà thiếu $$(3,1)$$ nên không đối xứng).
@@ -146,7 +146,7 @@ Xét quan hệ $$R$$ trên tập hợp $$A$$ ($$R \subseteq A \times A$$):
 **Tính bắc cầu trong khoa học máy tính**: Quan hệ "phụ thuộc" giữa các gói phần mềm đòi hỏi suy diễn bắc cầu khi xây dựng cây phụ thuộc: nếu gói A phụ thuộc B và B phụ thuộc C thì trình quản lý gói phải cài đặt cả C.
 </div>
 
-![Đường đi gián tiếp — tính bắc cầu](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
+![Đường đi gián tiếp — tính bắc cầu]({{ site.baseurl }}/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.10">Tính bắc cầu bảo đảm mọi đường đi độ dài 2 dạng a → b → c đều có cung trực tiếp (a, c).</p>
 ### Bảng tổng kết nhanh
@@ -158,7 +158,7 @@ Xét quan hệ $$R$$ trên tập hợp $$A$$ ($$R \subseteq A \times A$$):
 | Phản đối xứng | $$(a,b), (b,a) \in R \implies a=b$$ | Không có cặp 1 đối xứng ngoài đường chéo | Không có cặp cung ngược chiều giữa hai đỉnh khác nhau |
 | Bắc cầu | $$(a,b), (b,c) \in R \implies (a,c) \in R$$ | Kiểm tra bằng tích Boolean / Warshall | Có đường đi $$a \to b \to c$$ thì có cung $$(a,c)$$ |
 
-![Ma trận quan hệ và ma trận kề](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Ma trận quan hệ và ma trận kề]({{ site.baseurl }}/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.11">Ma trận 0-1 mã hóa quan hệ: phần tử ở hàng i, cột j bằng 1 khi và chỉ khi (aᵢ, aⱼ) thuộc quan hệ.</p>
 
@@ -227,7 +227,7 @@ FROM Enrollments;
 
 Câu lệnh này thực hiện phép chiếu $$\pi_{\text{student\_id}}(\text{Enrollments})$$, trong đó `DISTINCT` loại bỏ các giá trị trùng lặp sau khi bỏ bớt các cột khác.
 
-![Phép chiếu trong cơ sở dữ liệu](/discrete-mathematics-self-learning/img/course/Database.svg)
+![Phép chiếu trong cơ sở dữ liệu]({{ site.baseurl }}/img/course/Database.svg)
 
 <p class="textbook-figure-caption" data-figure="5.12">Khóa chính xác định duy nhất mỗi bản ghi; phép chiếu trích xuất một tập con các thuộc tính từ mỗi bộ.</p>
 ```python

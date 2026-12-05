@@ -17,7 +17,7 @@ excerpt: "Định nghĩa văn phạm phi ngữ cảnh (CFG), dẫn xuất trái 
 
 </div>
 
-![CFG](/discrete-mathematics-self-learning/img/course/Lang_cfg_parens.svg)
+![CFG]({{ site.baseurl }}/img/course/Lang_cfg_parens.svg)
 
 <p class="textbook-figure-caption" data-figure="19.3">Ngôn ngữ ngoặc cân bằng — ví dụ kinh điển của văn phạm phi ngữ cảnh.</p>
 

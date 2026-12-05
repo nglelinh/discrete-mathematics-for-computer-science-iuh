@@ -24,19 +24,19 @@ Năm 1748, Leonhard Euler nhận được một bức thư hỏi về số cách
 
 ---
 
-![Euler và hàm sinh](/discrete-mathematics-self-learning/img/course/Leonhard_Euler.jpg)
+![Euler và hàm sinh]({{ site.baseurl }}/img/course/Leonhard_Euler.jpg)
 
 <p class="textbook-figure-caption" data-figure="11.21">Euler xem các dãy số như đối tượng đại số, đặt nền móng cho phương pháp hàm sinh trong tổ hợp học.</p>
-![Hàm sinh xác suất (PGF)](/discrete-mathematics-self-learning/img/course/3D_surface_graph_of_generating_function_for_Fibonacci_numbers.png)
+![Hàm sinh xác suất (PGF)]({{ site.baseurl }}/img/course/3D_surface_graph_of_generating_function_for_Fibonacci_numbers.png)
 
 <p class="textbook-figure-caption" data-figure="11.22">Hàm sinh xác suất chuyển phân phối rời rạc thành một hàm có thể vi phân, nhân và phân tích bằng đại số.</p>
-![Đếm tổ hợp bằng hệ số](/discrete-mathematics-self-learning/img/course/Za_by_Power_Series_Expansion.png)
+![Đếm tổ hợp bằng hệ số]({{ site.baseurl }}/img/course/Za_by_Power_Series_Expansion.png)
 
 <p class="textbook-figure-caption" data-figure="11.23">Khi nhân các chuỗi lũy thừa hình thức, hệ số của $$x^n$$ cho biết số cách đạt tổng $$n$$.</p>
-![Giải truy hồi bằng hàm sinh](/discrete-mathematics-self-learning/img/course/Fibonacci_spiral.svg)
+![Giải truy hồi bằng hàm sinh]({{ site.baseurl }}/img/course/Fibonacci_spiral.svg)
 
 <p class="textbook-figure-caption" data-figure="11.24">Các hệ thức truy hồi phức tạp trở thành phương trình đại số khi chuyển sang miền hàm sinh.</p>
-![Weight enumerator trong mã hóa](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Weight enumerator trong mã hóa]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="11.25">Đa thức đếm từ mã theo trọng số Hamming — một dạng hàm sinh quen thuộc trong lý thuyết mã hóa.</p>
 ## Phần 1: Euler và bước ngoặt năm 1748

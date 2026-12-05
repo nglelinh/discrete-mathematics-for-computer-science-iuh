@@ -41,7 +41,7 @@ Khi lý thuyết tập hợp phát triển, các nhà toán học nhận thấy 
 
 Năm 1970, Edgar F. Codd công bố bài báo về mô hình quan hệ cho các ngân hàng dữ liệu lớn dùng chung — một cột mốc định hình ngành cơ sở dữ liệu. Thay vì gắn dữ liệu chặt với con trỏ và cách lưu trữ vật lý trên đĩa, Codd đề xuất biểu diễn dữ liệu như các quan hệ toán học có thể thao tác bằng đại số quan hệ. Cách tiếp cận này tách biệt rõ lớp logic ("dữ liệu biểu diễn điều gì") khỏi lớp lưu trữ vật lý ("dữ liệu được lưu như thế nào").
 
-![Mô hình quan hệ của E. F. Codd](/discrete-mathematics-self-learning/img/course/Database.svg)
+![Mô hình quan hệ của E. F. Codd]({{ site.baseurl }}/img/course/Database.svg)
 
 <p class="textbook-figure-caption" data-figure="5.31">E. F. Codd (1970) đặt nền móng cho mô hình quan hệ — dữ liệu được tổ chức thành các bảng và thao tác bằng đại số quan hệ.</p>
 ---
@@ -52,7 +52,7 @@ Năm 1970, Edgar F. Codd công bố bài báo về mô hình quan hệ cho các 
 
 Khi thiết kế cơ sở dữ liệu, kỹ sư thường bắt đầu bằng sơ đồ thực thể–quan hệ (ER diagram) với các thực thể như `Student`, `Course`, `Instructor` và `Enrollment`. Trọng tâm của sơ đồ không chỉ là danh sách thực thể mà là các mối quan hệ giữa chúng: sinh viên đăng ký môn học, giảng viên phụ trách môn học, môn học có môn tiên quyết và khoa quản lý giảng viên.
 
-![Sơ đồ ER — thực thể và quan hệ](/discrete-mathematics-self-learning/img/course/ERD_Representation.svg)
+![Sơ đồ ER — thực thể và quan hệ]({{ site.baseurl }}/img/course/ERD_Representation.svg)
 
 <p class="textbook-figure-caption" data-figure="5.32">Sơ đồ ER mô tả các thực thể (Student, Course, Instructor) và quan hệ giữa chúng trước khi chuyển sang bảng SQL.</p>
 ### Khóa ngoại (Foreign key) — Ràng buộc quan hệ được hệ thống thực thi
@@ -72,7 +72,7 @@ CREATE TABLE Enrollments (
 
 Các phép toán như chọn (selection), chiếu (projection), kết nối (join), đổi tên (rename) và hợp (union) đều là phép toán trên quan hệ. Trình lập kế hoạch và tối ưu hóa truy vấn (query planner/optimizer) dựa vào các luật biến đổi của đại số quan hệ để chọn kế hoạch thực thi hiệu quả hơn. Vì vậy, một hệ quản trị cơ sở dữ liệu không chỉ lưu tệp tin mà còn vận hành trực tiếp trên đại số quan hệ.
 
-![Phép JOIN trong đại số quan hệ](/discrete-mathematics-self-learning/img/course/Square_join.png)
+![Phép JOIN trong đại số quan hệ]({{ site.baseurl }}/img/course/Square_join.png)
 
 <p class="textbook-figure-caption" data-figure="5.33">Phép JOIN kết hợp hai quan hệ qua khóa chung — nền tảng của truy vấn SQL và trình tối ưu hóa truy vấn.</p>
 ---
@@ -91,7 +91,7 @@ Các tính chất đã học trong toán rời rạc phản ánh trực tiếp �
 
 Khi nền tảng gợi ý video, âm nhạc, sách hoặc việc làm, hệ thống khai thác đồng thời nhiều quan hệ giữa người dùng với nội dung, người dùng với người dùng, nội dung với nội dung, cũng như hành vi theo thời gian và ngữ cảnh. Do đó, bài toán gợi ý thường được biểu diễn bằng ma trận quan hệ hoặc đồ thị hai phía (bipartite graph).
 
-![Mạng xã hội như đồ thị quan hệ](/discrete-mathematics-self-learning/img/course/Social_Network_Analysis_Visualization.png)
+![Mạng xã hội như đồ thị quan hệ]({{ site.baseurl }}/img/course/Social_Network_Analysis_Visualization.png)
 
 <p class="textbook-figure-caption" data-figure="5.34">Mạng xã hội có thể xem là đồ thị quan hệ quy mô hàng tỷ cung như follows, friends và likes.</p>
 ---
@@ -110,7 +110,7 @@ Một quan hệ tương đương thỏa mãn ba tính chất phản xạ, đối
 
 Hàm băm ánh xạ không gian khóa rộng lớn vào một số lượng ngăn chứa (bucket) hữu hạn, tạo ra một phân hoạch trên tập khóa. Hai khóa có cùng giá trị băm nằm trong cùng một ngăn chứa ở tầng cài đặt; cách xử lý va chạm và mức độ phân bố đều giữa các ngăn quyết định hiệu năng thực tế của bảng băm.
 
-![Equivalence partitioning — lớp tương đương trong testing](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Equivalence partitioning — lớp tương đương trong testing]({{ site.baseurl }}/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.35">Phân vùng tương đương chia không gian đầu vào thành các lớp rời nhau, mỗi lớp đại diện cho một nhóm hành vi kỳ vọng giống nhau.</p>
 ---
@@ -129,7 +129,7 @@ Xét bảng tương tác đơn giản sau:
 
 Đây là một quan hệ giữa tập người dùng và tập nội dung. Từ dữ liệu quan hệ này, hệ thống học cách ước lượng mức độ tương đồng giữa người dùng, giữa các nội dung và dự đoán gợi ý phù hợp.
 
-![Ma trận user-item — quan hệ gợi ý](/discrete-mathematics-self-learning/img/course/Hasse_diagram_of_powerset_of_3.svg)
+![Ma trận user-item — quan hệ gợi ý]({{ site.baseurl }}/img/course/Hasse_diagram_of_powerset_of_3.svg)
 
 <p class="textbook-figure-caption" data-figure="5.36">Hệ thống gợi ý lưu quan hệ user–item dưới dạng ma trận thưa; lọc cộng tác khai thác các mẫu liên kết giữa người dùng và sản phẩm.</p>
 ### Lọc cộng tác (Collaborative filtering)

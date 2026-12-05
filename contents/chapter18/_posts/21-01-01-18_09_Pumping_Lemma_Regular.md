@@ -21,7 +21,7 @@ excerpt: "Phát biểu và chứng minh bổ đề bơm từ DFA, ứng dụng c
 
 ## Mục tiêu
 
-![Bổ đề Bơm cho Ngôn ngữ Chính quy (Chu trình trên DFA)](/discrete-mathematics-self-learning/img/course/pumping_lemma_regular.svg)
+![Bổ đề Bơm cho Ngôn ngữ Chính quy (Chu trình trên DFA)]({{ site.baseurl }}/img/course/pumping_lemma_regular.svg)
 
 <div class="textbook-objectives" markdown="1">
 

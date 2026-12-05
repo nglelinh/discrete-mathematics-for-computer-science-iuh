@@ -17,7 +17,7 @@ excerpt: "Định nghĩa hình thức máy Turing bộ 7, cấu hình và bướ
 
 </div>
 
-![TM](/discrete-mathematics-self-learning/img/course/Automata_turing_tape.svg)
+![TM]({{ site.baseurl }}/img/course/Automata_turing_tape.svg)
 
 <p class="textbook-figure-caption" data-figure="18.6">Băng đọc/ghi vô hạn cung cấp bộ nhớ không bị giới hạn như ở DFA.</p>
 
@@ -56,7 +56,7 @@ với hàm chuyển $$\delta:(Q\setminus\{q_A,q_R\})\times\Gamma\to Q\times\Gamm
 
 ## So sánh sức mạnh các mô hình
 
-![Ví dụ băng và đầu đọc Máy Turing](/discrete-mathematics-self-learning/img/course/Example_of_a_Turing_machine.svg)
+![Ví dụ băng và đầu đọc Máy Turing]({{ site.baseurl }}/img/course/Example_of_a_Turing_machine.svg)
 
 | Mô hình | Bộ nhớ | Ví dụ ngôn ngữ nằm ngoài lớp |
 |:---|:---|:---|

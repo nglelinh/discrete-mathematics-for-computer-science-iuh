@@ -21,11 +21,11 @@ excerpt: "Định lý chia, số nguyên tố, định lý cơ bản của số 
 
 **Lý thuyết số** nghiên cứu các tính chất của số nguyên như tính chia hết, số nguyên tố và ước chung. Trong khoa học máy tính, các cấu trúc này xuất hiện thường xuyên trong việc sinh khóa, tính toán modulo, phân tích thừa số và xây dựng nhiều giao thức bảo mật. Bài học này trình bày các khái niệm nền tảng: định lý chia, số nguyên tố, định lý cơ bản của số học, ước chung lớn nhất (GCD) và thuật toán Euclid.
 
-![Euclid](/discrete-mathematics-self-learning/img/course/Euclid.jpg)
+![Euclid]({{ site.baseurl }}/img/course/Euclid.jpg)
 
 <p class="textbook-figure-caption" data-figure="15.1">Euclid (~300 TCN) — tác giả thuật toán tìm GCD và chứng minh có vô hạn số nguyên tố.</p>
 
-![Phân tích thừa số nguyên tố](/discrete-mathematics-self-learning/img/course/PrimeDecompositionExample.svg)
+![Phân tích thừa số nguyên tố]({{ site.baseurl }}/img/course/PrimeDecompositionExample.svg)
 
 <p class="textbook-figure-caption" data-figure="15.2">Định lý cơ bản của số học: mọi số nguyên $$n>1$$ đều phân tích duy nhất (không kể thứ tự) thành tích các lũy thừa số nguyên tố.</p>
 
@@ -189,9 +189,9 @@ Ta chỉ cần bắt đầu gạch từ $$i^2$$ vì các bội nhỏ hơn là $$
 
 ## Ước chung lớn nhất (GCD)
 
-![Cây cú pháp thuật toán Euclid](/discrete-mathematics-self-learning/img/course/Abstract_syntax_tree_for_Euclidean_algorithm.svg)
+![Cây cú pháp thuật toán Euclid]({{ site.baseurl }}/img/course/Abstract_syntax_tree_for_Euclidean_algorithm.svg)
 
-![Trang sách Cơ sở của Euclid (1482)](/discrete-mathematics-self-learning/img/course/Euclid_s_Elements_1482.jpg)
+![Trang sách Cơ sở của Euclid (1482)]({{ site.baseurl }}/img/course/Euclid_s_Elements_1482.jpg)
 
 <div class="textbook-definition" markdown="1">
 
@@ -219,7 +219,7 @@ Quá trình này được lặp lại cho đến khi số dư bằng 0; ước c
 
 </div>
 
-![Euclid từng bước](/discrete-mathematics-self-learning/img/course/Number_euclid_steps.svg)
+![Euclid từng bước]({{ site.baseurl }}/img/course/Number_euclid_steps.svg)
 
 <p class="textbook-figure-caption" data-figure="15.3">Các bước của thuật toán Euclid cho $$\gcd(252,105)=21$$.</p>
 

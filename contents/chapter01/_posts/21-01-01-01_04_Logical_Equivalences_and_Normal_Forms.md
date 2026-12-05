@@ -163,13 +163,13 @@ Thử nhập một công thức khác vào khung dưới đây để xem cây c�
 <div data-demo="exprtree-explainer" data-formula="((p ∨ q) → ¬r) ↔ p"></div>
 </div>
 
-![Luật De Morgan trên biểu đồ Venn](/discrete-mathematics-self-learning/img/course/Intersections_of_two_sets_and_their_complements.svg)
+![Luật De Morgan trên biểu đồ Venn]({{ site.baseurl }}/img/course/Intersections_of_two_sets_and_their_complements.svg)
 
 <p class="textbook-figure-caption" data-figure="1.16">Luật De Morgan — ¬(p ∧ q) ≡ ¬p ∨ ¬q, công cụ biến đổi quan trọng khi rút gọn điều kiện.</p>
-![DNF — tổng các tích (disjunction of conjunctions)](/discrete-mathematics-self-learning/img/course/Venn-Diagram-OR.png)
+![DNF — tổng các tích (disjunction of conjunctions)]({{ site.baseurl }}/img/course/Venn-Diagram-OR.png)
 
 <p class="textbook-figure-caption" data-figure="1.17">Dạng chuẩn tắc tuyển (DNF) — tuyển (OR) của các hội (AND), xây dựng từ các hàng có kết quả Đúng trong bảng chân trị.</p>
-![CNF — tích các tổng (conjunction of disjunctions)](/discrete-mathematics-self-learning/img/course/Venn-Diagram-AND.png)
+![CNF — tích các tổng (conjunction of disjunctions)]({{ site.baseurl }}/img/course/Venn-Diagram-AND.png)
 
 <p class="textbook-figure-caption" data-figure="1.18">Dạng chuẩn tắc hội (CNF) — hội (AND) của các tuyển (OR), dạng chuẩn mà SAT solver yêu cầu.</p>
 **Lưu ý quan trọng**: Các phép toán `∧`, `∨`, `⊕`, `↔` đều có tính **giao hoán** và **kết hợp**, còn phép kéo theo `→` thì không. Vì vậy, ta có thể viết `R ∧ Q ∧ P` thay vì `(R ∧ Q) ∧ P` và sắp xếp lại thứ tự các biến mà không làm thay đổi giá trị.

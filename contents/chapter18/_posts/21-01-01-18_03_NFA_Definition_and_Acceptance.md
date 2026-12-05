@@ -19,7 +19,7 @@ excerpt: "Hàm chuyển đa trị của NFA, khái niệm đường chạy, ngô
 
 </div>
 
-![NFA](/discrete-mathematics-self-learning/img/course/Automata_nfa_ends_01.svg)
+![NFA]({{ site.baseurl }}/img/course/Automata_nfa_ends_01.svg)
 
 <p class="textbook-figure-caption" data-figure="18.2">NFA nhận chuỗi kết thúc bằng 01: máy có thể “đoán” thời điểm bắt đầu khớp hậu tố.</p>
 

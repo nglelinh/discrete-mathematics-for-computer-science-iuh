@@ -19,7 +19,7 @@ excerpt: "Định lý tương đương Rabin–Scott giữa NFA và DFA, chứng
 
 </div>
 
-![Subset](/discrete-mathematics-self-learning/img/course/Automata_subset_construction.svg)
+![Subset]({{ site.baseurl }}/img/course/Automata_subset_construction.svg)
 
 <p class="textbook-figure-caption" data-figure="18.3">Mỗi trạng thái của DFA tương ứng với một tập con các trạng thái của NFA.</p>
 

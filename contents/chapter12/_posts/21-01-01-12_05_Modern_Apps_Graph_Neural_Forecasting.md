@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Dự báo Chuỗi thời gian trên Đồ thị Không–Thời gian](/discrete-mathematics-self-learning/img/course/graph_neural_forecasting.svg)
+![Dự báo Chuỗi thời gian trên Đồ thị Không–Thời gian]({{ site.baseurl }}/img/course/graph_neural_forecasting.svg)
 
 GraphCast (Lam và cộng sự, *Science* 2023) là một mạng nơ-ron đồ thị (GNN) hoạt động theo kiến trúc encode–process–decode:
 

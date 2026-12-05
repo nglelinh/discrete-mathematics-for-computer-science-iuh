@@ -34,7 +34,7 @@ Trong đó $$D$$ là kích thước không gian giá trị (số ngày sinh, s�
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Hash_table_simple_999.svg"
+  <img src="{{ site.baseurl }}/img/course/Hash_table_simple_999.svg"
        alt="Hash table — nhiều key ánh xạ vào cùng bucket khi va chạm"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.8a: Cùng mô hình “lần lượt đưa phần tử vào không gian $$D$$”, nhưng hai câu hỏi cho hai đại lượng khác nhau — xác suất có va chạm (Tom Archer) và kỳ vọng số lần trùng (Matt Might) (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Hash_table_simple_999.svg">Wikimedia Commons</a>, CC BY-SA 3.0).</figcaption>

@@ -113,11 +113,11 @@ Quine–McCluskey khắc phục hạn chế đó bằng cách không phụ thu�
 
 Khi thực hành trên lớp, ta thường làm tay trên ví dụ **3–4 biến** để nắm chắc quy trình; với số biến lớn hơn, máy tính sẽ thực hiện chính xác cùng quy trình này.
 
-![Bảng Quine–McCluskey](/discrete-mathematics-self-learning/img/course/quine_mccluskey.svg)
+![Bảng Quine–McCluskey]({{ site.baseurl }}/img/course/quine_mccluskey.svg)
 
 <p class="textbook-figure-caption" data-figure="13.21">Phương pháp bảng: phân nhóm theo số bit 1; mũi tên minh họa phép dán tạo ra các hạng tử rộng hơn (ít litera hơn).</p>
 
-![K-map — đối chiếu](/discrete-mathematics-self-learning/img/course/karnaugh_map.svg)
+![K-map — đối chiếu]({{ site.baseurl }}/img/course/karnaugh_map.svg)
 
 <p class="textbook-figure-caption" data-figure="13.22">Cùng mục tiêu tìm SOP tối tiểu: K-map thao tác trên lưới, còn Quine–McCluskey thao tác trên bảng.</p>
 
@@ -147,7 +147,7 @@ $$
 
 Số dấu `-` càng nhiều thì tích tương ứng càng ít litera, tương đương với nhóm kích thước $$2^k$$ trên K-map.
 
-![Bảng chân trị / minterm](/discrete-mathematics-self-learning/img/course/truth_table_grid.svg)
+![Bảng chân trị / minterm]({{ site.baseurl }}/img/course/truth_table_grid.svg)
 
 <p class="textbook-figure-caption" data-figure="13.23">Điểm xuất phát của thuật toán là tập nguyên nhân hạng $$n$$ (các hàng có $$F = 1$$) trong dạng nối rời chính tắc.</p>
 

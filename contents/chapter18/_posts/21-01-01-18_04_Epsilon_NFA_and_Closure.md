@@ -84,9 +84,9 @@ $$
 
 ## Định nghĩa
 
-![Chuyển đổi NFA sang DFA bằng tập lũy thừa](/discrete-mathematics-self-learning/img/course/DFA-powerset-construction-example.svg)
+![Chuyển đổi NFA sang DFA bằng tập lũy thừa]({{ site.baseurl }}/img/course/DFA-powerset-construction-example.svg)
 
-![Bảng và đồ thị chuyển trạng thái](/discrete-mathematics-self-learning/img/course/state_transition.svg)
+![Bảng và đồ thị chuyển trạng thái]({{ site.baseurl }}/img/course/state_transition.svg)
 
 Trong ε-NFA, hàm chuyển được mở rộng để cho phép dịch chuyển mà không cần đọc ký hiệu đầu vào: $$\delta:Q\times(\Sigma\cup\{\varepsilon\})\to\mathcal{P}(Q)$$.
 

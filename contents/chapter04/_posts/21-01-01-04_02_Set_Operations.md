@@ -55,7 +55,7 @@ Phép hợp gom tất cả các phần tử thuộc ít nhất một trong hai t
 - $$A = \{1, 2, 3\}$$, $$B = \{3, 4, 5\}$$
 - $$A \cup B = \{1, 2, 3, 4, 5\}$$
 
-![Biểu đồ Venn: hợp A ∪ B](/discrete-mathematics-self-learning/img/course/Union_of_sets_A_and_B.svg)
+![Biểu đồ Venn: hợp A ∪ B]({{ site.baseurl }}/img/course/Union_of_sets_A_and_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.9">Phép hợp A ∪ B — vùng tô màu gồm mọi phần tử thuộc A, thuộc B, hoặc thuộc cả hai.</p>
 </div>
@@ -88,7 +88,7 @@ Phép giao chỉ gồm các phần tử thuộc **đồng thời** cả hai tậ
 - $$A = \{1, 2, 3\}$$, $$B = \{3, 4, 5\}$$
 - $$A \cap B = \{3\}$$
 
-![Biểu đồ Venn: giao A ∩ B](/discrete-mathematics-self-learning/img/course/Venn_A_intersect_B.svg)
+![Biểu đồ Venn: giao A ∩ B]({{ site.baseurl }}/img/course/Venn_A_intersect_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.10">Phép giao A ∩ B — chỉ phần chồng lấn giữa hai tập hợp được tô màu.</p>
 </div>
@@ -105,7 +105,7 @@ print(Python.intersection(Java))
 
 **Tính chất**: Nếu $$A \cap B = \emptyset$$, ta nói $$A$$ và $$B$$ **rời nhau** (disjoint).
 
-![Hai tập rời nhau (disjoint)](/discrete-mathematics-self-learning/img/course/Veranschaulichung_von_disjunkten_Mengen.svg)
+![Hai tập rời nhau (disjoint)]({{ site.baseurl }}/img/course/Veranschaulichung_von_disjunkten_Mengen.svg)
 
 <p class="textbook-figure-caption" data-figure="4.11">Khi A ∩ B = ∅, hai tập hợp không có phần tử chung — vùng giao trên biểu đồ Venn rỗng.</p>
 ### Hiệu (Difference) — \
@@ -123,7 +123,7 @@ Phép hiệu lấy các phần tử thuộc $$A$$ nhưng không thuộc $$B$$. P
 - $$A \setminus B = \{1, 2\}$$
 - $$B \setminus A = \{4, 5\}$$
 
-![Biểu đồ Venn: hiệu A \ B](/discrete-mathematics-self-learning/img/course/Venn_A_setminus_B.svg)
+![Biểu đồ Venn: hiệu A \ B]({{ site.baseurl }}/img/course/Venn_A_setminus_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.12">Phép hiệu A \ B — lấy phần thuộc A nhưng không thuộc B (lưu ý: A \ B ≠ B \ A).</p>
 ```python
@@ -147,7 +147,7 @@ Phần bù luôn phụ thuộc vào tập vũ trụ $$U$$; khi thay đổi $$U$$
 - $$U = \{1, 2, 3, 4, 5\}$$, $$A = \{1, 3, 5\}$$
 - $$A^c = \{2, 4\}$$
 
-![Biểu đồ Venn: phần bù Aᶜ](/discrete-mathematics-self-learning/img/course/Venn-Diagram-NOT-P.png)
+![Biểu đồ Venn: phần bù Aᶜ]({{ site.baseurl }}/img/course/Venn-Diagram-NOT-P.png)
 
 <p class="textbook-figure-caption" data-figure="4.13">Phần bù Aᶜ = U \ A — mọi phần tử thuộc tập vũ trụ U nhưng không thuộc A.</p>
 </div>
@@ -166,7 +166,7 @@ Hiệu đối xứng gồm các phần tử thuộc đúng một trong hai tập
 - $$A = \{1, 2, 3\}$$, $$B = \{3, 4, 5\}$$
 - $$A \triangle B = \{1, 2, 4, 5\}$$
 
-![Biểu đồ Venn: hiệu đối xứng A △ B](/discrete-mathematics-self-learning/img/course/Venn_A_symmetric_minus_B.svg)
+![Biểu đồ Venn: hiệu đối xứng A △ B]({{ site.baseurl }}/img/course/Venn_A_symmetric_minus_B.svg)
 
 <p class="textbook-figure-caption" data-figure="4.14">Hiệu đối xứng A △ B — các phần tử thuộc đúng một trong hai tập (tương đương phép XOR trong logic).</p>
 ```python
@@ -193,7 +193,7 @@ Tương tự đại số số học, lý thuyết tập hợp có các hằng đ
 
 #### Minh họa trực quan: Luật De Morgan trong mã nguồn
 
-![Minh họa De Morgan trên biểu đồ Venn](/discrete-mathematics-self-learning/img/course/Intersections_of_two_sets_and_their_complements.svg)
+![Minh họa De Morgan trên biểu đồ Venn]({{ site.baseurl }}/img/course/Intersections_of_two_sets_and_their_complements.svg)
 
 <p class="textbook-figure-caption" data-figure="4.15">Luật De Morgan — phần bù của hợp/giao tương ứng với giao/hợp của các phần bù.</p>
 **Luật De Morgan** cho phép đưa phép lấy phần bù vào trong dấu ngoặc:
@@ -234,7 +234,7 @@ Chỉ cần nhìn bảng này, bạn thấy rõ vì sao cờ phân quyền Linux
 
 ### Cơ sở dữ liệu (SQL)
 
-![Cơ sở dữ liệu quan hệ và phép JOIN](/discrete-mathematics-self-learning/img/course/Square_join.png)
+![Cơ sở dữ liệu quan hệ và phép JOIN]({{ site.baseurl }}/img/course/Square_join.png)
 
 <p class="textbook-figure-caption" data-figure="4.16">Phép JOIN trong SQL — kết hợp hai bảng theo điều kiện khớp, phản ánh trực tiếp tư duy tập hợp trong truy vấn.</p>
 Các phép toán tập hợp tương ứng trực tiếp với các toán tử truy vấn trong SQL:

@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Độ phức tạp NP-Khó và Sức mạnh Bộ giải Thực tế (SAT/MIP)](/discrete-mathematics-self-learning/img/course/complexity_modern_solvers.svg)
+![Độ phức tạp NP-Khó và Sức mạnh Bộ giải Thực tế (SAT/MIP)]({{ site.baseurl }}/img/course/complexity_modern_solvers.svg)
 
 Một nghịch lý thú vị của khoa học máy tính hiện đại: `SAT` là bài toán NP-complete kinh điển khó nhất trong lớp $$NP$$, nhưng các bộ giải **CDCL SAT solver** ngày nay lại giải gọn gàng các công thức có hàng triệu biến trong kiểm chứng chip Intel/AMD, chứng minh định lý toán học (như bài toán bộ ba Pythagore Boolean) và giải bài toán lập lịch công nghiệp. Trong khi đó, các mạng nơ-ron học giải bài toán NP-hard (như TSP hay SAT) thường gặp rào cản khái quát ngoài phân phối (OOD) khi kích thước đồ thị tăng lên.
 

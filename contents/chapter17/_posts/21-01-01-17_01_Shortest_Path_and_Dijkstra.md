@@ -21,7 +21,7 @@ excerpt: "Bài toán đường đi ngắn nhất: BFS (không trọng số), Dij
 
 Hệ thống dẫn đường GPS và định tuyến mạng đều cần giải bài toán: từ đỉnh $$s$$ đến đỉnh $$t$$, đường đi nào có **chi phí nhỏ nhất** (theo quãng đường, độ trễ hoặc cước phí)? Khi mọi cạnh có cùng độ dài bằng 1, thuật toán **BFS** (Chương 12) là đủ. Khi các cạnh mang **trọng số không âm**, ta cần **thuật toán Dijkstra**. Bài học này định nghĩa bài toán đường đi ngắn nhất từ một nguồn, trình bày Dijkstra và giới thiệu Bellman–Ford cho trường hợp đồ thị có cạnh trọng số âm.
 
-![Dijkstra](/discrete-mathematics-self-learning/img/course/Graph_dijkstra_example.svg)
+![Dijkstra]({{ site.baseurl }}/img/course/Graph_dijkstra_example.svg)
 
 <p class="textbook-figure-caption" data-figure="17.1">Minh họa Dijkstra xuất phát từ $$A$$: chốt dần các đỉnh theo giá trị khoảng cách tăng dần và dùng phép relax trên cạnh kề để cập nhật ứng viên.</p>
 

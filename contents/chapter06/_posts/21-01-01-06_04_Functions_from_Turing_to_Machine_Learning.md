@@ -64,7 +64,7 @@ Dù không phải là ngôn ngữ lập trình thực dụng đầu tiên, lambd
 
 Alan Turing tiếp cận bài toán từ một hướng khác: thay vì bắt đầu bằng hàm trừu tượng, ông mô hình hóa một cỗ máy cơ học thao tác các ký hiệu trên băng nhớ. Dù đi theo hai con đường khác nhau, Church và Turing đều đi đến cùng một kết luận về khái niệm "tính toán được". Từ đó, **hàm tính toán được** (computable function) trở thành đối tượng trung tâm của khoa học máy tính lý thuyết.
 
-![Alan Turing — nền tảng tính toán](/discrete-mathematics-self-learning/img/course/Alan_Turing_Aged_16.jpg)
+![Alan Turing — nền tảng tính toán]({{ site.baseurl }}/img/course/Alan_Turing_Aged_16.jpg)
 
 <p class="textbook-figure-caption" data-figure="6.19">Alan Turing và Alonzo Church (lambda calculus) đặt "hàm tính toán được" làm trung tâm của khoa học máy tính.</p>
 ---
@@ -123,7 +123,7 @@ const revenue = paidTotals.reduce((sum, t) => sum + t, 0);  // 120
 
 Mỗi thao tác trên đều áp dụng một hàm lên tập dữ liệu. Ta mô tả **điều muốn biến đổi** thay vì viết tay từng bước lặp — đúng với tinh thần khai báo (declarative) của lập trình hàm.
 
-![Lập trình hàm — map, filter, reduce](/discrete-mathematics-self-learning/img/course/Function_machine2.svg)
+![Lập trình hàm — map, filter, reduce]({{ site.baseurl }}/img/course/Function_machine2.svg)
 
 <p class="textbook-figure-caption" data-figure="6.20">map, filter, reduce áp dụng hàm lên tập dữ liệu — thể hiện tinh thần của lập trình hàm.</p>
 ### Composition và tái sử dụng
@@ -404,7 +404,7 @@ for x, y in [(1, 2), (2, 4), (3, 6)]:
 
 Ở đây có **ba lớp hàm** phối hợp với nhau: $$f_\theta$$ (dự đoán), $$L$$ (đo sai số) và quy tắc cập nhật $$\theta \leftarrow \theta - \eta \nabla L$$. Việc tách rõ từng hàm giúp dễ gỡ lỗi và thay đổi bộ tối ưu hóa mà không phải sửa kiến trúc mô hình.
 
-![Mô hình học máy như hàm ánh xạ](/discrete-mathematics-self-learning/img/course/Neural_network.svg)
+![Mô hình học máy như hàm ánh xạ]({{ site.baseurl }}/img/course/Neural_network.svg)
 
 <p class="textbook-figure-caption" data-figure="6.21">Mô hình học máy là hàm $f: X \to Y$ được học từ dữ liệu — ánh xạ từ đặc trưng đầu vào đến kết quả dự đoán.</p>
 ---
@@ -462,7 +462,7 @@ Một hàm băm dùng trong bảo mật không chỉ cần tính toán xác đ�
 
 Điều này minh họa rằng trong khoa học máy tính, hàm không chỉ là một ánh xạ mà còn đi kèm những đặc tả (specification) kỹ thuật chặt chẽ.
 
-![Hàm băm — toàn ánh nhưng không đơn ánh](/discrete-mathematics-self-learning/img/course/Surjection.svg)
+![Hàm băm — toàn ánh nhưng không đơn ánh]({{ site.baseurl }}/img/course/Surjection.svg)
 
 <p class="textbook-figure-caption" data-figure="6.22">SHA-256 có miền đích gồm $2^{256}$ giá trị nhưng không đơn ánh vì miền xác định vô hạn, nên va chạm là điều không thể tránh khỏi về mặt lý thuyết.</p>
 ### Ứng dụng của hàm băm
@@ -553,7 +553,7 @@ Nhiều lỗi trong sản phẩm thực tế không bắt nguồn từ thuật t
 
 Tiếp cận API như một hàm được đặc tả chặt chẽ giúp kỹ sư viết mã chính xác hơn, duyệt mã (review) hiệu quả hơn và tài liệu hóa nhất quán hơn.
 
-![API design — đặc tả hàm rõ ràng](/discrete-mathematics-self-learning/img/course/Function_machine2.svg)
+![API design — đặc tả hàm rõ ràng]({{ site.baseurl }}/img/course/Function_machine2.svg)
 
 <p class="textbook-figure-caption" data-figure="6.23">API tốt giống một hàm được đặc tả rõ ràng — đầu vào, đầu ra, tiền điều kiện và mã lỗi đều không mơ hồ.</p>
 ### Giao diện thuần trong thế giới có tác dụng phụ
@@ -598,7 +598,7 @@ def lambda_handler(event: dict, context) -> dict:
 
 **Callback và trình xử lý sự kiện (event handler)** trong JavaScript, giao diện đồ họa (GUI) hay vòng lặp trò chơi (game loop) cũng tuân theo mô hình hàm: `onClick`, `onMessage`, `setTimeout(fn, 1000)` đều có thể xem là ánh xạ $$f: \text{Event} \to \text{Action}$$.
 
-![Hàm hợp trong hệ thống phân tán](/discrete-mathematics-self-learning/img/course/Example_for_a_composition_of_two_functions.svg)
+![Hàm hợp trong hệ thống phân tán]({{ site.baseurl }}/img/course/Example_for_a_composition_of_two_functions.svg)
 
 <p class="textbook-figure-caption" data-figure="6.24">Serverless functions và data pipelines hoạt động như chuỗi hàm hợp — mỗi bước ánh xạ đầu vào sang đầu ra xác định.</p>
 ---

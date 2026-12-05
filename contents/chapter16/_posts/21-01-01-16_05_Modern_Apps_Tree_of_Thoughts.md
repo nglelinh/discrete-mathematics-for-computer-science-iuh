@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Cây Suy nghĩ (Tree of Thoughts) trong Suy luận AI](/discrete-mathematics-self-learning/img/course/tree_of_thoughts_search.svg)
+![Cây Suy nghĩ (Tree of Thoughts) trong Suy luận AI]({{ site.baseurl }}/img/course/tree_of_thoughts_search.svg)
 
 Cây có gốc vốn là mô hình quen thuộc của kỹ thuật quay lui (*backtracking*): mỗi nút biểu diễn một phần lời giải ban đầu, các nút con là những bước mở rộng hợp lệ, còn DFS/BFS quyết định thứ tự duyệt. Yao và cộng sự (NeurIPS 2023) đã áp dụng chính mô hình này vào quá trình suy luận của mô hình ngôn ngữ lớn (LLM).
 

@@ -105,7 +105,7 @@ $$
 
 Các biểu thức $$p_1, p_2, \dots, p_n$$ gọi là **giả thiết** (hay **tiền đề**), còn $$q$$ gọi là **kết luận**.
 
-![Bảng tứ đối — quan hệ suy luận cổ điển](/discrete-mathematics-self-learning/img/course/Square_of_opposition__set_diagrams.svg)
+![Bảng tứ đối — quan hệ suy luận cổ điển]({{ site.baseurl }}/img/course/Square_of_opposition__set_diagrams.svg)
 
 <p class="textbook-figure-caption" data-figure="1.21">Quy tắc suy diễn là nền tảng của mọi lập luận hợp lệ — từ tiền đề đúng rút ra kết luận đúng.</p>
 ---
@@ -202,7 +202,7 @@ print(check_access(16))   # DENIED
 
 Modus Ponens là cơ chế đằng sau câu lệnh `if-then` trong lập trình: khi điều kiện trong `if` đúng, chương trình thực thi nhánh tương ứng.
 
-![Modus Ponens: p → q và p suy ra q](/discrete-mathematics-self-learning/img/course/Venn-Diagram-Implication.PNG)
+![Modus Ponens: p → q và p suy ra q]({{ site.baseurl }}/img/course/Venn-Diagram-Implication.PNG)
 
 <p class="textbook-figure-caption" data-figure="1.22">Modus Ponens — nếu p → q đúng và p đúng, thì q phải đúng (nền tảng của câu lệnh `if`).</p>
 ---
@@ -253,7 +253,7 @@ Tức là $$[(p \to q) \land \neg q] \Rightarrow \neg p$$ là hằng đúng.
 
 Modus Tollens đặc biệt hữu ích trong gỡ lỗi (debugging) và kiểm thử: khi kết quả kỳ vọng không xảy ra, ta suy ra giả định ban đầu đã sai.
 
-![Modus Tollens: p → q và ¬q suy ra ¬p](/discrete-mathematics-self-learning/img/course/Venn-Diagram-NOT.png)
+![Modus Tollens: p → q và ¬q suy ra ¬p]({{ site.baseurl }}/img/course/Venn-Diagram-NOT.png)
 
 <p class="textbook-figure-caption" data-figure="1.23">Modus Tollens — nếu p → q đúng nhưng q sai, thì p phải sai (dùng nhiều trong debugging và kiểm thử).</p>
 ---
@@ -339,7 +339,7 @@ $$
 
 Trong kỹ thuật phần mềm, quy tắc này thường dùng trong xử lý ngoại lệ và chẩn đoán sự cố: mỗi bước loại trừ một nguyên nhân là một lần áp dụng tam đoạn luận tuyển.
 
-![Tam đoạn luận tuyển: p ∨ q và ¬p suy ra q](/discrete-mathematics-self-learning/img/course/Venn-Diagram-OR.png)
+![Tam đoạn luận tuyển: p ∨ q và ¬p suy ra q]({{ site.baseurl }}/img/course/Venn-Diagram-OR.png)
 
 <p class="textbook-figure-caption" data-figure="1.25">Tam đoạn luận tuyển — biết p ∨ q đúng và ¬p đúng, suy ra q (loại trừ nguyên nhân trong chẩn đoán lỗi).</p>
 ---

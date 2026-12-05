@@ -21,7 +21,7 @@ excerpt: "Bộ năm định nghĩa DFA, hàm chuyển mở rộng δ̂, ngôn ng
 
 Máy hữu hạn trạng thái là một mô hình tính toán sử dụng **bộ nhớ hữu hạn**, được biểu diễn bằng tập các trạng thái. Bài học này trình bày định nghĩa hình thức của **ô-tô-mát hữu hạn đơn định (DFA)** và ngôn ngữ mà nó chấp nhận — nền tảng cho toàn bộ chương về ô-tô-mát.
 
-![DFA chẵn 1](/discrete-mathematics-self-learning/img/course/Automata_dfa_even_ones.svg)
+![DFA chẵn 1]({{ site.baseurl }}/img/course/Automata_dfa_even_ones.svg)
 
 <p class="textbook-figure-caption" data-figure="18.1">DFA kiểm tra tính chẵn lẻ: chấp nhận các chuỗi nhị phân có số bit 1 là số chẵn.</p>
 

@@ -17,7 +17,7 @@ excerpt: "Định nghĩa NP-hard và NP-complete, chứng minh hệ quả nếu 
 
 </div>
 
-![P NP](/discrete-mathematics-self-learning/img/course/Complexity_p_np_sets.svg)
+![P NP]({{ site.baseurl }}/img/course/Complexity_p_np_sets.svg)
 
 <p class="textbook-figure-caption" data-figure="20.4">Các bài toán NP-complete là nhóm “khó nhất” trong lớp NP theo thứ tự rút gọn $$\le_p$$.</p>
 

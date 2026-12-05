@@ -25,7 +25,7 @@ Khác với sự cố **Y2K** (do lưu năm bằng hai chữ số dẫn đến n
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Binary_clock.svg"
+  <img src="{{ site.baseurl }}/img/course/Binary_clock.svg"
        alt="Đồng hồ nhị phân — thời gian hiển thị được ghi bằng pattern bit"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.3a: Đồng hồ trên giao diện chỉ là lớp hiển thị; bên dưới là số nguyên có giới hạn biên — cộng 1 tại giá trị cực đại 32-bit có dấu sẽ nhảy sang vùng âm, tương ứng năm 1901 (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Binary_clock.svg">Alexander Jones &amp; Eric Pierce / Wikimedia Commons</a>, CC BY-SA 3.0).</figcaption>
@@ -40,7 +40,7 @@ Phần lớn hệ điều hành họ Unix và nhiều hệ thống nhúng dùng 
 
 Khi Unix time được lưu trong biến **số nguyên 32-bit có dấu**, tập giá trị biểu diễn được là **hữu hạn**, gồm đúng $$2^{32}$$ giá trị khác nhau từ cận dưới âm đến cận trên dương theo quy tắc bù hai. Mọi thời điểm nằm ngoài dải này đều không thể biểu diễn trực tiếp hoặc sẽ bị quay vòng (wrap) theo cơ chế phần cứng — hệ quả của việc **chọn kiểu dữ liệu quá hẹp**, không phải do bản thân chuẩn thời gian UTC gặp lỗi.
 
-![Unix time timeline — Wikimedia](/discrete-mathematics-self-learning/img/course/Unix_timeline.en.svg)
+![Unix time timeline — Wikimedia]({{ site.baseurl }}/img/course/Unix_timeline.en.svg)
 
 <p class="textbook-figure-caption" data-figure="9.11">Unix time tăng đều mỗi giây cho đến khi chạm giới hạn bit của biến 32-bit có dấu (nguồn: Wikimedia Commons).</p>
 

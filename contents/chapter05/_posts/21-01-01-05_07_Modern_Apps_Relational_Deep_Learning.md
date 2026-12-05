@@ -19,7 +19,7 @@ Trong suốt nhiều thập kỷ, mỗi khi muốn đưa dữ liệu doanh nghi�
 
 </div>
 
-![Học sâu Quan hệ trên Cơ sở dữ liệu Đa bảng](/discrete-mathematics-self-learning/img/course/relational_dl_schema.svg)
+![Học sâu Quan hệ trên Cơ sở dữ liệu Đa bảng]({{ site.baseurl }}/img/course/relational_dl_schema.svg)
 
 ## Kiến thức cần nhớ: Ba trụ cột của Học sâu Quan hệ (Relational Deep Learning)
 

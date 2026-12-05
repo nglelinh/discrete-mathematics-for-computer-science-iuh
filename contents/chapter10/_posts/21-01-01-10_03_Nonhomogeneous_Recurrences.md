@@ -173,7 +173,7 @@ $$
 
 Với $$a_0 = 0$$ thì $$C = 0$$, và ta thu lại công thức tổng Gauss quen thuộc $$1 + 2 + \cdots + n = \frac{n(n+1)}{2}$$.
 
-![Dãy số học — tổng $$1+2+\cdots+n$$](/discrete-mathematics-self-learning/img/course/Arithmetic_progression.svg)
+![Dãy số học — tổng $$1+2+\cdots+n$$]({{ site.baseurl }}/img/course/Arithmetic_progression.svg)
 
 <p class="textbook-figure-caption" data-figure="10.13">Quan hệ truy hồi $$a_n = a_{n-1} + n$$ có nghiệm riêng bậc hai — chính là công thức tổng Gauss.</p>
 
@@ -274,7 +274,7 @@ $$
 
 mô tả thời gian chạy của nhiều thuật toán chia để trị như Merge Sort. Dù chỉ số giảm theo phép chia $$n/2$$ thay vì $$n-1$$, tư tưởng vẫn tương tự: tổng chi phí gồm phần gọi đệ quy và phần công việc bổ sung $$f(n) = n$$ ở mỗi tầng. Kết quả $$T(n) = \Theta(n\log n)$$ cho thấy thành phần không thuần nhất ảnh hưởng trực tiếp đến bậc độ phức tạp cuối cùng.
 
-![Dãy hình học — thành phần $$f(n)$$ trong truy hồi](/discrete-mathematics-self-learning/img/course/Geometric_sequence.svg)
+![Dãy hình học — thành phần $$f(n)$$ trong truy hồi]({{ site.baseurl }}/img/course/Geometric_sequence.svg)
 
 <p class="textbook-figure-caption" data-figure="10.14">Thành phần $$f(n)$$ trong truy hồi không thuần nhất phản ánh tác động bên ngoài: chi phí cố định, dữ liệu mới hoặc khối lượng xử lý bổ sung ở mỗi bước.</p>
 

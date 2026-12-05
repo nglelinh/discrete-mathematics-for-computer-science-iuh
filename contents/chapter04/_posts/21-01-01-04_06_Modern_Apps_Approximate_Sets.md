@@ -19,7 +19,7 @@ Mỗi lần bạn gõ một địa chỉ web vào trình duyệt, hệ thống b
 
 </div>
 
-![Cấu trúc Tập hợp Xấp xỉ: Bloom Filter & HyperLogLog](/discrete-mathematics-self-learning/img/course/approximate_sets_hll.svg)
+![Cấu trúc Tập hợp Xấp xỉ: Bloom Filter & HyperLogLog]({{ site.baseurl }}/img/course/approximate_sets_hll.svg)
 
 ## Kiến thức cần nhớ: Ba trụ cột của Cấu trúc Biểu diễn Tập Xấp xỉ Gọn
 

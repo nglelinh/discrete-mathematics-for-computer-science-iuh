@@ -68,7 +68,7 @@ $$\forall t \in Transactions,\ Processed(t) \limpl Verified(t)$$
 </div>
 Diễn giải theo góc nhìn lập trình: *nếu* `processed(t)` đúng thì *bắt buộc* `verified(t)` đã đúng trước đó.
 
-![Gottlob Frege — nền tảng logic vị từ hiện đại](/discrete-mathematics-self-learning/img/course/gottlob_frege.svg)
+![Gottlob Frege — nền tảng logic vị từ hiện đại]({{ site.baseurl }}/img/course/gottlob_frege.svg)
 
 <p class="textbook-figure-caption" data-figure="2.16">Gottlob Frege — đặt nền móng cho logic vị từ (first-order logic); ngày nay cùng cấu trúc ∀/∃ xuất hiện trong SQL và mã kiểm tra dữ liệu.</p>
 </div>
@@ -140,7 +140,7 @@ CREATE TABLE enrollments (
 - `REFERENCES students(id)`: mọi `student_id` trong `enrollments` phải tồn tại trong `students`, tức $$\forall e \in Enrollments,\ \exists s \in Students,\ e.student\_id = s.id$$.
 - `PRIMARY KEY`: không tồn tại hai dòng trùng cùng cặp khóa — bảo đảm tính duy nhất.
 
-![Truy vấn SQL — thể hiện ∃ và ∀ qua EXISTS, JOIN, ràng buộc](/discrete-mathematics-self-learning/img/course/sql_query.svg)
+![Truy vấn SQL — thể hiện ∃ và ∀ qua EXISTS, JOIN, ràng buộc]({{ site.baseurl }}/img/course/sql_query.svg)
 
 <p class="textbook-figure-caption" data-figure="2.17">Truy vấn SQL biểu diễn lượng từ qua EXISTS/NOT EXISTS và ràng buộc quan hệ — cùng ý tưởng với công thức ∀/∃ trên miền bản ghi.</p>
 ### `CHECK` — vị từ trên từng dòng

@@ -99,7 +99,7 @@ George Boole (1815–1864) không thiết kế máy tính. Trong tác phẩm *Th
 
 Đóng góp cốt lõi của ông đối với khoa học máy tính là cho thấy suy luận có thể viết thành **biểu thức hình thức** và biến đổi theo quy tắc đại số, thay vì chỉ diễn đạt bằng ngôn ngữ tự nhiên.
 
-![George Boole](/discrete-mathematics-self-learning/img/course/George_Boole.jpg)
+![George Boole]({{ site.baseurl }}/img/course/George_Boole.jpg)
 
 <p class="textbook-figure-caption" data-figure="13.26">George Boole (1815–1864), người đặt nền móng đại số cho logic.</p>
 
@@ -114,7 +114,7 @@ Năm **1937**, luận văn thạc sĩ của Claude Shannon thiết lập mối t
 | OR | **mắc song song**: mạch dẫn khi ít nhất một công tắc đóng |
 | NOT | tiếp điểm đảo (bù) |
 
-![Nối tiếp và song song](/discrete-mathematics-self-learning/img/course/Switch_series_parallel.svg)
+![Nối tiếp và song song]({{ site.baseurl }}/img/course/Switch_series_parallel.svg)
 
 <p class="textbook-figure-caption" data-figure="13.27a">Mắc nối tiếp tương ứng phép AND; mắc song song tương ứng phép OR.</p>
 
@@ -132,7 +132,7 @@ Biểu thức sau khai triển đã ở dạng **SOP** (tổng các tích), có 
 
 </div>
 
-![Claude Shannon](/discrete-mathematics-self-learning/img/course/ClaudeShannon_MFO3807.jpg)
+![Claude Shannon]({{ site.baseurl }}/img/course/ClaudeShannon_MFO3807.jpg)
 
 <p class="textbook-figure-caption" data-figure="13.27">Claude Shannon (1916–2001), người ánh xạ đại số Boole lên mạch chuyển mạch rơ-le năm 1937.</p>
 
@@ -162,23 +162,23 @@ Một chức năng số — chẳng hạn phép cộng hai bit — có thể đ�
 | 3. Mạng cổng | Sơ đồ AND/OR/NOT/XOR | 1 cổng XOR + 1 cổng AND |
 | 4. Hiện thực vật lý | Linh kiện rời hoặc FPGA | transistor, LUT |
 
-![Bảng chân trị](/discrete-mathematics-self-learning/img/course/truth_table_grid.svg)
+![Bảng chân trị]({{ site.baseurl }}/img/course/truth_table_grid.svg)
 
 <p class="textbook-figure-caption" data-figure="13.28">Bảng chân trị đặc tả hành vi đầy đủ trước khi viết biểu thức hay vẽ sơ đồ cổng.</p>
 
-![Cổng AND](/discrete-mathematics-self-learning/img/course/Gate_AND.svg)
+![Cổng AND]({{ site.baseurl }}/img/course/Gate_AND.svg)
 
 <p class="textbook-figure-caption" data-figure="13.29">Cổng AND.</p>
 
-![Cổng OR](/discrete-mathematics-self-learning/img/course/Gate_OR.svg)
+![Cổng OR]({{ site.baseurl }}/img/course/Gate_OR.svg)
 
 <p class="textbook-figure-caption" data-figure="13.29b">Cổng OR.</p>
 
-![Cổng NOT](/discrete-mathematics-self-learning/img/course/Gate_NOT.svg)
+![Cổng NOT]({{ site.baseurl }}/img/course/Gate_NOT.svg)
 
 <p class="textbook-figure-caption" data-figure="13.29c">Cổng NOT.</p>
 
-![Transistor CMOS (mô hình)](/discrete-mathematics-self-learning/img/course/transistor.svg)
+![Transistor CMOS (mô hình)]({{ site.baseurl }}/img/course/transistor.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30">Transistor là linh kiện vật lý cơ bản cấu thành cổng logic trên chip silicon.</p>
 
@@ -194,11 +194,11 @@ Quá trình chuyển từ đặc tả bằng lời sang mạng cổng (và tiế
 | 4 | Rút gọn biểu thức bằng đại số, K-map hoặc Quine–McCluskey |
 | 5 | Vẽ mạng cổng và đánh giá số cổng, số tầng trễ |
 
-![Bước 1 — Đặt biến](/discrete-mathematics-self-learning/img/course/Design_step_1.svg)
+![Bước 1 — Đặt biến]({{ site.baseurl }}/img/course/Design_step_1.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30a">Bước 1: đặt biến và quy ước giá trị 0–1.</p>
 
-![Bước 5 — Vẽ mạch](/discrete-mathematics-self-learning/img/course/Design_step_5.svg)
+![Bước 5 — Vẽ mạch]({{ site.baseurl }}/img/course/Design_step_5.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30b">Bước 5: chuyển biểu thức đã rút gọn thành mạng cổng logic.</p>
 
@@ -208,7 +208,7 @@ $$
 Y = (\bar A + B)(A + B + C)\bar C.
 $$
 
-![Đọc mạch ra biểu thức](/discrete-mathematics-self-learning/img/course/Circuit_to_expression.svg)
+![Đọc mạch ra biểu thức]({{ site.baseurl }}/img/course/Circuit_to_expression.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30c">Gán nhãn đầu ra từng tầng cổng để suy ra biểu thức tổng của mạch.</p>
 
@@ -228,11 +228,11 @@ trong đó $$A \odot B$$ là phép **XNOR**. Mạch rút gọn chỉ cần một
 
 </div>
 
-![Bảng ba công tắc](/discrete-mathematics-self-learning/img/course/Three_switch_truth_table.svg)
+![Bảng ba công tắc]({{ site.baseurl }}/img/course/Three_switch_truth_table.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30d">Bảng chân trị của mạch ba công tắc–đèn.</p>
 
-![Mạch ba công tắc–đèn](/discrete-mathematics-self-learning/img/course/Three_switch_lamp.svg)
+![Mạch ba công tắc–đèn]({{ site.baseurl }}/img/course/Three_switch_lamp.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30e">Sơ đồ mạng cổng cho $$Y=\bar C(A\odot B)$$.</p>
 
@@ -240,7 +240,7 @@ trong đó $$A \odot B$$ là phép **XNOR**. Mạch rút gọn chỉ cần một
 
 Hàm **đa số** (majority) ba biến $$f = xy + xz + yz$$ nhận giá trị **1** khi có ít nhất hai trong ba ngõ vào bằng **1**. Chính biểu thức này là bit nhớ ra $$C_{out}$$ của bộ cộng đầy đủ (full adder).
 
-![Majority](/discrete-mathematics-self-learning/img/course/Majority_circuit.svg)
+![Majority]({{ site.baseurl }}/img/course/Majority_circuit.svg)
 
 <p class="textbook-figure-caption" data-figure="13.30f">Mạng cổng cho hàm đa số $$xy+xz+yz$$.</p>
 
@@ -258,13 +258,13 @@ s = \bar x y + x \bar y = x \oplus y,\qquad
 c = x y.
 $$
 
-![Half adder](/discrete-mathematics-self-learning/img/course/half_adder.svg)
+![Half adder]({{ site.baseurl }}/img/course/half_adder.svg)
 
 <p class="textbook-figure-caption" data-figure="13.31">Half adder với $$s = x \oplus y$$ và $$c = xy$$.</p>
 
 **Full adder** (bộ cộng đầy đủ) nhận thêm bit nhớ vào $$C_{in}$$, cho $$S = x \oplus y \oplus C_{in}$$ và $$C_{out}$$ là hàm đa số của ba bit. Khi ghép một half adder với hai full adder, ta thu được bộ cộng hai số 3-bit theo cơ chế lan truyền nhớ (*ripple-carry*); chi tiết được trình bày ở Mục 13.7.
 
-![Cộng 3-bit HA+FA+FA](/discrete-mathematics-self-learning/img/course/Ripple_3bit_HA_FA.svg)
+![Cộng 3-bit HA+FA+FA]({{ site.baseurl }}/img/course/Ripple_3bit_HA_FA.svg)
 
 <p class="textbook-figure-caption" data-figure="13.31b">Mạch cộng 3 bit: dùng half adder ở bit thấp nhất và full adder cho các bit cao hơn.</p>
 
@@ -310,7 +310,7 @@ mạch chỉ còn duy nhất một cổng AND 2 ngõ vào.
 
 </div>
 
-![Hai cách sau rút gọn](/discrete-mathematics-self-learning/img/course/Minimize_two_ways.svg)
+![Hai cách sau rút gọn]({{ site.baseurl }}/img/course/Minimize_two_ways.svg)
 
 <p class="textbook-figure-caption" data-figure="13.31c">So sánh hai hiện thực của cùng một hàm: $$xyz + x\bar y z$$ và $$xz$$.</p>
 
@@ -327,11 +327,11 @@ Trong thư viện phần cứng, NAND và NOR đều là tập cổng đầy đ�
 | Quine–McCluskey (13.5) | Nhiều biến hơn | Dạng bảng, dễ thuật toán hóa |
 | Công cụ phần mềm EDA | Quy mô lớn | Mở rộng cùng khung hạng nguyên tố và phủ |
 
-![Bản đồ Karnaugh](/discrete-mathematics-self-learning/img/course/karnaugh_map.svg)
+![Bản đồ Karnaugh]({{ site.baseurl }}/img/course/karnaugh_map.svg)
 
 <p class="textbook-figure-caption" data-figure="13.32">Bản đồ Karnaugh dùng cho hàm có số biến nhỏ.</p>
 
-![Quine–McCluskey](/discrete-mathematics-self-learning/img/course/quine_mccluskey.svg)
+![Quine–McCluskey]({{ site.baseurl }}/img/course/quine_mccluskey.svg)
 
 <p class="textbook-figure-caption" data-figure="13.33">Phương pháp bảng Quine–McCluskey.</p>
 
@@ -364,7 +364,7 @@ Cho hai mạch tổ hợp $$f$$ và $$g$$ có cùng tập ngõ vào và mỗi m�
 
 Như vậy, mạng cổng thực hiện việc **tính** giá trị hàm Boole, còn bộ giải SAT thực hiện việc **tìm kiếm** trong không gian gán biến — hai ứng dụng bổ sung nhau trên cùng nền tảng đại số Boole.
 
-![Cây tìm kiếm](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Cây tìm kiếm]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="13.34">Minh họa cây tìm kiếm theo các nhánh gán giá trị biến trong không gian Boole.</p>
 

@@ -88,7 +88,7 @@ $$
 
 ## Quy trình thiết kế
 
-![Ví dụ máy hữu hạn trạng thái kèm chú thích](/discrete-mathematics-self-learning/img/course/Finite_state_machine_example_with_comments.svg)
+![Ví dụ máy hữu hạn trạng thái kèm chú thích]({{ site.baseurl }}/img/course/Finite_state_machine_example_with_comments.svg)
 
 1. Phát biểu rõ tính chất xác định ngôn ngữ $$L\subseteq\Sigma^*$$.
 2. Phân lớp các tiền tố theo lượng “thông tin tối thiểu cần nhớ” (số lớp phải hữu hạn).

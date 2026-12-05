@@ -23,7 +23,7 @@ Một quân mã nhỏ bé nhảy theo hình chữ L trên bàn cờ vua 64 ô c�
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Knights_tour.svg"
+  <img src="{{ site.baseurl }}/img/course/Knights_tour.svg"
        alt="Knight's tour trên bàn cờ 8×8 — quân mã đi qua mọi ô đúng một lần"
        width="45%" height="45%">
   <figcaption style="text-align: center;">Hình 9.12a: Bàn cờ → đồ thị → quay lui (+ Warnsdorf) → đường/chu trình Hamilton — cùng bản chất bùng nổ tổ hợp như bài toán kiểm thử tổ hợp (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Knight%27s_tour.svg">Ilmari Karonen / Wikimedia Commons</a>, public domain).</figcaption>
@@ -59,7 +59,7 @@ Coi mỗi ô $$(r, c)$$ là một **đỉnh**, và nối cạnh vô hướng gi�
 - Số đỉnh $$\vert V\vert = n^2$$.
 - Bậc của đỉnh thay đổi theo vị trí: với bàn đủ lớn, ô góc có bậc 2, ô sát góc trên cạnh biên có bậc 3, các ô biên còn lại có bậc 4 và các ô vùng trung tâm có bậc tối đa 8.
 
-![Đồ thị vô hướng — mô hình láng giềng](/discrete-mathematics-self-learning/img/course/Undirected_graph.svg)
+![Đồ thị vô hướng — mô hình láng giềng]({{ site.baseurl }}/img/course/Undirected_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="9.20">Mô hình hóa bàn cờ thành đồ thị vô hướng; tìm hành trình mã đi tuần tương đương với tìm đường đi qua mọi đỉnh đúng một lần (nguồn: Wikimedia Commons, chỉnh cho khóa học).</p>
 

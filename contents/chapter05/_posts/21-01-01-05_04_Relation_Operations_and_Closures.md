@@ -76,7 +76,7 @@ $$(R^{-1})^{-1}=R.$$
 </div>
 Ngoài ra, $$R$$ đối xứng khi và chỉ khi $$R^{-1}=R$$.
 
-![Quan hệ ngược — đảo chiều cung](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
+![Quan hệ ngược — đảo chiều cung]({{ site.baseurl }}/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.19">Quan hệ ngược $R^{-1}$ đảo hướng mọi cung: (a, b) ∈ R tương ứng với (b, a) ∈ R⁻¹.</p>
 ## Hợp thành quan hệ
@@ -100,7 +100,7 @@ $$S\circ R=\{(a,c)\mid \exists b\in B,\ (a,b)\in R\land (b,c)\in S\}.$$
 
 Vậy $$S\circ R=\{(1,1),(2,3)\}$$.
 
-![Hợp thành quan hệ — ghép hai bước](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
+![Hợp thành quan hệ — ghép hai bước]({{ site.baseurl }}/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.20">Hợp thành $S \circ R$ ghép hai bước liên tiếp: (a, c) ∈ S∘R khi tồn tại phần tử trung gian b sao cho (a, b) ∈ R và (b, c) ∈ S.</p>
 </div>
@@ -115,7 +115,7 @@ $$M_{S\circ R}[i,j]=\bigvee_k(M_R[i,k]\land M_S[k,j]).$$
 </div>
 Trong phép nhân này, phép nhân số học được thay bằng phép `AND` ($$\land$$), còn phép cộng được thay bằng phép `OR` ($$\lor$$).
 
-![Ma trận quan hệ và tích Boolean](/discrete-mathematics-self-learning/img/course/Set_partitions_4__Hasse__matrices.svg)
+![Ma trận quan hệ và tích Boolean]({{ site.baseurl }}/img/course/Set_partitions_4__Hasse__matrices.svg)
 
 <p class="textbook-figure-caption" data-figure="5.21">Tích Boolean giữa hai ma trận 0-1 cho ra ma trận của quan hệ hợp thành.</p>
 ## Lũy thừa quan hệ
@@ -129,7 +129,7 @@ Trong phép nhân này, phép nhân số học được thay bằng phép `AND` 
 
 **Ý nghĩa**: $$(a,b)\in R^k$$ khi và chỉ khi tồn tại một đường đi có hướng độ dài $$k$$ từ $$a$$ đến $$b$$ trong đồ thị của $$R$$.
 
-![Lũy thừa quan hệ — đường đi nhiều bước](/discrete-mathematics-self-learning/img/course/Example_of_simple_directed_graph.svg)
+![Lũy thừa quan hệ — đường đi nhiều bước]({{ site.baseurl }}/img/course/Example_of_simple_directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.22">$R^k$ gồm các cặp (a, b) có đường đi độ dài đúng k từ a đến b trong đồ thị của R.</p>
 ## Bao đóng
@@ -170,7 +170,7 @@ $$R^*=I_A\cup R^+,$$
 </div>
 trong đó $$I_A=\{(a,a)\mid a\in A\}$$.
 
-![Bao đóng bắc cầu — thêm cung gián tiếp](/discrete-mathematics-self-learning/img/course/Directed_graph.svg)
+![Bao đóng bắc cầu — thêm cung gián tiếp]({{ site.baseurl }}/img/course/Directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.23">Bao đóng phản xạ–bắc cầu $R^*$ thêm mọi cặp (a, c) có đường đi từ a đến c, kể cả các khuyên phản xạ.</p>
 ## Thuật toán Warshall
@@ -191,7 +191,7 @@ def warshall(M):
     return M
 ```
 
-![Thuật toán Warshall — reachability](/discrete-mathematics-self-learning/img/course/Example_of_simple_directed_graph.svg)
+![Thuật toán Warshall — reachability]({{ site.baseurl }}/img/course/Example_of_simple_directed_graph.svg)
 
 <p class="textbook-figure-caption" data-figure="5.24">Thuật toán Warshall tính bao đóng bắc cầu trên ma trận kề, trả lời bài toán liên thông (reachability) giữa mọi cặp đỉnh.</p>
 

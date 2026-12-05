@@ -21,7 +21,7 @@ excerpt: "Chứng minh tính đóng của lớp ngôn ngữ chính quy dưới c
 
 ## Mục tiêu
 
-![Tính đóng của Lớp Ngôn ngữ Chính quy](/discrete-mathematics-self-learning/img/course/closure_regular_ops.svg)
+![Tính đóng của Lớp Ngôn ngữ Chính quy]({{ site.baseurl }}/img/course/closure_regular_ops.svg)
 
 <div class="textbook-objectives" markdown="1">
 

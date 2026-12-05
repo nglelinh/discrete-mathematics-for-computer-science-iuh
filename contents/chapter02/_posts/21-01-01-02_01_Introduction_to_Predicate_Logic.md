@@ -70,7 +70,7 @@ Xét các phát biểu sau:
 
 Logic mệnh đề không thể biểu diễn được cấu trúc bên trong của các phát biểu này.
 
-![Chân dung Aristotle](/discrete-mathematics-self-learning/img/course/Aristotle.jpg)
+![Chân dung Aristotle]({{ site.baseurl }}/img/course/Aristotle.jpg)
 
 <p class="textbook-figure-caption" data-figure="2.1">Aristotle — một trong những nền tảng của logic hình thức phương Tây; logic vị từ mở rộng logic mệnh đề để biểu diễn cấu trúc bên trong phát biểu.</p>
 <div class="content-box insight-box textbook-block" markdown="1">
@@ -111,7 +111,7 @@ is_student("An")      # True hoặc False
 is_student("Nguyễn")  # True hoặc False
 ```
 
-![Cú pháp logic bậc nhất](/discrete-mathematics-self-learning/img/course/Logiquepremierordre_syntaxe.svg)
+![Cú pháp logic bậc nhất]({{ site.baseurl }}/img/course/Logiquepremierordre_syntaxe.svg)
 
 <p class="textbook-figure-caption" data-figure="2.2">Cây cú pháp của công thức logic bậc nhất — vị từ kết hợp với lượng từ và các phép toán logic tạo thành công thức có cấu trúc phân cấp.</p>
 ### Miền (Domain/Universe)
@@ -148,7 +148,7 @@ is_student("Nguyễn")  # True hoặc False
 - $$\exists x\, (x^2 = 4)$$: "Tồn tại $$x$$ sao cho $$x^2 = 4$$."
 - $$\exists x\, (Student(x) \land GoodAtProgramming(x))$$: "Có sinh viên giỏi lập trình."
 
-![Ký hiệu hai lượng từ](/discrete-mathematics-self-learning/img/course/Symboles_math_matiques_des_deux_quantificateurs_logiques.png)
+![Ký hiệu hai lượng từ]({{ site.baseurl }}/img/course/Symboles_math_matiques_des_deux_quantificateurs_logiques.png)
 
 <p class="textbook-figure-caption" data-figure="2.3">Ký hiệu ∀ (với mọi) và ∃ (tồn tại) — hai lượng từ cơ bản mở rộng logic mệnh đề sang logic vị từ.</p>
 </div>
@@ -208,7 +208,7 @@ Thứ tự xuất hiện của các lượng từ quyết định ý nghĩa củ
 - $$\forall x\, \exists y\, L(x,y)$$: "Với mọi $$x$$, tồn tại $$y > x$$" (đúng trên tập số thực).
 - $$\exists y\, \forall x\, L(x,y)$$: "Tồn tại $$y$$ sao cho mọi $$x$$ đều nhỏ hơn $$y$$" (sai trên tập số thực).
 
-![Phạm vi lượng từ lồng nhau](/discrete-mathematics-self-learning/img/course/QuantifierScopes_svg.svg)
+![Phạm vi lượng từ lồng nhau]({{ site.baseurl }}/img/course/QuantifierScopes_svg.svg)
 
 <p class="textbook-figure-caption" data-figure="2.4">Phạm vi (scope) của lượng từ — thứ tự và phạm vi ∀, ∃ quyết định ý nghĩa khi nhiều lượng từ xuất hiện trong cùng một công thức.</p>
 </div>
@@ -251,7 +251,7 @@ function identity<T>(x: T): T { return x; }
 Bất biến vòng lặp thường được biểu diễn bằng vị từ và lượng từ:
 - $$\forall i\, (0 \leq i < k \implies P(a[i]))$$ — mọi phần tử trong đoạn `[0..k-1]` đều thỏa mãn tính chất $$P$$.
 
-![George Boole](/discrete-mathematics-self-learning/img/course/George_Boole.jpg)
+![George Boole]({{ site.baseurl }}/img/course/George_Boole.jpg)
 
 <p class="textbook-figure-caption" data-figure="2.5">George Boole — cha đẻ của đại số Boolean; nền tảng của logic mệnh đề và mở rộng sang logic vị từ trong khoa học máy tính.</p>
 ## Logic vị từ trong Trí tuệ Nhân tạo

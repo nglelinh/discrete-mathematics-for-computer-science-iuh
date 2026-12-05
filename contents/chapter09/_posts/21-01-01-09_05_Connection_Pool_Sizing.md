@@ -33,7 +33,7 @@ Brett Wooldridge, tác giả **HikariCP**, đã tổng hợp trong bài viết [
 
 <figure class="image" style="align: center;">
 <p align="center">
-  <img src="/discrete-mathematics-self-learning/img/course/Client-server-model.svg"
+  <img src="{{ site.baseurl }}/img/course/Client-server-model.svg"
        alt="Mô hình client–server — nhiều client chia sẻ tài nguyên server qua pool kết nối"
        width="55%" height="55%">
   <figcaption style="text-align: center;">Hình 9.5a: “10.000 người dùng” không tương đương 10.000 kết nối DB — chỉ công thức $$L = \lambda \times W$$ mới cho biết cần bao nhiêu kết nối thực sự bận (nguồn: <a href="https://commons.wikimedia.org/wiki/File:Client-server-model.svg">Wikimedia Commons</a>, CC BY-SA 3.0).</figcaption>
@@ -50,7 +50,7 @@ Một người dùng đọc bảng điều khiển suốt 30 giây thực chất
 
 **Connection pool** duy trì sẵn $$N$$ kết nối, cấp cho luồng ứng dụng mượn khi cần và thu hồi ngay khi truy vấn kết thúc. Nếu $$N$$ quá nhỏ, yêu cầu phải xếp hàng chờ ở phía ứng dụng; nhưng nếu $$N$$ quá lớn, bản thân cơ sở dữ liệu sẽ quá tải vì mỗi kết nối PostgreSQL là một tiến trình riêng cạnh tranh CPU và bộ đệm dùng chung (`shared_buffers`).
 
-![Database connection pool — concept](/discrete-mathematics-self-learning/img/course/Client-server-model.svg)
+![Database connection pool — concept]({{ site.baseurl }}/img/course/Client-server-model.svg)
 
 <p class="textbook-figure-caption" data-figure="9.12">Nhiều client chia sẻ một số lượng nhỏ kết nối DB thông qua connection pool thay vì ánh xạ 1:1 giữa người dùng và kết nối.</p>
 

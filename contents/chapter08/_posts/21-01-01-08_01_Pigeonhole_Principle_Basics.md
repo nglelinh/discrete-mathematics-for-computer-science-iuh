@@ -66,7 +66,7 @@ Trong chương này, chúng ta nghiên cứu **nguyên lý Dirichlet** (còn g�
 
 Trong đó $$\lceil x \rceil$$ là hàm trần (ceiling), cho số nguyên nhỏ nhất lớn hơn hoặc bằng $$x$$.
 
-![Quá nhiều bồ câu — không thể phân bố đều](/discrete-mathematics-self-learning/img/course/TooManyPigeons.jpg)
+![Quá nhiều bồ câu — không thể phân bố đều]({{ site.baseurl }}/img/course/TooManyPigeons.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.2">Phiên bản tổng quát — khi phân bổ $$N$$ đối tượng vào $$n$$ nhóm thì ít nhất một nhóm chứa tối thiểu $$\lceil N/n \rceil$$ đối tượng.</p>
 ## Ví dụ cơ bản
@@ -80,7 +80,7 @@ Trong một lớp gồm 13 học sinh, chứng minh rằng có ít nhất 2 họ
 - 12 tháng trong năm đóng vai trò ngăn chứa (chuồng).
 - Vì 13 > 12, theo nguyên lý Dirichlet chắc chắn có ít nhất một tháng có từ 2 học sinh trở lên cùng sinh.
 
-![Johann Peter Gustav Lejeune Dirichlet](/discrete-mathematics-self-learning/img/course/Dirichlet.jpg)
+![Johann Peter Gustav Lejeune Dirichlet]({{ site.baseurl }}/img/course/Dirichlet.jpg)
 
 <p class="textbook-figure-caption" data-figure="8.3">Johann Peter Gustav Lejeune Dirichlet (1805–1859) — người hệ thống hóa nguyên lý chuồng chim trong toán học.</p>
 </div>
@@ -141,7 +141,7 @@ Công thức chính xác (với $$n \le 365$$):
 
 $$P(\text{có trùng}) = 1 - \dfrac{365!}{(365-n)!\,365^n} \approx 1 - e^{-n(n-1)/(2\cdot 365)}.$$
 
-![Birthday paradox — xác suất trùng theo số người](/discrete-mathematics-self-learning/img/course/Birthdaymatch.svg)
+![Birthday paradox — xác suất trùng theo số người]({{ site.baseurl }}/img/course/Birthdaymatch.svg)
 
 <p class="textbook-figure-caption" data-figure="8.4">Đồ thị nghịch lý sinh nhật: trục hoành là số người $$n$$, trục tung là xác suất có ít nhất một cặp trùng ngày sinh ($$d=365$$). Tại $$n\approx 23$$ xác suất đạt khoảng $$50\%$$ và tại $$n\approx 57$$ đạt khoảng $$99\%$$ — sớm hơn rất nhiều so với ngưỡng đảm bảo Dirichlet $$n=367$$.</p>
 
@@ -184,7 +184,7 @@ def birthday_attack_probability(hash_bits):
 # SHA-256 (256 bits): cần ~2^128 lần thử để xác suất va chạm ~50% (đảm bảo chắc chắn theo Dirichlet cần 2^256 + 1)
 ```
 
-![Cây quyết định — phân tích không gian trạng thái](/discrete-mathematics-self-learning/img/course/Decision_tree.svg)
+![Cây quyết định — phân tích không gian trạng thái]({{ site.baseurl }}/img/course/Decision_tree.svg)
 
 <p class="textbook-figure-caption" data-figure="8.5">Nguyên lý chuồng chim giúp chứng minh sự tồn tại mà không cần liệt kê — rất hữu ích trong phân tích thuật toán và mật mã học.</p>
 

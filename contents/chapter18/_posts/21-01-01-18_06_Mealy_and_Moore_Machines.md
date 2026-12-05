@@ -19,7 +19,7 @@ excerpt: "Bộ biến đổi hữu hạn trạng thái (transducer), so sánh h�
 
 </div>
 
-![Mealy Moore](/discrete-mathematics-self-learning/img/course/Automata_mealy_moore.svg)
+![Mealy Moore]({{ site.baseurl }}/img/course/Automata_mealy_moore.svg)
 
 <p class="textbook-figure-caption" data-figure="18.4">Hai kiểu bộ biến đổi (transducer) hữu hạn trạng thái: máy Moore gắn đầu ra ở trạng thái, còn máy Mealy gắn đầu ra ở cạnh chuyển.</p>
 
@@ -91,9 +91,9 @@ Trong máy Mealy, hàm đầu ra $$\omega:Q\times\Sigma\to\Delta$$ phụ thuộc
 
 ## Tính tương đương giữa hai mô hình
 
-![So sánh máy Mealy và máy Moore](/discrete-mathematics-self-learning/img/course/mealy_moore.svg)
+![So sánh máy Mealy và máy Moore]({{ site.baseurl }}/img/course/mealy_moore.svg)
 
-![Biểu đồ trạng thái UML](/discrete-mathematics-self-learning/img/course/uml_state_machine.svg)
+![Biểu đồ trạng thái UML]({{ site.baseurl }}/img/course/uml_state_machine.svg)
 
 <div class="textbook-theorem" markdown="1">
 

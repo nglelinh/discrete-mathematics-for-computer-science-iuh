@@ -39,7 +39,7 @@ Thay vì xây một chiếc máy để *kiểm tra* một chuỗi có hợp lệ
 
 ## Định nghĩa
 
-![Mô hình ngôn ngữ hình thức](/discrete-mathematics-self-learning/img/course/Formal_languages.svg)
+![Mô hình ngôn ngữ hình thức]({{ site.baseurl }}/img/course/Formal_languages.svg)
 
 <div class="textbook-definition" markdown="1">
 

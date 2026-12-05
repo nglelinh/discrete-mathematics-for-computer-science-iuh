@@ -16,7 +16,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 </div>
 
-![Mô phỏng Thuật toán Đồ thị bằng Mạng Nơ-ron (CLRS)](/discrete-mathematics-self-learning/img/course/neural_graph_algorithms.svg)
+![Mô phỏng Thuật toán Đồ thị bằng Mạng Nơ-ron (CLRS)]({{ site.baseurl }}/img/course/neural_graph_algorithms.svg)
 
 Chương 17 tập trung vào các thuật toán đồ thị cổ điển. Hai hướng nghiên cứu gần đây đặt câu hỏi liệu một cơ chế truyền thông điệp (*message passing*) **được học từ dữ liệu** có thể *mô phỏng* những thuật toán đó, hay thậm chí thay thế bộ giải số trên các đồ thị quy mô rất lớn hay không.
 
