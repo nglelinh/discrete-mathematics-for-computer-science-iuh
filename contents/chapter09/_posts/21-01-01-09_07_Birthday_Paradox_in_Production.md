@@ -77,7 +77,7 @@ Tăng gấp đôi số phần tử ($$n \to 2n$$) làm tăng gấp bốn lần s
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/birthday-paradox.mp4"></video>
 </div>
 
-Video dài khoảng 33 giây (có thuyết minh tiếng Việt): ngưỡng va chạm $1{,}18\sqrt{N}$ từ bài toán 23 người đến bài học chuyển từ INT32 sang UUID v4.
+Video dài khoảng 33 giây (có thuyết minh tiếng Việt): ngưỡng va chạm $$1{,}18\sqrt{N}$$ từ bài toán 23 người đến bài học chuyển từ INT32 sang UUID v4.
 
 ## Mô hình toán học — từ ngày sinh nhật đến `session_id`
 

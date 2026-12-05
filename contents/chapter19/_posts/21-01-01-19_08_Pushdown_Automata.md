@@ -58,7 +58,7 @@ với hàm chuyển $$\delta:Q\times(\Sigma\cup\{\varepsilon\})\times\Gamma\to\m
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/pda-stack.mp4"></video>
 </div>
 
-Video dài khoảng 30 giây (có thuyết minh tiếng Việt): cách PDA dùng ngăn xếp nhận diện $a^n b^n$ và sự tương đương giữa chấp nhận theo trạng thái kết với ngăn xếp rỗng.
+Video dài khoảng 30 giây (có thuyết minh tiếng Việt): cách PDA dùng ngăn xếp nhận diện $$a^n b^n$$ và sự tương đương giữa chấp nhận theo trạng thái kết với ngăn xếp rỗng.
 
 ## Ví dụ ngôn ngữ $$a^nb^n$$
 

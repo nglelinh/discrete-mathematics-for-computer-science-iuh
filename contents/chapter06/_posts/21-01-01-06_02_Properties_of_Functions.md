@@ -50,7 +50,7 @@ Chỉ biết một ánh xạ là hàm vẫn chưa đủ để đánh giá các �
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/functions-bijection.mp4"></video>
 </div>
 
-Video dài khoảng 28 giây (có thuyết minh tiếng Việt): ba tính chất cốt lõi của ánh xạ và ví dụ $f(x)=x^2$ khi thay đổi miền xác định/giá trị.
+Video dài khoảng 28 giây (có thuyết minh tiếng Việt): ba tính chất cốt lõi của ánh xạ và ví dụ $$f(x)=x^2$$ khi thay đổi miền xác định/giá trị.
 
 ## Đơn ánh
 

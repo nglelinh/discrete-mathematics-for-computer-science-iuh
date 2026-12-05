@@ -55,7 +55,7 @@ Chọn chứng chỉ là một phép gán chân trị cho các biến của côn
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/cook-levin-tableau.mp4"></video>
 </div>
 
-Video dài khoảng 39 giây (có thuyết minh tiếng Việt): mã hóa lịch sử chạy máy Turing không đơn định thành bảng $n^k\times n^k$ và bốn khối mệnh đề CNF cho SAT.
+Video dài khoảng 39 giây (có thuyết minh tiếng Việt): mã hóa lịch sử chạy máy Turing không đơn định thành bảng $$n^k\times n^k$$ và bốn khối mệnh đề CNF cho SAT.
 
 ## Bước 2: Mã hóa tính toán của máy Turing thành công thức CNF
 

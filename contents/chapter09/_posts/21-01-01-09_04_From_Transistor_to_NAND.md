@@ -119,7 +119,7 @@ Khi xem lại video về ALU của Ben Eater sau khi đọc bài viết trên Pl
 
 1. **Tạo `NOT(A)`:** Nối hai đầu vào của NAND vào cùng tín hiệu $$A$$:
    $$\text{NAND}(A, A) = \overline{A \cdot A} = \overline{A}.$$
-   Kiểm tra: nếu $$A=0 \Rightarrow \overline{0\cdot 0}=1$; nếu $$A=1 \Rightarrow \overline{1\cdot 1}=0$.
+   Kiểm tra: nếu $$A=0 \Rightarrow \overline{0\cdot 0}=1$$; nếu $$A=1 \Rightarrow \overline{1\cdot 1}=0$$.
 2. **Tạo `AND(A, B)`:** Đưa đầu ra của $$\text{NAND}(A, B)$$ qua một cổng `NOT` làm từ NAND:
    $$\text{NAND}\big(\text{NAND}(A, B),\, \text{NAND}(A, B)\big) = \overline{\overline{A \cdot B}} = A \cdot B.$$
 3. **Tạo `OR(A, B)` nhờ định luật De Morgan:** Đảo từng đầu vào bằng NAND rồi đưa vào NAND thứ ba:

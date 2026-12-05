@@ -166,7 +166,7 @@ $$\exists x\big(P(x) \land \forall y(P(y) \to y=x)\big).$$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/quantifiers-nested.mp4"></video>
 </div>
 
-Video dài khoảng 28 giây (có thuyết minh tiếng Việt): phân biệt thứ tự $\forall x\exists y$ với $\exists y\forall x$ và quy tắc đẩy dấu phủ định qua lượng từ.
+Video dài khoảng 28 giây (có thuyết minh tiếng Việt): phân biệt thứ tự $$\forall x\exists y$$ với $$\exists y\forall x$$ và quy tắc đẩy dấu phủ định qua lượng từ.
 
 ## Lượng từ lồng nhau
 
