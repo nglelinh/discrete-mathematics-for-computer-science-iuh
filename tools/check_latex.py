@@ -125,6 +125,17 @@ def fix_ctrl(path, rel):
         open(path, 'w', encoding='utf8', newline='').write(''.join(out))
         print('FIXED-CTRL', rel, n, 'span(s)')
 
+def fix_lone_dollar(path, rel):
+    """A line that is only '$' (block math written with single dollars on their own lines) -> '$$'."""
+    try: raw = open(path, encoding='utf8', newline='').read()
+    except Exception: return
+    lines = raw.split('\n'); blanked = blank_code(raw).split('\n'); n = 0
+    for i, l in enumerate(lines):
+        if blanked[i].strip() == '$' and l.strip() == '$':
+            lines[i] = l.replace('$', '$$'); n += 1
+    if n and n % 2 == 0:
+        open(path, 'w', encoding='utf8', newline='').write('\n'.join(lines)); print('FIXED-LONEDOLLAR %s %d line(s)' % (rel, n))
+
 def fix_dollar(path, rel):
     """Lines like  '... $$x$ ...'  (closing $$ typed as $): turn the lone $ after an unclosed $$ into $$."""
     try: raw = open(path, encoding='utf8', newline='').read()
@@ -319,6 +330,8 @@ def scan_markdown(path, rel, out, has_plugin, fix, has_single=True):
     body = text[off:]
     for ln2 in range(start_line, len(lines)):
         if '$$$' in lines[ln2]: out.add('ERROR', 'DOLLAR', rel, ln2 + 1, 'three $ in a row ($$$): ' + lines[ln2].strip()[:70])
+    for ln2 in range(start_line, len(lines)):
+        if lines[ln2].strip() == '$': out.add('ERROR', 'DOLLAR', rel, ln2 + 1, "line with a lone '$' (block math must use $$ on its own lines)")
     open_ln = None
     for ln2 in range(start_line, len(lines)):
         l2 = lines[ln2]; c2 = l2.count('$$'); s2 = l2.strip()
@@ -567,6 +580,7 @@ def main():
                         fix_ctrl(p, rel)
                         fix_delims(p, rel)
                         fix_single(p, rel, has_single, has_plugin)
+                        fix_lone_dollar(p, rel)
                         for _ in range(4): fix_dollar(p, rel)
                     scan_markdown(p, rel, out, has_plugin, a.fix, has_single)
                 elif a.py and f.endswith('.py'): scan_py(p, rel, out)
@@ -579,7 +593,8 @@ def main():
     if a.site:
         sd = os.path.join(root, a.site) if not os.path.isabs(a.site) else a.site
         for dp, dn, fn in os.walk(sd):
-            dn[:] = [d for d in dn if d not in ('node_modules', '.git')]
+            dn[:] = [d for d in dn if d not in ('node_modules', '.git')
+                     and os.path.relpath(os.path.join(dp, d), sd) not in ignore]
             for f in fn:
                 if f.endswith('.html'): scan_html(os.path.join(dp, f), os.path.relpath(os.path.join(dp, f), sd), out, sd)
     print('SUMMARY errors=%d warnings=%d %s' % (out.err, out.warn, ' '.join('%s:%s=%d' % (l[0], c, n) for (l, c), n in sorted(out.codes.items()) for l in [(l, c)]) if False else ' '.join('%s=%d' % (c, n) for (l, c), n in sorted(out.codes.items()))))

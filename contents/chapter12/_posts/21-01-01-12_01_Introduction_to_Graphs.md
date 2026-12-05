@@ -258,9 +258,9 @@ Một đồ thị vô hướng có 8 đỉnh, mỗi đỉnh đều có bậc 3. 
 
 Theo định lý bắt tay:
 
-$
+$$
 \sum \deg(v) = 8 \cdot 3 = 24 = 2\lvert E \rvert \implies \lvert E \rvert = 12.
-$
+$$
 
 </details>
 
@@ -271,9 +271,9 @@ $
 <details>
 <summary>Đáp án</summary>
 
-$
+$$
 \lvert E \rvert = \binom{5}{2} = 10, \qquad \deg(v) = 4 \text{ với mọi đỉnh}.
-$
+$$
 
 Kiểm tra lại bằng định lý bắt tay: $5 \cdot 4 = 20 = 2 \cdot 10$.
 
@@ -297,13 +297,13 @@ Mô hình hóa hệ thống build gồm các gói `app`, `libA`, `libB`, `core`.
 <details>
 <summary>Đáp án</summary>
 
-$
+$$
 V = \{\mathrm{app}, \mathrm{libA}, \mathrm{libB}, \mathrm{core}\},
-$
+$$
 
-$
+$$
 E = \{(\mathrm{app},\mathrm{libA}), (\mathrm{app},\mathrm{libB}), (\mathrm{libA},\mathrm{core}), (\mathrm{libB},\mathrm{core})\}.
-$
+$$
 
 | Đỉnh | $\deg^+$ | $\deg^-$ |
 |:---|:---:|:---:|
